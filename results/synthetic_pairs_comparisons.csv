@@ -1,0 +1,25 @@
+pairs_used,encoder,a,b,value_a,value_b,difference,low,high,p,p_holm
+all 50 pairs,MobileCLIP2-S2,"Refitted MLP, 10 synthetic pairs","Refitted MLP, no target examples",0.365655,0.134154,0.231501,0.0716157,0.321554,0.00019998,0.00239976
+all 50 pairs,SigLIP2 Giant,"Refitted MLP, 10 synthetic pairs","Refitted MLP, no target examples",0.279062,0.204182,0.0748807,0.0287981,0.126076,0.00059994,0.00239976
+all 50 pairs,MobileCLIP2-S2,"Visual MLP, 10 synthetic pairs","Visual MLP, no target examples",0.442305,0.345473,0.0968323,0.0391663,0.135409,0.00039996,0.00239976
+all 50 pairs,SigLIP2 Giant,"Visual MLP, 10 synthetic pairs","Visual MLP, no target examples",0.469164,0.330628,0.138536,0.0378088,0.229948,0.00019998,0.00239976
+all 50 pairs,MobileCLIP2-S2,"Refitted MLP, 10 synthetic pairs","Refitted MLP, 10 pairs, labels reversed in half",0.365655,0.190934,0.174721,0.0653279,0.240817,0.00019998,0.00239976
+all 50 pairs,SigLIP2 Giant,"Refitted MLP, 10 synthetic pairs","Refitted MLP, 10 pairs, labels reversed in half",0.279062,0.199049,0.0800131,0.0447655,0.112405,0.00019998,0.00239976
+all 50 pairs,MobileCLIP2-S2,"Visual MLP, 10 synthetic pairs","Visual MLP, 10 pairs, labels reversed in half",0.442305,0.292571,0.149734,0.0561614,0.210642,0.00019998,0.00239976
+all 50 pairs,SigLIP2 Giant,"Visual MLP, 10 synthetic pairs","Visual MLP, 10 pairs, labels reversed in half",0.469164,0.333508,0.135656,0.0425036,0.220818,0.00019998,0.00239976
+all 50 pairs,MobileCLIP2-S2,"Refitted MLP, 10 synthetic pairs",Additive update,0.365655,0.319987,0.045668,-0.11134,0.163644,0.69553,0.69553
+all 50 pairs,SigLIP2 Giant,"Refitted MLP, 10 synthetic pairs",Additive update,0.279062,0.245166,0.0338959,-0.0297535,0.095203,0.327167,0.654335
+all 50 pairs,MobileCLIP2-S2,"Refitted MLP, 10 synthetic pairs and 5 real videos","Refitted MLP, 5 real videos",0.384943,0.27148,0.113463,0.029822,0.163566,0.00059994,0.00239976
+all 50 pairs,SigLIP2 Giant,"Refitted MLP, 10 synthetic pairs and 5 real videos","Refitted MLP, 5 real videos",0.372451,0.289907,0.0825448,0.0229591,0.13338,0.00019998,0.00239976
+40 pairs accepted by the automated review,MobileCLIP2-S2,"Refitted MLP, 10 synthetic pairs","Refitted MLP, no target examples",0.373219,0.134154,0.239065,0.0728644,0.331273,0.00019998,0.00239976
+40 pairs accepted by the automated review,SigLIP2 Giant,"Refitted MLP, 10 synthetic pairs","Refitted MLP, no target examples",0.274909,0.204182,0.0707273,0.0197019,0.129432,0.00259974,0.010399
+40 pairs accepted by the automated review,MobileCLIP2-S2,"Visual MLP, 10 synthetic pairs","Visual MLP, no target examples",0.448067,0.345473,0.102595,0.0410082,0.142028,0.00019998,0.00239976
+40 pairs accepted by the automated review,SigLIP2 Giant,"Visual MLP, 10 synthetic pairs","Visual MLP, no target examples",0.476715,0.330628,0.146087,0.0422382,0.238265,0.00019998,0.00239976
+40 pairs accepted by the automated review,MobileCLIP2-S2,"Refitted MLP, 10 synthetic pairs","Refitted MLP, 10 pairs, labels reversed in half",0.373219,0.200379,0.17284,0.0680624,0.234027,0.00019998,0.00239976
+40 pairs accepted by the automated review,SigLIP2 Giant,"Refitted MLP, 10 synthetic pairs","Refitted MLP, 10 pairs, labels reversed in half",0.274909,0.187595,0.0873141,0.0449376,0.130442,0.00019998,0.00239976
+40 pairs accepted by the automated review,MobileCLIP2-S2,"Visual MLP, 10 synthetic pairs","Visual MLP, 10 pairs, labels reversed in half",0.448067,0.315084,0.132983,0.0550788,0.190504,0.00019998,0.00239976
+40 pairs accepted by the automated review,SigLIP2 Giant,"Visual MLP, 10 synthetic pairs","Visual MLP, 10 pairs, labels reversed in half",0.476715,0.344255,0.13246,0.0495419,0.208371,0.00019998,0.00239976
+40 pairs accepted by the automated review,MobileCLIP2-S2,"Refitted MLP, 10 synthetic pairs",Additive update,0.373219,0.319987,0.0532324,-0.109459,0.175569,0.671133,1
+40 pairs accepted by the automated review,SigLIP2 Giant,"Refitted MLP, 10 synthetic pairs",Additive update,0.274909,0.245166,0.0297425,-0.0442636,0.105147,0.515348,1
+40 pairs accepted by the automated review,MobileCLIP2-S2,"Refitted MLP, 10 synthetic pairs and 5 real videos","Refitted MLP, 5 real videos",0.387281,0.27148,0.115802,0.0285871,0.169032,0.00039996,0.00239976
+40 pairs accepted by the automated review,SigLIP2 Giant,"Refitted MLP, 10 synthetic pairs and 5 real videos","Refitted MLP, 5 real videos",0.371963,0.289907,0.082056,0.0158539,0.140561,0.00279972,0.010399

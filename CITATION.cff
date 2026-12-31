@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: If you use this code or the annotations, please cite our paper.
+title: Extending Active Hazard Detection in Mixed Traffic with Frozen Contrastive Vision-Language Models
+type: software
+authors:
+  - {given-names: Angel, family-names: Martinez-Sanchez}
+  - {given-names: Maitrayee, family-names: Keskar}
+  - {given-names: Shashank, family-names: Shriram}
+  - {given-names: Ross, family-names: Greer}
+license: AGPL-3.0-only
+repository-code: https://github.com/Mi3-Lab/VLM-Hazard-Signals

@@ -1,0 +1,15 @@
+# Frozen image encoders. Revisions and checksums identify the exact checkpoints of the paper.
+clip-b16-openai:   {name: CLIP B/16, open_clip: ViT-B-16-quickgelu, repo: timm/vit_base_patch16_clip_224.openai, revision: 977e3dd0ec55ab8da155f2fbeb6b5f54948b6e3d, dim: 512}
+mobileclip2-s2:    {name: MobileCLIP2-S2, open_clip: MobileCLIP2-S2, repo: timm/MobileCLIP2-S2-OpenCLIP, revision: ac6b37c8fc40b62b623d09ed228a6f0c9bc29fe6, dim: 512, preprocessing: {image_mean: [0, 0, 0], image_std: [1, 1, 1], image_interpolation: bilinear}}
+siglip2-base:      {name: SigLIP2 Base, repo: google/siglip2-base-patch16-224, revision: 75de2d55ec2d0b4efc50b3e9ad70dba96a7b2fa2, dim: 768}
+siglip2-giant-opt: {name: SigLIP2 Giant, repo: google/siglip2-giant-opt-patch16-384, revision: a713301b217d38485fb2204c808367d10bc3cc40, dim: 1536}
+siglip2-giant-opt-crop: {name: "SigLIP2 Giant, centre crop", repo: google/siglip2-giant-opt-patch16-384, revision: a713301b217d38485fb2204c808367d10bc3cc40, dim: 1536, crop: true}
+
+resnet50-in1k-v1:  {name: ResNet-50 V1, dim: 2048, resize: 256, crop: 224, interpolation: bilinear, url: "https://download.pytorch.org/models/resnet50-0676ba61.pth", sha256: 0676ba61b6795bbe1773cffd859882e5e297624d384b6993f7c9e683e722fb8a}
+resnet50-in1k-v2:  {name: ResNet-50 V2, dim: 2048, resize: 232, crop: 224, interpolation: bilinear, url: "https://download.pytorch.org/models/resnet50-11ad3fa6.pth", sha256: 11ad3fa62ca79e40addfd354a8ec4b7c75143b3038b8d2a807fbc68deab379ca}
+dinov2-vits14:     {name: DINOv2 S/14, dim: 384, resize: 256, crop: 224, interpolation: bicubic, url: "https://dl.fbaipublicfiles.com/dinov2/dinov2_vits14/dinov2_vits14_pretrain.pth", sha256: b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9}
+dinov2-vitb14:     {name: DINOv2 B/14, dim: 768, resize: 256, crop: 224, interpolation: bicubic, url: "https://dl.fbaipublicfiles.com/dinov2/dinov2_vitb14/dinov2_vitb14_pretrain.pth", sha256: 0b8b82f85de91b424aded121c7e1dcc2b7bc6d0adeea651bf73a13307fad8c73}
+dinov2-vitl14:     {name: DINOv2 L/14, dim: 1024, resize: 256, crop: 224, interpolation: bicubic, url: "https://dl.fbaipublicfiles.com/dinov2/dinov2_vitl14/dinov2_vitl14_pretrain.pth", sha256: d5383ea8f4877b2472eb973e0fd72d557c7da5d3611bd527ceeb1d7162cbf428}
+dinov2-vitg14:     {name: DINOv2 g/14, dim: 1536, resize: 256, crop: 224, interpolation: bicubic, url: "https://dl.fbaipublicfiles.com/dinov2/dinov2_vitg14/dinov2_vitg14_pretrain.pth", sha256: baf8467e50af277596bbbafa06887c177ee899ab46033649c383577d7e9309d3}
+dinov2-vitg14-378: {name: "DINOv2 g/14, 378 px", dim: 1536, resize: 432, crop: 378, interpolation: bicubic, url: "https://dl.fbaipublicfiles.com/dinov2/dinov2_vitg14/dinov2_vitg14_pretrain.pth", sha256: baf8467e50af277596bbbafa06887c177ee899ab46033649c383577d7e9309d3}
+dinov2-vitg14-378-full: {name: "DINOv2 g/14, 378 px, whole frame", dim: 1536, resize: [378, 378], interpolation: bicubic, url: "https://dl.fbaipublicfiles.com/dinov2/dinov2_vitg14/dinov2_vitg14_pretrain.pth", sha256: baf8467e50af277596bbbafa06887c177ee899ab46033649c383577d7e9309d3}

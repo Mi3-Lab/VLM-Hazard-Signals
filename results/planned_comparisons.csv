@@ -1,0 +1,113 @@
+family,encoder,a,b,metric,value_a,value_b,difference,low,high,p,p_holm_family,p_holm_all_112
+frame-level detection,CLIP B/16,Hazard-prompt MLP,Visual MLP,"AP, Action",0.599699,0.622092,-0.0223932,-0.0721792,0.0289164,0.380762,1,1
+frame-level detection,CLIP B/16,Hazard-prompt MLP,Fixed similarity,"AP, Action",0.599699,0.165466,0.434232,0.318136,0.526364,0.00019998,0.00479952,0.0223978
+frame-level detection,CLIP B/16,Hazard-prompt MLP,Random projection MLP,"AP, Action",0.599699,0.614024,-0.0143254,-0.0597314,0.0287563,0.50155,1,1
+frame-level detection,CLIP B/16,Hazard-prompt MLP,Unrelated-text MLP,"AP, Action",0.599699,0.568347,0.0313518,-0.0197228,0.0852087,0.256574,1,1
+frame-level detection,CLIP B/16,Hazard-prompt MLP,Generic-text MLP,"AP, Action",0.599699,0.581179,0.0185193,-0.033164,0.0707124,0.559744,1,1
+frame-level detection,CLIP B/16,Hazard-prompt MLP,Hazard-prompt LR,"AP, Action",0.599699,0.607926,-0.00822702,-0.0542235,0.0425453,0.744926,1,1
+frame-level detection,MobileCLIP2-S2,Hazard-prompt MLP,Visual MLP,"AP, Action",0.585586,0.641416,-0.0558296,-0.109114,-0.00305074,0.040396,0.807919,1
+frame-level detection,MobileCLIP2-S2,Hazard-prompt MLP,Fixed similarity,"AP, Action",0.585586,0.222632,0.362954,0.234338,0.468485,0.00019998,0.00479952,0.0223978
+frame-level detection,MobileCLIP2-S2,Hazard-prompt MLP,Random projection MLP,"AP, Action",0.585586,0.628966,-0.0433798,-0.0918155,0.00542181,0.079592,1,1
+frame-level detection,MobileCLIP2-S2,Hazard-prompt MLP,Unrelated-text MLP,"AP, Action",0.585586,0.562094,0.0234919,-0.0294397,0.0800602,0.40476,1,1
+frame-level detection,MobileCLIP2-S2,Hazard-prompt MLP,Generic-text MLP,"AP, Action",0.585586,0.59731,-0.0117235,-0.0556619,0.0327961,0.59574,1,1
+frame-level detection,MobileCLIP2-S2,Hazard-prompt MLP,Hazard-prompt LR,"AP, Action",0.585586,0.640095,-0.0545086,-0.121562,0.0122513,0.10479,1,1
+frame-level detection,SigLIP2 Base,Hazard-prompt MLP,Visual MLP,"AP, Action",0.609774,0.617329,-0.00755515,-0.0688835,0.0467244,0.774923,1,1
+frame-level detection,SigLIP2 Base,Hazard-prompt MLP,Fixed similarity,"AP, Action",0.609774,0.19203,0.417743,0.312902,0.503565,0.00019998,0.00479952,0.0223978
+frame-level detection,SigLIP2 Base,Hazard-prompt MLP,Random projection MLP,"AP, Action",0.609774,0.603627,0.00614696,-0.0544254,0.0593703,0.851915,1,1
+frame-level detection,SigLIP2 Base,Hazard-prompt MLP,Unrelated-text MLP,"AP, Action",0.609774,0.580759,0.0290145,-0.0142342,0.0688924,0.176582,1,1
+frame-level detection,SigLIP2 Base,Hazard-prompt MLP,Generic-text MLP,"AP, Action",0.609774,0.59145,0.0183237,-0.0307401,0.0669849,0.456554,1,1
+frame-level detection,SigLIP2 Base,Hazard-prompt MLP,Hazard-prompt LR,"AP, Action",0.609774,0.611356,-0.00158198,-0.0692424,0.0610074,0.968303,1,1
+frame-level detection,SigLIP2 Giant,Hazard-prompt MLP,Visual MLP,"AP, Action",0.629042,0.656648,-0.0276057,-0.0967289,0.0379516,0.413959,1,1
+frame-level detection,SigLIP2 Giant,Hazard-prompt MLP,Fixed similarity,"AP, Action",0.629042,0.285788,0.343254,0.236241,0.446775,0.00019998,0.00479952,0.0223978
+frame-level detection,SigLIP2 Giant,Hazard-prompt MLP,Random projection MLP,"AP, Action",0.629042,0.633826,-0.00478443,-0.0722289,0.0624525,0.861314,1,1
+frame-level detection,SigLIP2 Giant,Hazard-prompt MLP,Unrelated-text MLP,"AP, Action",0.629042,0.636085,-0.00704296,-0.0671367,0.0522411,0.853115,1,1
+frame-level detection,SigLIP2 Giant,Hazard-prompt MLP,Generic-text MLP,"AP, Action",0.629042,0.63418,-0.0051386,-0.0763903,0.0673339,0.868513,1,1
+frame-level detection,SigLIP2 Giant,Hazard-prompt MLP,Hazard-prompt LR,"AP, Action",0.629042,0.626638,0.00240355,-0.0811215,0.0721632,0.986101,1,1
+temporal context,MobileCLIP2-S2,Hazard-prompt TCN,Hazard-prompt Frame MLP,"AP, Action",0.580191,0.585586,-0.00539548,-0.0545303,0.0404089,0.917308,1,1
+temporal context,MobileCLIP2-S2,Hazard-prompt TCN,Hazard-prompt MLP + EMA,"AP, Action",0.580191,0.586482,-0.00629143,-0.0568889,0.0408521,0.89531,1,1
+temporal context,MobileCLIP2-S2,Hazard-prompt TCN,Hazard-prompt GRU,"AP, Action",0.580191,0.57623,0.00396082,-0.0719557,0.0837423,0.943506,1,1
+temporal context,MobileCLIP2-S2,Hazard-prompt TCN,Visual TCN,"AP, Action",0.580191,0.549669,0.0305219,-0.0698396,0.130473,0.610939,1,1
+temporal context,MobileCLIP2-S2,Hazard-prompt TCN,Random projection TCN,"AP, Action",0.580191,0.583119,-0.00292874,-0.0790492,0.0794553,0.960304,1,1
+temporal context,SigLIP2 Giant,Hazard-prompt TCN,Hazard-prompt Frame MLP,"AP, Action",0.622433,0.629042,-0.00660921,-0.0317374,0.0229762,0.631537,1,1
+temporal context,SigLIP2 Giant,Hazard-prompt TCN,Hazard-prompt MLP + EMA,"AP, Action",0.622433,0.632061,-0.00962844,-0.0355201,0.0201454,0.490151,1,1
+temporal context,SigLIP2 Giant,Hazard-prompt TCN,Hazard-prompt GRU,"AP, Action",0.622433,0.646931,-0.0244986,-0.0623691,0.0163635,0.243776,1,1
+temporal context,SigLIP2 Giant,Hazard-prompt TCN,Visual TCN,"AP, Action",0.622433,0.622261,0.000171729,-0.0726663,0.0827189,0.988701,1,1
+temporal context,SigLIP2 Giant,Hazard-prompt TCN,Random projection TCN,"AP, Action",0.622433,0.63361,-0.011177,-0.0689227,0.0463936,0.710929,1,1
+refitting with descriptions,MobileCLIP2-S2,Refitted MLP,Original MLP,"target AP, mean of 3 categories",0.151899,0.182956,-0.0310577,-0.0605381,-0.00507501,0.0151985,0.0911909,1
+refitting with descriptions,SigLIP2 Giant,Refitted MLP,Original MLP,"target AP, mean of 3 categories",0.195349,0.220949,-0.0255996,-0.0654472,0.00923104,0.186381,0.931907,1
+refitting with descriptions,MobileCLIP2-S2,Refitted MLP,"Refitted MLP, generic descriptions","target AP, mean of 3 categories",0.151899,0.177325,-0.0254261,-0.0514863,-0.00564599,0.00979902,0.0685931,0.842716
+refitting with descriptions,SigLIP2 Giant,Refitted MLP,"Refitted MLP, generic descriptions","target AP, mean of 3 categories",0.195349,0.205715,-0.0103662,-0.0278808,0.00678521,0.257574,0.931907,1
+refitting with descriptions,MobileCLIP2-S2,Refitted MLP,"Refitted MLP, random directions","target AP, mean of 3 categories",0.151899,0.150231,0.0016671,-0.0226572,0.0268864,0.935706,0.935706,1
+refitting with descriptions,SigLIP2 Giant,Refitted MLP,"Refitted MLP, random directions","target AP, mean of 3 categories",0.195349,0.207119,-0.0117698,-0.0350654,0.00750576,0.231377,0.931907,1
+refitting with descriptions,MobileCLIP2-S2,Refitted MLP,Visual MLP,"target AP, mean of 3 categories",0.151899,0.301048,-0.14915,-0.223475,-0.0645952,0.00019998,0.0019998,0.0223978
+refitting with descriptions,SigLIP2 Giant,Refitted MLP,Visual MLP,"target AP, mean of 3 categories",0.195349,0.267468,-0.0721189,-0.166003,0.0405335,0.220978,0.931907,1
+refitting with descriptions,MobileCLIP2-S2,Hazard-prompt MLP trained on all 383 videos,Refitted MLP,"target AP, mean of 3 categories",0.390422,0.151899,0.238524,0.123581,0.306207,0.00019998,0.0019998,0.0223978
+refitting with descriptions,SigLIP2 Giant,Hazard-prompt MLP trained on all 383 videos,Refitted MLP,"target AP, mean of 3 categories",0.449286,0.195349,0.253937,0.149116,0.321987,0.00019998,0.0019998,0.0223978
+additive update,MobileCLIP2-S2,Additive update,Original MLP,"target AP, mean of 3 categories",0.262537,0.182956,0.0795806,0.0123113,0.151494,0.0185981,0.130187,1
+additive update,SigLIP2 Giant,Additive update,Original MLP,"target AP, mean of 3 categories",0.232261,0.220949,0.0113122,-0.0303016,0.0543269,0.462754,1,1
+additive update,MobileCLIP2-S2,Additive update,"Additive update, generic descriptions","target AP, mean of 3 categories",0.262537,0.14446,0.118077,0.0411285,0.180576,0.00139986,0.0153985,0.125987
+additive update,SigLIP2 Giant,Additive update,"Additive update, generic descriptions","target AP, mean of 3 categories",0.232261,0.209089,0.0231722,-0.0171224,0.0668349,0.216978,1,1
+additive update,MobileCLIP2-S2,Additive update,"Additive update, random directions","target AP, mean of 3 categories",0.262537,0.170929,0.0916076,0.0256685,0.160756,0.00579942,0.0521948,0.510349
+additive update,SigLIP2 Giant,Additive update,"Additive update, random directions","target AP, mean of 3 categories",0.232261,0.227386,0.00487506,-0.0371553,0.0488229,0.648735,1,1
+additive update,MobileCLIP2-S2,Additive update,Refitted MLP,"target AP, mean of 3 categories",0.262537,0.151899,0.110638,0.0400985,0.187175,0.00139986,0.0153985,0.125987
+additive update,SigLIP2 Giant,Additive update,Refitted MLP,"target AP, mean of 3 categories",0.232261,0.195349,0.0369117,-0.0128571,0.0994741,0.146185,0.877112,1
+additive update,MobileCLIP2-S2,Additive update,Visual MLP,"target AP, mean of 3 categories",0.262537,0.301048,-0.0385114,-0.13433,0.0644226,0.535346,1,1
+additive update,SigLIP2 Giant,Additive update,Visual MLP,"target AP, mean of 3 categories",0.232261,0.267468,-0.0352072,-0.122461,0.0808009,0.579142,1,1
+additive update,MobileCLIP2-S2,Hazard-prompt MLP trained on all 383 videos,Additive update,"target AP, mean of 3 categories",0.390422,0.262537,0.127885,0.0217791,0.213917,0.0127987,0.10239,1
+additive update,SigLIP2 Giant,Hazard-prompt MLP trained on all 383 videos,Additive update,"target AP, mean of 3 categories",0.449286,0.232261,0.217025,0.116896,0.286848,0.00019998,0.00239976,0.0223978
+real target examples,MobileCLIP2-S2,"Refitted MLP, 1, 3, 5 real videos","Original MLP, 1, 3, 5 real videos","target AP, mean of 3 categories",0.210985,0.226582,-0.0155969,-0.0411982,0.00504884,0.19998,1,1
+real target examples,SigLIP2 Giant,"Refitted MLP, 1, 3, 5 real videos","Original MLP, 1, 3, 5 real videos","target AP, mean of 3 categories",0.236789,0.24328,-0.00649113,-0.0334354,0.0166379,0.705929,1,1
+real target examples,MobileCLIP2-S2,"Refitted MLP, 1, 3, 5 real videos","Refitted MLP, random directions, 1, 3, 5 real videos","target AP, mean of 3 categories",0.210985,0.196413,0.0145718,-0.00791033,0.0323656,0.223778,1,1
+real target examples,SigLIP2 Giant,"Refitted MLP, 1, 3, 5 real videos","Refitted MLP, random directions, 1, 3, 5 real videos","target AP, mean of 3 categories",0.236789,0.23307,0.00371918,-0.017,0.0192516,0.828317,1,1
+real target examples,MobileCLIP2-S2,"Refitted MLP, 1, 3, 5 real videos","Refitted MLP, generic descriptions, 1, 3, 5 real videos","target AP, mean of 3 categories",0.210985,0.228179,-0.0171939,-0.0410397,0.00107492,0.0683932,0.752325,1
+real target examples,SigLIP2 Giant,"Refitted MLP, 1, 3, 5 real videos","Refitted MLP, generic descriptions, 1, 3, 5 real videos","target AP, mean of 3 categories",0.236789,0.229616,0.00717293,-0.0134329,0.0261804,0.520948,1,1
+real target examples,MobileCLIP2-S2,"Refitted MLP, 1, 3, 5 real videos","Visual MLP, 1, 3, 5 real videos","target AP, mean of 3 categories",0.210985,0.336067,-0.125082,-0.178733,-0.053223,0.00039996,0.00479952,0.0375962
+real target examples,SigLIP2 Giant,"Refitted MLP, 1, 3, 5 real videos","Visual MLP, 1, 3, 5 real videos","target AP, mean of 3 categories",0.236789,0.303464,-0.0666748,-0.153696,0.0482415,0.260174,1,1
+real target examples,MobileCLIP2-S2,"Refitted MLP, 5 real videos",Additive update,"target AP, mean of 3 categories",0.24168,0.262537,-0.0208573,-0.0927245,0.0382986,0.481352,1,1
+real target examples,SigLIP2 Giant,"Refitted MLP, 5 real videos",Additive update,"target AP, mean of 3 categories",0.261168,0.232261,0.0289068,-0.020192,0.0660151,0.267173,1,1
+real target examples,MobileCLIP2-S2,"Visual MLP, 5 real videos",Additive update,"target AP, mean of 3 categories",0.355284,0.262537,0.0927467,-0.0210727,0.183559,0.137986,1,1
+real target examples,SigLIP2 Giant,"Visual MLP, 5 real videos",Additive update,"target AP, mean of 3 categories",0.311202,0.232261,0.0789411,-0.0544513,0.176941,0.273173,1,1
+synthetic pairs,MobileCLIP2-S2,"Refitted MLP, 10 synthetic pairs","Refitted MLP, no target examples","target AP, mean of Animal and Pedestrian",0.365655,0.134154,0.231501,0.0716157,0.321554,0.00019998,0.00239976,0.0223978
+synthetic pairs,SigLIP2 Giant,"Refitted MLP, 10 synthetic pairs","Refitted MLP, no target examples","target AP, mean of Animal and Pedestrian",0.279062,0.204182,0.0748807,0.0287981,0.126076,0.00059994,0.00239976,0.0551945
+synthetic pairs,MobileCLIP2-S2,"Visual MLP, 10 synthetic pairs","Visual MLP, no target examples","target AP, mean of Animal and Pedestrian",0.442305,0.345473,0.0968323,0.0391663,0.135409,0.00039996,0.00239976,0.0375962
+synthetic pairs,SigLIP2 Giant,"Visual MLP, 10 synthetic pairs","Visual MLP, no target examples","target AP, mean of Animal and Pedestrian",0.469164,0.330628,0.138536,0.0378088,0.229948,0.00019998,0.00239976,0.0223978
+synthetic pairs,MobileCLIP2-S2,"Refitted MLP, 10 synthetic pairs","Refitted MLP, 10 pairs, labels reversed in half","target AP, mean of Animal and Pedestrian",0.365655,0.190934,0.174721,0.0653279,0.240817,0.00019998,0.00239976,0.0223978
+synthetic pairs,SigLIP2 Giant,"Refitted MLP, 10 synthetic pairs","Refitted MLP, 10 pairs, labels reversed in half","target AP, mean of Animal and Pedestrian",0.279062,0.199049,0.0800131,0.0447655,0.112405,0.00019998,0.00239976,0.0223978
+synthetic pairs,MobileCLIP2-S2,"Visual MLP, 10 synthetic pairs","Visual MLP, 10 pairs, labels reversed in half","target AP, mean of Animal and Pedestrian",0.442305,0.292571,0.149734,0.0561614,0.210642,0.00019998,0.00239976,0.0223978
+synthetic pairs,SigLIP2 Giant,"Visual MLP, 10 synthetic pairs","Visual MLP, 10 pairs, labels reversed in half","target AP, mean of Animal and Pedestrian",0.469164,0.333508,0.135656,0.0425036,0.220818,0.00019998,0.00239976,0.0223978
+synthetic pairs,MobileCLIP2-S2,"Refitted MLP, 10 synthetic pairs",Additive update,"target AP, mean of Animal and Pedestrian",0.365655,0.319987,0.045668,-0.11134,0.163644,0.69553,0.69553,1
+synthetic pairs,SigLIP2 Giant,"Refitted MLP, 10 synthetic pairs",Additive update,"target AP, mean of Animal and Pedestrian",0.279062,0.245166,0.0338959,-0.0297535,0.095203,0.327167,0.654335,1
+synthetic pairs,MobileCLIP2-S2,"Refitted MLP, 10 synthetic pairs and 5 real videos","Refitted MLP, 5 real videos","target AP, mean of Animal and Pedestrian",0.384943,0.27148,0.113463,0.029822,0.163566,0.00059994,0.00239976,0.0551945
+synthetic pairs,SigLIP2 Giant,"Refitted MLP, 10 synthetic pairs and 5 real videos","Refitted MLP, 5 real videos","target AP, mean of Animal and Pedestrian",0.372451,0.289907,0.0825448,0.0229591,0.13338,0.00019998,0.00239976,0.0223978
+generative models against S2,,"Qwen3-VL 2B, prompt: definition","MobileCLIP2-S2, Hazard-prompt MLP","AP, Action",0.553136,0.585586,-0.0324505,-0.127517,0.0672357,0.532747,1,1
+generative models against S2,,"Qwen3-VL 4B, prompt: definition","MobileCLIP2-S2, Hazard-prompt MLP","AP, Action",0.54099,0.585586,-0.0445958,-0.13711,0.048717,0.365563,1,1
+generative models against S2,,"Qwen3-VL 8B, prompt: definition","MobileCLIP2-S2, Hazard-prompt MLP","AP, Action",0.555191,0.585586,-0.0303952,-0.110087,0.0489554,0.472553,1,1
+generative models against S2,,"InternVL3.5 4B, prompt: definition","MobileCLIP2-S2, Hazard-prompt MLP","AP, Action",0.48391,0.585586,-0.101676,-0.184668,-0.00620033,0.0369963,0.184982,1
+generative models against S2,,"Cosmos3-Edge, prompt: definition","MobileCLIP2-S2, Hazard-prompt MLP","AP, Action",0.513404,0.585586,-0.072182,-0.168632,0.0266089,0.171383,0.685531,1
+categories in the prompt,,"Qwen3-VL 2B, prompt: definition with categories","Qwen3-VL 2B, prompt: definition","AP, Action",0.556047,0.553136,0.00291102,-0.0412624,0.0488124,0.920708,0.945505,1
+categories in the prompt,,"Qwen3-VL 4B, prompt: definition with categories","Qwen3-VL 4B, prompt: definition","AP, Action",0.565603,0.54099,0.0246123,-0.0181171,0.0635295,0.265173,0.79552,1
+categories in the prompt,,"Qwen3-VL 8B, prompt: definition with categories","Qwen3-VL 8B, prompt: definition","AP, Action",0.585483,0.555191,0.0302925,-0.0133355,0.0712408,0.159984,0.734927,1
+categories in the prompt,,"InternVL3.5 4B, prompt: definition with categories","InternVL3.5 4B, prompt: definition","AP, Action",0.524773,0.48391,0.0408633,-0.0123475,0.0880022,0.146985,0.734927,1
+categories in the prompt,,"Cosmos3-Edge, prompt: definition with categories","Cosmos3-Edge, prompt: definition","AP, Action",0.528741,0.513404,0.0153371,-0.0287979,0.0713466,0.472753,0.945505,1
+"history, AP",,"Qwen3-VL 2B, 2 s of history","Qwen3-VL 2B, current frame repeated","AP, Action",0.493904,0.472543,0.0213606,-0.0461619,0.0896001,0.537546,1,1
+"history, AP",,"Qwen3-VL 4B, 2 s of history","Qwen3-VL 4B, current frame repeated","AP, Action",0.519231,0.515034,0.00419619,-0.0362281,0.0417596,0.855114,1,1
+"history, AP",,"Qwen3-VL 8B, 2 s of history","Qwen3-VL 8B, current frame repeated","AP, Action",0.543406,0.541178,0.00222781,-0.0298948,0.0360963,0.880112,1,1
+"history, AP",,"InternVL3.5 4B, 2 s of history","InternVL3.5 4B, current frame repeated","AP, Action",0.52604,0.472674,0.0533667,0.0122065,0.0939355,0.00939906,0.0469953,0.817718
+"history, AP",,"Cosmos3-Edge, 2 s of history","Cosmos3-Edge, current frame repeated","AP, Action",0.553345,0.517595,0.0357493,-0.0241093,0.0905785,0.227777,0.911109,1
+"history, relevance",,"Qwen3-VL 2B, 2 s of history","Qwen3-VL 2B, current frame repeated","AUROC, Action against Appearance",0.597983,0.535432,0.0625509,-0.0075708,0.132338,0.0819918,0.409959,1
+"history, relevance",,"Qwen3-VL 4B, 2 s of history","Qwen3-VL 4B, current frame repeated","AUROC, Action against Appearance",0.526686,0.531625,-0.00493891,-0.0499059,0.0406986,0.846915,1,1
+"history, relevance",,"Qwen3-VL 8B, 2 s of history","Qwen3-VL 8B, current frame repeated","AUROC, Action against Appearance",0.556235,0.540223,0.0160121,-0.0203386,0.0551394,0.387961,1,1
+"history, relevance",,"InternVL3.5 4B, 2 s of history","InternVL3.5 4B, current frame repeated","AUROC, Action against Appearance",0.589882,0.561228,0.0286537,-0.0200744,0.0753528,0.252775,1,1
+"history, relevance",,"Cosmos3-Edge, 2 s of history","Cosmos3-Edge, current frame repeated","AUROC, Action against Appearance",0.561962,0.546316,0.0156462,-0.0643806,0.0865807,0.651335,1,1
+reasoning,,Cosmos3-Edge with reasoning,Cosmos3-Edge direct answer,"balanced accuracy, Action against non-Action",0.582806,0.526337,0.0564692,0.0310524,0.0834925,0.00019998,0.00039996,0.0223978
+reasoning,,Cosmos3-Edge with reasoning,Cosmos3-Edge direct answer,"balanced accuracy, Action against Appearance",0.525583,0.524359,0.00122445,-0.0553545,0.0539258,0.937506,0.937506,1
+image-only encoders,,"MobileCLIP2-S2, Visual MLP","ResNet-50 V1, Visual MLP","AP, Action",0.641416,0.498895,0.142521,0.0731394,0.216604,0.00019998,0.00119988,0.0223978
+image-only encoders,,"MobileCLIP2-S2, Visual MLP","DINOv2 S/14, Visual MLP","AP, Action",0.641416,0.556265,0.085151,0.011535,0.170253,0.0255974,0.0767923,1
+image-only encoders,,"MobileCLIP2-S2, Visual MLP","DINOv2 B/14, Visual MLP","AP, Action",0.641416,0.615549,0.0258662,-0.0485894,0.104494,0.489951,0.578742,1
+image-only encoders,,"SigLIP2 Giant, Visual MLP","ResNet-50 V1, Visual MLP","AP, Action",0.656648,0.498895,0.157753,0.0925739,0.236325,0.00019998,0.00119988,0.0223978
+image-only encoders,,"SigLIP2 Giant, Visual MLP","DINOv2 S/14, Visual MLP","AP, Action",0.656648,0.556265,0.100383,0.022555,0.190181,0.0107989,0.0431957,0.917908
+image-only encoders,,"SigLIP2 Giant, Visual MLP","DINOv2 B/14, Visual MLP","AP, Action",0.656648,0.615549,0.0410981,-0.0355108,0.12826,0.289371,0.578742,1
+image-only encoder of similar size,,"SigLIP2 Giant, Visual MLP","DINOv2 g/14, Visual MLP","AP, Action",0.656648,0.620615,0.0360327,-0.0473198,0.123646,0.388961,0.388961,1
+encoder size,,"SigLIP2 Giant, Hazard-prompt MLP","DINOv2 g/14, Visual MLP","AP, Action",0.629042,0.620615,0.00842698,-0.0940379,0.113078,0.870313,1,1
+encoder size,,"DINOv2 g/14, Visual MLP","DINOv2 B/14, Visual MLP","AP, Action",0.620615,0.615549,0.00506539,-0.0592556,0.0747663,0.856314,1,1
+encoder size,,"DINOv2 L/14, Visual MLP","DINOv2 B/14, Visual MLP","AP, Action",0.567903,0.615549,-0.0476467,-0.105441,0.0135921,0.123588,0.370763,1

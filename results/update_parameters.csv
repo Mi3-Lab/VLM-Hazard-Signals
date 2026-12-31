@@ -1,0 +1,7 @@
+encoder,withheld_category,lambda,beta,mean_proxy_ap_gain,familiar_ap_change,familiar_negative_time_change,familiar_false_starts_change
+MobileCLIP2-S2,Animal,5,2,0.0467503,-0.00826443,0.00310425,0.131012
+MobileCLIP2-S2,Pedestrian,3,1.5,0.0703153,-0.00798653,0.0088435,0.175533
+MobileCLIP2-S2,Road Debris,5,1.75,0.0652725,-0.00940733,0.00621242,0.412574
+SigLIP2 Giant,Animal,10,2.5,0.0912968,-0.00831446,0.00198701,0.209618
+SigLIP2 Giant,Pedestrian,3,1.5,0.068577,-0.0089415,0.00952767,0.645963
+SigLIP2 Giant,Road Debris,10,2.25,0.0661546,-0.00902296,0.00292969,0.12587

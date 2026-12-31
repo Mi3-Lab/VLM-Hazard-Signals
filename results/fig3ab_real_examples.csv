@@ -1,0 +1,457 @@
+encoder,target,method,videos,metric,mean,low,high
+MobileCLIP2-S2,Animal,Additive update,,target_ap,0.464981,0.265953,0.695944
+MobileCLIP2-S2,Animal,Additive update,,familiar_ap,0.475979,0.364676,0.593231
+MobileCLIP2-S2,Animal,Hazard-prompt MLP trained on all 383 videos,,target_ap,0.655505,0.318169,0.829863
+MobileCLIP2-S2,Animal,Hazard-prompt MLP trained on all 383 videos,,familiar_ap,0.489542,0.390976,0.581764
+MobileCLIP2-S2,Animal,Visual MLP trained on all 383 videos,,target_ap,0.728906,0.381207,0.889131
+MobileCLIP2-S2,Animal,Visual MLP trained on all 383 videos,,familiar_ap,0.556232,0.433851,0.674417
+MobileCLIP2-S2,Pedestrian,Additive update,,target_ap,0.174992,0.0636016,0.334427
+MobileCLIP2-S2,Pedestrian,Additive update,,familiar_ap,0.526468,0.399824,0.64207
+MobileCLIP2-S2,Pedestrian,Hazard-prompt MLP trained on all 383 videos,,target_ap,0.283429,0.133967,0.444741
+MobileCLIP2-S2,Pedestrian,Hazard-prompt MLP trained on all 383 videos,,familiar_ap,0.573588,0.437503,0.692649
+MobileCLIP2-S2,Pedestrian,Visual MLP trained on all 383 videos,,target_ap,0.317501,0.168484,0.491894
+MobileCLIP2-S2,Pedestrian,Visual MLP trained on all 383 videos,,familiar_ap,0.626758,0.478572,0.750579
+MobileCLIP2-S2,Road Debris,Additive update,,target_ap,0.147637,0.0493837,0.33375
+MobileCLIP2-S2,Road Debris,Additive update,,familiar_ap,0.521816,0.399234,0.643454
+MobileCLIP2-S2,Road Debris,Hazard-prompt MLP trained on all 383 videos,,target_ap,0.232332,0.110031,0.388779
+MobileCLIP2-S2,Road Debris,Hazard-prompt MLP trained on all 383 videos,,familiar_ap,0.582211,0.451477,0.69553
+MobileCLIP2-S2,Road Debris,Visual MLP trained on all 383 videos,,target_ap,0.256957,0.11152,0.439662
+MobileCLIP2-S2,Road Debris,Visual MLP trained on all 383 videos,,familiar_ap,0.638916,0.493727,0.75762
+SigLIP2 Giant,Animal,Additive update,,target_ap,0.255018,0.125191,0.463817
+SigLIP2 Giant,Animal,Additive update,,familiar_ap,0.498844,0.374795,0.634876
+SigLIP2 Giant,Animal,Hazard-prompt MLP trained on all 383 videos,,target_ap,0.628804,0.366672,0.813396
+SigLIP2 Giant,Animal,Hazard-prompt MLP trained on all 383 videos,,familiar_ap,0.554844,0.424711,0.681171
+SigLIP2 Giant,Animal,Visual MLP trained on all 383 videos,,target_ap,0.700297,0.358335,0.881867
+SigLIP2 Giant,Animal,Visual MLP trained on all 383 videos,,familiar_ap,0.576021,0.477546,0.678275
+SigLIP2 Giant,Pedestrian,Additive update,,target_ap,0.235315,0.112135,0.42396
+SigLIP2 Giant,Pedestrian,Additive update,,familiar_ap,0.619429,0.483638,0.738204
+SigLIP2 Giant,Pedestrian,Hazard-prompt MLP trained on all 383 videos,,target_ap,0.350806,0.188026,0.542
+SigLIP2 Giant,Pedestrian,Hazard-prompt MLP trained on all 383 videos,,familiar_ap,0.613208,0.466223,0.737624
+SigLIP2 Giant,Pedestrian,Visual MLP trained on all 383 videos,,target_ap,0.294906,0.176823,0.456552
+SigLIP2 Giant,Pedestrian,Visual MLP trained on all 383 videos,,familiar_ap,0.662164,0.534438,0.771074
+SigLIP2 Giant,Road Debris,Additive update,,target_ap,0.20645,0.0562789,0.485293
+SigLIP2 Giant,Road Debris,Additive update,,familiar_ap,0.578357,0.453655,0.698913
+SigLIP2 Giant,Road Debris,Hazard-prompt MLP trained on all 383 videos,,target_ap,0.368249,0.139073,0.613386
+SigLIP2 Giant,Road Debris,Hazard-prompt MLP trained on all 383 videos,,familiar_ap,0.598674,0.464939,0.72245
+SigLIP2 Giant,Road Debris,Visual MLP trained on all 383 videos,,target_ap,0.236129,0.13914,0.409444
+SigLIP2 Giant,Road Debris,Visual MLP trained on all 383 videos,,familiar_ap,0.660345,0.528701,0.771814
+MobileCLIP2-S2,Animal,Original MLP,0,target_ap,0.224234,0.107787,0.388092
+MobileCLIP2-S2,Animal,Original MLP,0,familiar_ap,0.508427,0.409161,0.602625
+MobileCLIP2-S2,Animal,Original MLP,1,target_ap,0.267783,0.122156,0.438284
+MobileCLIP2-S2,Animal,Original MLP,1,familiar_ap,0.508211,0.404966,0.604765
+MobileCLIP2-S2,Animal,Original MLP,3,target_ap,0.326125,0.147311,0.502019
+MobileCLIP2-S2,Animal,Original MLP,3,familiar_ap,0.510826,0.407272,0.607952
+MobileCLIP2-S2,Animal,Original MLP,5,target_ap,0.371612,0.175083,0.553276
+MobileCLIP2-S2,Animal,Original MLP,5,familiar_ap,0.510912,0.406205,0.609636
+MobileCLIP2-S2,Animal,Original MLP,10,target_ap,0.476127,0.23806,0.657431
+MobileCLIP2-S2,Animal,Original MLP,10,familiar_ap,0.511139,0.405479,0.610473
+MobileCLIP2-S2,Animal,Original MLP,20,target_ap,0.575475,0.299443,0.746903
+MobileCLIP2-S2,Animal,Original MLP,20,familiar_ap,0.515323,0.405259,0.618809
+MobileCLIP2-S2,Animal,Original MLP,all,target_ap,0.687294,0.358181,0.850597
+MobileCLIP2-S2,Animal,Original MLP,all,familiar_ap,0.518364,0.401143,0.629309
+MobileCLIP2-S2,Animal,Refitted MLP,0,target_ap,0.147574,0.0721242,0.278787
+MobileCLIP2-S2,Animal,Refitted MLP,0,familiar_ap,0.496835,0.398523,0.591681
+MobileCLIP2-S2,Animal,Refitted MLP,1,target_ap,0.221612,0.0985139,0.370794
+MobileCLIP2-S2,Animal,Refitted MLP,1,familiar_ap,0.499302,0.402121,0.58973
+MobileCLIP2-S2,Animal,Refitted MLP,3,target_ap,0.304737,0.148941,0.468241
+MobileCLIP2-S2,Animal,Refitted MLP,3,familiar_ap,0.501225,0.403026,0.592695
+MobileCLIP2-S2,Animal,Refitted MLP,5,target_ap,0.386178,0.192611,0.557646
+MobileCLIP2-S2,Animal,Refitted MLP,5,familiar_ap,0.500345,0.401923,0.592876
+MobileCLIP2-S2,Animal,Refitted MLP,10,target_ap,0.508586,0.262606,0.686246
+MobileCLIP2-S2,Animal,Refitted MLP,10,familiar_ap,0.498579,0.397683,0.592996
+MobileCLIP2-S2,Animal,Refitted MLP,20,target_ap,0.591357,0.310695,0.76073
+MobileCLIP2-S2,Animal,Refitted MLP,20,familiar_ap,0.498256,0.393654,0.59692
+MobileCLIP2-S2,Animal,Refitted MLP,all,target_ap,0.682106,0.341147,0.851335
+MobileCLIP2-S2,Animal,Refitted MLP,all,familiar_ap,0.497038,0.392348,0.596032
+MobileCLIP2-S2,Animal,Visual MLP,0,target_ap,0.479565,0.23322,0.685508
+MobileCLIP2-S2,Animal,Visual MLP,0,familiar_ap,0.564319,0.450568,0.676094
+MobileCLIP2-S2,Animal,Visual MLP,1,target_ap,0.510473,0.243095,0.71403
+MobileCLIP2-S2,Animal,Visual MLP,1,familiar_ap,0.571482,0.454742,0.684361
+MobileCLIP2-S2,Animal,Visual MLP,3,target_ap,0.582631,0.290857,0.772679
+MobileCLIP2-S2,Animal,Visual MLP,3,familiar_ap,0.571971,0.454243,0.685023
+MobileCLIP2-S2,Animal,Visual MLP,5,target_ap,0.623626,0.315447,0.802188
+MobileCLIP2-S2,Animal,Visual MLP,5,familiar_ap,0.570869,0.454624,0.68267
+MobileCLIP2-S2,Animal,Visual MLP,10,target_ap,0.669505,0.340429,0.840454
+MobileCLIP2-S2,Animal,Visual MLP,10,familiar_ap,0.570434,0.454854,0.682019
+MobileCLIP2-S2,Animal,Visual MLP,20,target_ap,0.6974,0.368046,0.860937
+MobileCLIP2-S2,Animal,Visual MLP,20,familiar_ap,0.567454,0.449717,0.679561
+MobileCLIP2-S2,Animal,Visual MLP,all,target_ap,0.729731,0.382518,0.889471
+MobileCLIP2-S2,Animal,Visual MLP,all,familiar_ap,0.556475,0.434262,0.67463
+MobileCLIP2-S2,Animal,"Refitted MLP, random directions",0,target_ap,0.165882,0.0851191,0.273967
+MobileCLIP2-S2,Animal,"Refitted MLP, random directions",0,familiar_ap,0.516481,0.415408,0.613462
+MobileCLIP2-S2,Animal,"Refitted MLP, random directions",1,target_ap,0.204803,0.0967172,0.339404
+MobileCLIP2-S2,Animal,"Refitted MLP, random directions",1,familiar_ap,0.50924,0.409605,0.604234
+MobileCLIP2-S2,Animal,"Refitted MLP, random directions",3,target_ap,0.253115,0.121822,0.403812
+MobileCLIP2-S2,Animal,"Refitted MLP, random directions",3,familiar_ap,0.511357,0.410012,0.607793
+MobileCLIP2-S2,Animal,"Refitted MLP, random directions",5,target_ap,0.306687,0.147739,0.46909
+MobileCLIP2-S2,Animal,"Refitted MLP, random directions",5,familiar_ap,0.512125,0.410329,0.607976
+MobileCLIP2-S2,Animal,"Refitted MLP, random directions",10,target_ap,0.41521,0.205235,0.595647
+MobileCLIP2-S2,Animal,"Refitted MLP, random directions",10,familiar_ap,0.512626,0.410859,0.609041
+MobileCLIP2-S2,Animal,"Refitted MLP, random directions",20,target_ap,0.538518,0.266478,0.71857
+MobileCLIP2-S2,Animal,"Refitted MLP, random directions",20,familiar_ap,0.514878,0.411728,0.612138
+MobileCLIP2-S2,Animal,"Refitted MLP, random directions",all,target_ap,0.643826,0.305954,0.821534
+MobileCLIP2-S2,Animal,"Refitted MLP, random directions",all,familiar_ap,0.508859,0.400989,0.611219
+MobileCLIP2-S2,Animal,"Refitted MLP, generic descriptions",0,target_ap,0.215634,0.101484,0.390786
+MobileCLIP2-S2,Animal,"Refitted MLP, generic descriptions",0,familiar_ap,0.507129,0.405921,0.602387
+MobileCLIP2-S2,Animal,"Refitted MLP, generic descriptions",1,target_ap,0.280206,0.126514,0.454525
+MobileCLIP2-S2,Animal,"Refitted MLP, generic descriptions",1,familiar_ap,0.513272,0.41327,0.607336
+MobileCLIP2-S2,Animal,"Refitted MLP, generic descriptions",3,target_ap,0.326761,0.15258,0.506421
+MobileCLIP2-S2,Animal,"Refitted MLP, generic descriptions",3,familiar_ap,0.51225,0.411784,0.606521
+MobileCLIP2-S2,Animal,"Refitted MLP, generic descriptions",5,target_ap,0.38495,0.182468,0.570421
+MobileCLIP2-S2,Animal,"Refitted MLP, generic descriptions",5,familiar_ap,0.514985,0.414381,0.608401
+MobileCLIP2-S2,Animal,"Refitted MLP, generic descriptions",10,target_ap,0.490953,0.248772,0.674973
+MobileCLIP2-S2,Animal,"Refitted MLP, generic descriptions",10,familiar_ap,0.514839,0.413784,0.609091
+MobileCLIP2-S2,Animal,"Refitted MLP, generic descriptions",20,target_ap,0.576881,0.302658,0.744477
+MobileCLIP2-S2,Animal,"Refitted MLP, generic descriptions",20,familiar_ap,0.513864,0.411152,0.610995
+MobileCLIP2-S2,Animal,"Refitted MLP, generic descriptions",all,target_ap,0.681614,0.347455,0.845945
+MobileCLIP2-S2,Animal,"Refitted MLP, generic descriptions",all,familiar_ap,0.516739,0.410261,0.618675
+MobileCLIP2-S2,Pedestrian,Original MLP,0,target_ap,0.14585,0.0507919,0.297655
+MobileCLIP2-S2,Pedestrian,Original MLP,0,familiar_ap,0.537899,0.414255,0.648819
+MobileCLIP2-S2,Pedestrian,Original MLP,1,target_ap,0.150814,0.0551258,0.305543
+MobileCLIP2-S2,Pedestrian,Original MLP,1,familiar_ap,0.53682,0.414347,0.648644
+MobileCLIP2-S2,Pedestrian,Original MLP,3,target_ap,0.148954,0.0560182,0.301118
+MobileCLIP2-S2,Pedestrian,Original MLP,3,familiar_ap,0.53978,0.415746,0.653633
+MobileCLIP2-S2,Pedestrian,Original MLP,5,target_ap,0.156786,0.057885,0.310704
+MobileCLIP2-S2,Pedestrian,Original MLP,5,familiar_ap,0.538932,0.416893,0.651093
+MobileCLIP2-S2,Pedestrian,Original MLP,10,target_ap,0.167195,0.0676419,0.316461
+MobileCLIP2-S2,Pedestrian,Original MLP,10,familiar_ap,0.544474,0.419103,0.659516
+MobileCLIP2-S2,Pedestrian,Original MLP,20,target_ap,0.204116,0.0868797,0.360199
+MobileCLIP2-S2,Pedestrian,Original MLP,20,familiar_ap,0.547209,0.418016,0.663655
+MobileCLIP2-S2,Pedestrian,Original MLP,all,target_ap,0.251427,0.122907,0.404234
+MobileCLIP2-S2,Pedestrian,Original MLP,all,familiar_ap,0.551789,0.423092,0.669475
+MobileCLIP2-S2,Pedestrian,Refitted MLP,0,target_ap,0.120734,0.0440954,0.260427
+MobileCLIP2-S2,Pedestrian,Refitted MLP,0,familiar_ap,0.51324,0.388897,0.629258
+MobileCLIP2-S2,Pedestrian,Refitted MLP,1,target_ap,0.146723,0.0540263,0.296483
+MobileCLIP2-S2,Pedestrian,Refitted MLP,1,familiar_ap,0.532523,0.407606,0.647347
+MobileCLIP2-S2,Pedestrian,Refitted MLP,3,target_ap,0.15222,0.0571068,0.30195
+MobileCLIP2-S2,Pedestrian,Refitted MLP,3,familiar_ap,0.533635,0.404516,0.650442
+MobileCLIP2-S2,Pedestrian,Refitted MLP,5,target_ap,0.156781,0.0610197,0.302471
+MobileCLIP2-S2,Pedestrian,Refitted MLP,5,familiar_ap,0.533916,0.407337,0.649503
+MobileCLIP2-S2,Pedestrian,Refitted MLP,10,target_ap,0.173197,0.0700743,0.322109
+MobileCLIP2-S2,Pedestrian,Refitted MLP,10,familiar_ap,0.534495,0.406355,0.652178
+MobileCLIP2-S2,Pedestrian,Refitted MLP,20,target_ap,0.207958,0.0893561,0.358678
+MobileCLIP2-S2,Pedestrian,Refitted MLP,20,familiar_ap,0.540766,0.410122,0.660983
+MobileCLIP2-S2,Pedestrian,Refitted MLP,all,target_ap,0.253163,0.118993,0.410475
+MobileCLIP2-S2,Pedestrian,Refitted MLP,all,familiar_ap,0.559418,0.424277,0.680538
+MobileCLIP2-S2,Pedestrian,Visual MLP,0,target_ap,0.21138,0.0848788,0.404619
+MobileCLIP2-S2,Pedestrian,Visual MLP,0,familiar_ap,0.585459,0.439288,0.712065
+MobileCLIP2-S2,Pedestrian,Visual MLP,1,target_ap,0.202332,0.0807205,0.386542
+MobileCLIP2-S2,Pedestrian,Visual MLP,1,familiar_ap,0.57978,0.433619,0.70696
+MobileCLIP2-S2,Pedestrian,Visual MLP,3,target_ap,0.214546,0.0898866,0.395273
+MobileCLIP2-S2,Pedestrian,Visual MLP,3,familiar_ap,0.583712,0.438829,0.709953
+MobileCLIP2-S2,Pedestrian,Visual MLP,5,target_ap,0.216579,0.0945979,0.393782
+MobileCLIP2-S2,Pedestrian,Visual MLP,5,familiar_ap,0.58363,0.438885,0.70999
+MobileCLIP2-S2,Pedestrian,Visual MLP,10,target_ap,0.231149,0.105043,0.407797
+MobileCLIP2-S2,Pedestrian,Visual MLP,10,familiar_ap,0.58317,0.437394,0.70961
+MobileCLIP2-S2,Pedestrian,Visual MLP,20,target_ap,0.257958,0.126631,0.430259
+MobileCLIP2-S2,Pedestrian,Visual MLP,20,familiar_ap,0.584985,0.438768,0.71241
+MobileCLIP2-S2,Pedestrian,Visual MLP,all,target_ap,0.343677,0.188912,0.523005
+MobileCLIP2-S2,Pedestrian,Visual MLP,all,familiar_ap,0.583125,0.430933,0.714876
+MobileCLIP2-S2,Pedestrian,"Refitted MLP, random directions",0,target_ap,0.136365,0.053101,0.275298
+MobileCLIP2-S2,Pedestrian,"Refitted MLP, random directions",0,familiar_ap,0.541987,0.421963,0.647225
+MobileCLIP2-S2,Pedestrian,"Refitted MLP, random directions",1,target_ap,0.146822,0.0605755,0.288783
+MobileCLIP2-S2,Pedestrian,"Refitted MLP, random directions",1,familiar_ap,0.538997,0.41958,0.646128
+MobileCLIP2-S2,Pedestrian,"Refitted MLP, random directions",3,target_ap,0.157824,0.065794,0.301773
+MobileCLIP2-S2,Pedestrian,"Refitted MLP, random directions",3,familiar_ap,0.542845,0.41951,0.654739
+MobileCLIP2-S2,Pedestrian,"Refitted MLP, random directions",5,target_ap,0.159828,0.067246,0.300667
+MobileCLIP2-S2,Pedestrian,"Refitted MLP, random directions",5,familiar_ap,0.541156,0.419824,0.65175
+MobileCLIP2-S2,Pedestrian,"Refitted MLP, random directions",10,target_ap,0.170185,0.0740179,0.311547
+MobileCLIP2-S2,Pedestrian,"Refitted MLP, random directions",10,familiar_ap,0.538896,0.417549,0.647541
+MobileCLIP2-S2,Pedestrian,"Refitted MLP, random directions",20,target_ap,0.214306,0.103189,0.358173
+MobileCLIP2-S2,Pedestrian,"Refitted MLP, random directions",20,familiar_ap,0.547326,0.422523,0.658554
+MobileCLIP2-S2,Pedestrian,"Refitted MLP, random directions",all,target_ap,0.250968,0.128184,0.397241
+MobileCLIP2-S2,Pedestrian,"Refitted MLP, random directions",all,familiar_ap,0.556247,0.428365,0.669595
+MobileCLIP2-S2,Pedestrian,"Refitted MLP, generic descriptions",0,target_ap,0.135906,0.0454589,0.291528
+MobileCLIP2-S2,Pedestrian,"Refitted MLP, generic descriptions",0,familiar_ap,0.524018,0.403378,0.634043
+MobileCLIP2-S2,Pedestrian,"Refitted MLP, generic descriptions",1,target_ap,0.153559,0.057041,0.309218
+MobileCLIP2-S2,Pedestrian,"Refitted MLP, generic descriptions",1,familiar_ap,0.548269,0.42301,0.659042
+MobileCLIP2-S2,Pedestrian,"Refitted MLP, generic descriptions",3,target_ap,0.163419,0.0616299,0.320508
+MobileCLIP2-S2,Pedestrian,"Refitted MLP, generic descriptions",3,familiar_ap,0.550328,0.424706,0.662818
+MobileCLIP2-S2,Pedestrian,"Refitted MLP, generic descriptions",5,target_ap,0.16313,0.0613435,0.317643
+MobileCLIP2-S2,Pedestrian,"Refitted MLP, generic descriptions",5,familiar_ap,0.547589,0.424598,0.659126
+MobileCLIP2-S2,Pedestrian,"Refitted MLP, generic descriptions",10,target_ap,0.180936,0.0700192,0.337481
+MobileCLIP2-S2,Pedestrian,"Refitted MLP, generic descriptions",10,familiar_ap,0.547129,0.421836,0.659549
+MobileCLIP2-S2,Pedestrian,"Refitted MLP, generic descriptions",20,target_ap,0.215128,0.0914047,0.373222
+MobileCLIP2-S2,Pedestrian,"Refitted MLP, generic descriptions",20,familiar_ap,0.550232,0.421768,0.665657
+MobileCLIP2-S2,Pedestrian,"Refitted MLP, generic descriptions",all,target_ap,0.262664,0.128188,0.420667
+MobileCLIP2-S2,Pedestrian,"Refitted MLP, generic descriptions",all,familiar_ap,0.564132,0.42943,0.682253
+MobileCLIP2-S2,Road Debris,Original MLP,0,target_ap,0.178784,0.0484329,0.3963
+MobileCLIP2-S2,Road Debris,Original MLP,0,familiar_ap,0.548298,0.418089,0.666197
+MobileCLIP2-S2,Road Debris,Original MLP,1,target_ap,0.200663,0.0493192,0.413695
+MobileCLIP2-S2,Road Debris,Original MLP,1,familiar_ap,0.560338,0.434104,0.675351
+MobileCLIP2-S2,Road Debris,Original MLP,3,target_ap,0.208382,0.0521801,0.424651
+MobileCLIP2-S2,Road Debris,Original MLP,3,familiar_ap,0.55908,0.432422,0.672679
+MobileCLIP2-S2,Road Debris,Original MLP,5,target_ap,0.208118,0.0542373,0.417019
+MobileCLIP2-S2,Road Debris,Original MLP,5,familiar_ap,0.555817,0.431062,0.669474
+MobileCLIP2-S2,Road Debris,Original MLP,10,target_ap,0.208725,0.0596315,0.410852
+MobileCLIP2-S2,Road Debris,Original MLP,10,familiar_ap,0.55468,0.429524,0.667556
+MobileCLIP2-S2,Road Debris,Original MLP,20,target_ap,0.217071,0.070131,0.408037
+MobileCLIP2-S2,Road Debris,Original MLP,20,familiar_ap,0.554076,0.429294,0.667881
+MobileCLIP2-S2,Road Debris,Original MLP,all,target_ap,0.217394,0.095067,0.377599
+MobileCLIP2-S2,Road Debris,Original MLP,all,familiar_ap,0.544715,0.41686,0.665288
+MobileCLIP2-S2,Road Debris,Refitted MLP,0,target_ap,0.187388,0.0519244,0.385726
+MobileCLIP2-S2,Road Debris,Refitted MLP,0,familiar_ap,0.560653,0.438743,0.673057
+MobileCLIP2-S2,Road Debris,Refitted MLP,1,target_ap,0.170379,0.0511396,0.351558
+MobileCLIP2-S2,Road Debris,Refitted MLP,1,familiar_ap,0.5419,0.421275,0.653668
+MobileCLIP2-S2,Road Debris,Refitted MLP,3,target_ap,0.178154,0.0540955,0.36219
+MobileCLIP2-S2,Road Debris,Refitted MLP,3,familiar_ap,0.543358,0.421653,0.653528
+MobileCLIP2-S2,Road Debris,Refitted MLP,5,target_ap,0.182079,0.0554798,0.364103
+MobileCLIP2-S2,Road Debris,Refitted MLP,5,familiar_ap,0.542504,0.421743,0.652726
+MobileCLIP2-S2,Road Debris,Refitted MLP,10,target_ap,0.178809,0.0617653,0.350617
+MobileCLIP2-S2,Road Debris,Refitted MLP,10,familiar_ap,0.540384,0.418626,0.652748
+MobileCLIP2-S2,Road Debris,Refitted MLP,20,target_ap,0.195165,0.0723144,0.365295
+MobileCLIP2-S2,Road Debris,Refitted MLP,20,familiar_ap,0.537238,0.417308,0.648952
+MobileCLIP2-S2,Road Debris,Refitted MLP,all,target_ap,0.232294,0.111629,0.396034
+MobileCLIP2-S2,Road Debris,Refitted MLP,all,familiar_ap,0.563843,0.437986,0.676585
+MobileCLIP2-S2,Road Debris,Visual MLP,0,target_ap,0.212199,0.0808741,0.39656
+MobileCLIP2-S2,Road Debris,Visual MLP,0,familiar_ap,0.634226,0.492193,0.750819
+MobileCLIP2-S2,Road Debris,Visual MLP,1,target_ap,0.223575,0.0861173,0.410308
+MobileCLIP2-S2,Road Debris,Visual MLP,1,familiar_ap,0.635234,0.494129,0.75217
+MobileCLIP2-S2,Road Debris,Visual MLP,3,target_ap,0.225193,0.0891897,0.40664
+MobileCLIP2-S2,Road Debris,Visual MLP,3,familiar_ap,0.63843,0.498037,0.754591
+MobileCLIP2-S2,Road Debris,Visual MLP,5,target_ap,0.225646,0.0895279,0.408323
+MobileCLIP2-S2,Road Debris,Visual MLP,5,familiar_ap,0.635876,0.494,0.752537
+MobileCLIP2-S2,Road Debris,Visual MLP,10,target_ap,0.230632,0.0938357,0.41235
+MobileCLIP2-S2,Road Debris,Visual MLP,10,familiar_ap,0.637524,0.497208,0.754121
+MobileCLIP2-S2,Road Debris,Visual MLP,20,target_ap,0.238553,0.10126,0.415707
+MobileCLIP2-S2,Road Debris,Visual MLP,20,familiar_ap,0.638237,0.498906,0.754278
+MobileCLIP2-S2,Road Debris,Visual MLP,all,target_ap,0.2568,0.109875,0.429467
+MobileCLIP2-S2,Road Debris,Visual MLP,all,familiar_ap,0.638085,0.495083,0.755914
+MobileCLIP2-S2,Road Debris,"Refitted MLP, random directions",0,target_ap,0.148448,0.0497149,0.317833
+MobileCLIP2-S2,Road Debris,"Refitted MLP, random directions",0,familiar_ap,0.556907,0.431919,0.67073
+MobileCLIP2-S2,Road Debris,"Refitted MLP, random directions",1,target_ap,0.176811,0.0518642,0.365464
+MobileCLIP2-S2,Road Debris,"Refitted MLP, random directions",1,familiar_ap,0.545426,0.424708,0.656046
+MobileCLIP2-S2,Road Debris,"Refitted MLP, random directions",3,target_ap,0.181169,0.055321,0.366487
+MobileCLIP2-S2,Road Debris,"Refitted MLP, random directions",3,familiar_ap,0.552889,0.431405,0.664076
+MobileCLIP2-S2,Road Debris,"Refitted MLP, random directions",5,target_ap,0.180659,0.0565551,0.364734
+MobileCLIP2-S2,Road Debris,"Refitted MLP, random directions",5,familiar_ap,0.553556,0.433894,0.662689
+MobileCLIP2-S2,Road Debris,"Refitted MLP, random directions",10,target_ap,0.18137,0.0631895,0.354936
+MobileCLIP2-S2,Road Debris,"Refitted MLP, random directions",10,familiar_ap,0.551261,0.428159,0.663045
+MobileCLIP2-S2,Road Debris,"Refitted MLP, random directions",20,target_ap,0.195512,0.0722684,0.361366
+MobileCLIP2-S2,Road Debris,"Refitted MLP, random directions",20,familiar_ap,0.553693,0.430813,0.664941
+MobileCLIP2-S2,Road Debris,"Refitted MLP, random directions",all,target_ap,0.19966,0.0979511,0.351561
+MobileCLIP2-S2,Road Debris,"Refitted MLP, random directions",all,familiar_ap,0.568015,0.440138,0.680584
+MobileCLIP2-S2,Road Debris,"Refitted MLP, generic descriptions",0,target_ap,0.180434,0.049544,0.387722
+MobileCLIP2-S2,Road Debris,"Refitted MLP, generic descriptions",0,familiar_ap,0.563084,0.438488,0.674722
+MobileCLIP2-S2,Road Debris,"Refitted MLP, generic descriptions",1,target_ap,0.183328,0.0485844,0.386603
+MobileCLIP2-S2,Road Debris,"Refitted MLP, generic descriptions",1,familiar_ap,0.558203,0.438609,0.669454
+MobileCLIP2-S2,Road Debris,"Refitted MLP, generic descriptions",3,target_ap,0.196326,0.051402,0.405583
+MobileCLIP2-S2,Road Debris,"Refitted MLP, generic descriptions",3,familiar_ap,0.563889,0.441264,0.674697
+MobileCLIP2-S2,Road Debris,"Refitted MLP, generic descriptions",5,target_ap,0.201929,0.0534318,0.412451
+MobileCLIP2-S2,Road Debris,"Refitted MLP, generic descriptions",5,familiar_ap,0.563407,0.443393,0.672631
+MobileCLIP2-S2,Road Debris,"Refitted MLP, generic descriptions",10,target_ap,0.194233,0.0575688,0.387501
+MobileCLIP2-S2,Road Debris,"Refitted MLP, generic descriptions",10,familiar_ap,0.564849,0.441962,0.676054
+MobileCLIP2-S2,Road Debris,"Refitted MLP, generic descriptions",20,target_ap,0.210562,0.0699036,0.396386
+MobileCLIP2-S2,Road Debris,"Refitted MLP, generic descriptions",20,familiar_ap,0.556981,0.43653,0.666939
+MobileCLIP2-S2,Road Debris,"Refitted MLP, generic descriptions",all,target_ap,0.226059,0.11091,0.385838
+MobileCLIP2-S2,Road Debris,"Refitted MLP, generic descriptions",all,familiar_ap,0.565801,0.439133,0.68113
+SigLIP2 Giant,Animal,Original MLP,0,target_ap,0.189076,0.105175,0.36598
+SigLIP2 Giant,Animal,Original MLP,0,familiar_ap,0.533345,0.400199,0.668581
+SigLIP2 Giant,Animal,Original MLP,1,target_ap,0.200685,0.113303,0.373352
+SigLIP2 Giant,Animal,Original MLP,1,familiar_ap,0.52514,0.394058,0.662285
+SigLIP2 Giant,Animal,Original MLP,3,target_ap,0.268468,0.15588,0.462582
+SigLIP2 Giant,Animal,Original MLP,3,familiar_ap,0.531414,0.401896,0.666415
+SigLIP2 Giant,Animal,Original MLP,5,target_ap,0.290149,0.167788,0.485702
+SigLIP2 Giant,Animal,Original MLP,5,familiar_ap,0.526202,0.397976,0.660804
+SigLIP2 Giant,Animal,Original MLP,10,target_ap,0.373223,0.219507,0.581069
+SigLIP2 Giant,Animal,Original MLP,10,familiar_ap,0.522287,0.397379,0.654217
+SigLIP2 Giant,Animal,Original MLP,20,target_ap,0.462367,0.273305,0.664512
+SigLIP2 Giant,Animal,Original MLP,20,familiar_ap,0.52399,0.400346,0.651623
+SigLIP2 Giant,Animal,Original MLP,all,target_ap,0.638346,0.357477,0.825528
+SigLIP2 Giant,Animal,Original MLP,all,familiar_ap,0.532613,0.41152,0.652876
+SigLIP2 Giant,Animal,Refitted MLP,0,target_ap,0.154965,0.0851403,0.305242
+SigLIP2 Giant,Animal,Refitted MLP,0,familiar_ap,0.54425,0.414892,0.677978
+SigLIP2 Giant,Animal,Refitted MLP,1,target_ap,0.19709,0.109873,0.360305
+SigLIP2 Giant,Animal,Refitted MLP,1,familiar_ap,0.541583,0.409323,0.677373
+SigLIP2 Giant,Animal,Refitted MLP,3,target_ap,0.279411,0.157909,0.47073
+SigLIP2 Giant,Animal,Refitted MLP,3,familiar_ap,0.546484,0.416992,0.67805
+SigLIP2 Giant,Animal,Refitted MLP,5,target_ap,0.310281,0.177,0.50828
+SigLIP2 Giant,Animal,Refitted MLP,5,familiar_ap,0.54277,0.415513,0.67359
+SigLIP2 Giant,Animal,Refitted MLP,10,target_ap,0.409255,0.237479,0.624165
+SigLIP2 Giant,Animal,Refitted MLP,10,familiar_ap,0.537051,0.410618,0.666768
+SigLIP2 Giant,Animal,Refitted MLP,20,target_ap,0.492259,0.291583,0.697381
+SigLIP2 Giant,Animal,Refitted MLP,20,familiar_ap,0.537609,0.415242,0.662682
+SigLIP2 Giant,Animal,Refitted MLP,all,target_ap,0.635486,0.381149,0.821372
+SigLIP2 Giant,Animal,Refitted MLP,all,familiar_ap,0.543652,0.426083,0.659664
+SigLIP2 Giant,Animal,Visual MLP,0,target_ap,0.458918,0.205958,0.695928
+SigLIP2 Giant,Animal,Visual MLP,0,familiar_ap,0.540654,0.44161,0.653931
+SigLIP2 Giant,Animal,Visual MLP,1,target_ap,0.508131,0.237252,0.720853
+SigLIP2 Giant,Animal,Visual MLP,1,familiar_ap,0.54608,0.441132,0.663728
+SigLIP2 Giant,Animal,Visual MLP,3,target_ap,0.540239,0.252943,0.749594
+SigLIP2 Giant,Animal,Visual MLP,3,familiar_ap,0.545995,0.443271,0.661979
+SigLIP2 Giant,Animal,Visual MLP,5,target_ap,0.554115,0.252241,0.765683
+SigLIP2 Giant,Animal,Visual MLP,5,familiar_ap,0.548363,0.444257,0.664567
+SigLIP2 Giant,Animal,Visual MLP,10,target_ap,0.587207,0.261741,0.794275
+SigLIP2 Giant,Animal,Visual MLP,10,familiar_ap,0.547773,0.444486,0.662553
+SigLIP2 Giant,Animal,Visual MLP,20,target_ap,0.636206,0.281149,0.837728
+SigLIP2 Giant,Animal,Visual MLP,20,familiar_ap,0.549065,0.447438,0.661964
+SigLIP2 Giant,Animal,Visual MLP,all,target_ap,0.653606,0.271731,0.861561
+SigLIP2 Giant,Animal,Visual MLP,all,familiar_ap,0.53744,0.439287,0.644071
+SigLIP2 Giant,Animal,"Refitted MLP, random directions",0,target_ap,0.172514,0.0998045,0.33397
+SigLIP2 Giant,Animal,"Refitted MLP, random directions",0,familiar_ap,0.528103,0.400735,0.662922
+SigLIP2 Giant,Animal,"Refitted MLP, random directions",1,target_ap,0.200726,0.118561,0.363509
+SigLIP2 Giant,Animal,"Refitted MLP, random directions",1,familiar_ap,0.524784,0.395207,0.664527
+SigLIP2 Giant,Animal,"Refitted MLP, random directions",3,target_ap,0.257126,0.152446,0.434044
+SigLIP2 Giant,Animal,"Refitted MLP, random directions",3,familiar_ap,0.528755,0.40018,0.665705
+SigLIP2 Giant,Animal,"Refitted MLP, random directions",5,target_ap,0.287626,0.169529,0.471317
+SigLIP2 Giant,Animal,"Refitted MLP, random directions",5,familiar_ap,0.525285,0.39931,0.660434
+SigLIP2 Giant,Animal,"Refitted MLP, random directions",10,target_ap,0.368828,0.216863,0.559615
+SigLIP2 Giant,Animal,"Refitted MLP, random directions",10,familiar_ap,0.52095,0.3964,0.655562
+SigLIP2 Giant,Animal,"Refitted MLP, random directions",20,target_ap,0.459105,0.266439,0.652154
+SigLIP2 Giant,Animal,"Refitted MLP, random directions",20,familiar_ap,0.522667,0.403339,0.648946
+SigLIP2 Giant,Animal,"Refitted MLP, random directions",all,target_ap,0.614037,0.351845,0.792772
+SigLIP2 Giant,Animal,"Refitted MLP, random directions",all,familiar_ap,0.537073,0.425592,0.654091
+SigLIP2 Giant,Animal,"Refitted MLP, generic descriptions",0,target_ap,0.175446,0.101105,0.334056
+SigLIP2 Giant,Animal,"Refitted MLP, generic descriptions",0,familiar_ap,0.544846,0.412146,0.683042
+SigLIP2 Giant,Animal,"Refitted MLP, generic descriptions",1,target_ap,0.194582,0.11299,0.359504
+SigLIP2 Giant,Animal,"Refitted MLP, generic descriptions",1,familiar_ap,0.539971,0.403971,0.679116
+SigLIP2 Giant,Animal,"Refitted MLP, generic descriptions",3,target_ap,0.251531,0.151179,0.430968
+SigLIP2 Giant,Animal,"Refitted MLP, generic descriptions",3,familiar_ap,0.542299,0.408534,0.679963
+SigLIP2 Giant,Animal,"Refitted MLP, generic descriptions",5,target_ap,0.273481,0.163266,0.456722
+SigLIP2 Giant,Animal,"Refitted MLP, generic descriptions",5,familiar_ap,0.535578,0.403939,0.672055
+SigLIP2 Giant,Animal,"Refitted MLP, generic descriptions",10,target_ap,0.356147,0.220591,0.544843
+SigLIP2 Giant,Animal,"Refitted MLP, generic descriptions",10,familiar_ap,0.531704,0.403513,0.666068
+SigLIP2 Giant,Animal,"Refitted MLP, generic descriptions",20,target_ap,0.435599,0.268373,0.628316
+SigLIP2 Giant,Animal,"Refitted MLP, generic descriptions",20,familiar_ap,0.527811,0.403764,0.656246
+SigLIP2 Giant,Animal,"Refitted MLP, generic descriptions",all,target_ap,0.597139,0.350588,0.786387
+SigLIP2 Giant,Animal,"Refitted MLP, generic descriptions",all,familiar_ap,0.53071,0.410053,0.652977
+SigLIP2 Giant,Pedestrian,Original MLP,0,target_ap,0.236061,0.110963,0.429615
+SigLIP2 Giant,Pedestrian,Original MLP,0,familiar_ap,0.624841,0.489349,0.74166
+SigLIP2 Giant,Pedestrian,Original MLP,1,target_ap,0.227156,0.101578,0.422478
+SigLIP2 Giant,Pedestrian,Original MLP,1,familiar_ap,0.615292,0.478784,0.732822
+SigLIP2 Giant,Pedestrian,Original MLP,3,target_ap,0.244087,0.114213,0.438233
+SigLIP2 Giant,Pedestrian,Original MLP,3,familiar_ap,0.617108,0.480179,0.734816
+SigLIP2 Giant,Pedestrian,Original MLP,5,target_ap,0.259667,0.125739,0.456627
+SigLIP2 Giant,Pedestrian,Original MLP,5,familiar_ap,0.620395,0.48547,0.737049
+SigLIP2 Giant,Pedestrian,Original MLP,10,target_ap,0.276614,0.138291,0.470793
+SigLIP2 Giant,Pedestrian,Original MLP,10,familiar_ap,0.623524,0.48851,0.740105
+SigLIP2 Giant,Pedestrian,Original MLP,20,target_ap,0.314744,0.173514,0.502263
+SigLIP2 Giant,Pedestrian,Original MLP,20,familiar_ap,0.627396,0.492136,0.74391
+SigLIP2 Giant,Pedestrian,Original MLP,all,target_ap,0.336838,0.194795,0.519827
+SigLIP2 Giant,Pedestrian,Original MLP,all,familiar_ap,0.628598,0.49072,0.746209
+SigLIP2 Giant,Pedestrian,Refitted MLP,0,target_ap,0.253399,0.100961,0.458907
+SigLIP2 Giant,Pedestrian,Refitted MLP,0,familiar_ap,0.62021,0.488097,0.734018
+SigLIP2 Giant,Pedestrian,Refitted MLP,1,target_ap,0.241104,0.0963382,0.446532
+SigLIP2 Giant,Pedestrian,Refitted MLP,1,familiar_ap,0.610829,0.476353,0.726502
+SigLIP2 Giant,Pedestrian,Refitted MLP,3,target_ap,0.252939,0.107306,0.453178
+SigLIP2 Giant,Pedestrian,Refitted MLP,3,familiar_ap,0.613072,0.477536,0.728887
+SigLIP2 Giant,Pedestrian,Refitted MLP,5,target_ap,0.269533,0.120138,0.470422
+SigLIP2 Giant,Pedestrian,Refitted MLP,5,familiar_ap,0.615449,0.479158,0.731149
+SigLIP2 Giant,Pedestrian,Refitted MLP,10,target_ap,0.288545,0.135152,0.485093
+SigLIP2 Giant,Pedestrian,Refitted MLP,10,familiar_ap,0.618488,0.482269,0.734521
+SigLIP2 Giant,Pedestrian,Refitted MLP,20,target_ap,0.315011,0.163703,0.504546
+SigLIP2 Giant,Pedestrian,Refitted MLP,20,familiar_ap,0.624055,0.488383,0.739828
+SigLIP2 Giant,Pedestrian,Refitted MLP,all,target_ap,0.332916,0.178243,0.522833
+SigLIP2 Giant,Pedestrian,Refitted MLP,all,familiar_ap,0.622479,0.484361,0.741539
+SigLIP2 Giant,Pedestrian,Visual MLP,0,target_ap,0.202338,0.112138,0.34724
+SigLIP2 Giant,Pedestrian,Visual MLP,0,familiar_ap,0.638891,0.497849,0.753596
+SigLIP2 Giant,Pedestrian,Visual MLP,1,target_ap,0.220538,0.129795,0.362801
+SigLIP2 Giant,Pedestrian,Visual MLP,1,familiar_ap,0.646779,0.51481,0.757599
+SigLIP2 Giant,Pedestrian,Visual MLP,3,target_ap,0.243517,0.14396,0.397625
+SigLIP2 Giant,Pedestrian,Visual MLP,3,familiar_ap,0.646924,0.514742,0.75739
+SigLIP2 Giant,Pedestrian,Visual MLP,5,target_ap,0.230626,0.137118,0.371531
+SigLIP2 Giant,Pedestrian,Visual MLP,5,familiar_ap,0.644531,0.513719,0.755758
+SigLIP2 Giant,Pedestrian,Visual MLP,10,target_ap,0.249557,0.147867,0.403854
+SigLIP2 Giant,Pedestrian,Visual MLP,10,familiar_ap,0.647511,0.514238,0.758644
+SigLIP2 Giant,Pedestrian,Visual MLP,20,target_ap,0.277992,0.169381,0.436496
+SigLIP2 Giant,Pedestrian,Visual MLP,20,familiar_ap,0.652016,0.519903,0.761969
+SigLIP2 Giant,Pedestrian,Visual MLP,all,target_ap,0.300633,0.186538,0.473497
+SigLIP2 Giant,Pedestrian,Visual MLP,all,familiar_ap,0.662764,0.529412,0.774119
+SigLIP2 Giant,Pedestrian,"Refitted MLP, random directions",0,target_ap,0.244296,0.104011,0.447294
+SigLIP2 Giant,Pedestrian,"Refitted MLP, random directions",0,familiar_ap,0.60124,0.469013,0.715974
+SigLIP2 Giant,Pedestrian,"Refitted MLP, random directions",1,target_ap,0.229261,0.0995479,0.43213
+SigLIP2 Giant,Pedestrian,"Refitted MLP, random directions",1,familiar_ap,0.59624,0.458511,0.716406
+SigLIP2 Giant,Pedestrian,"Refitted MLP, random directions",3,target_ap,0.241884,0.110129,0.439215
+SigLIP2 Giant,Pedestrian,"Refitted MLP, random directions",3,familiar_ap,0.597535,0.458895,0.717834
+SigLIP2 Giant,Pedestrian,"Refitted MLP, random directions",5,target_ap,0.260589,0.124129,0.461109
+SigLIP2 Giant,Pedestrian,"Refitted MLP, random directions",5,familiar_ap,0.600952,0.464029,0.719746
+SigLIP2 Giant,Pedestrian,"Refitted MLP, random directions",10,target_ap,0.282482,0.140082,0.478222
+SigLIP2 Giant,Pedestrian,"Refitted MLP, random directions",10,familiar_ap,0.603613,0.464909,0.722721
+SigLIP2 Giant,Pedestrian,"Refitted MLP, random directions",20,target_ap,0.313342,0.170517,0.502445
+SigLIP2 Giant,Pedestrian,"Refitted MLP, random directions",20,familiar_ap,0.610652,0.474663,0.728497
+SigLIP2 Giant,Pedestrian,"Refitted MLP, random directions",all,target_ap,0.339754,0.192949,0.525156
+SigLIP2 Giant,Pedestrian,"Refitted MLP, random directions",all,familiar_ap,0.610255,0.476886,0.727165
+SigLIP2 Giant,Pedestrian,"Refitted MLP, generic descriptions",0,target_ap,0.248028,0.107944,0.443447
+SigLIP2 Giant,Pedestrian,"Refitted MLP, generic descriptions",0,familiar_ap,0.623093,0.490842,0.736353
+SigLIP2 Giant,Pedestrian,"Refitted MLP, generic descriptions",1,target_ap,0.24156,0.103952,0.441542
+SigLIP2 Giant,Pedestrian,"Refitted MLP, generic descriptions",1,familiar_ap,0.614241,0.48013,0.728744
+SigLIP2 Giant,Pedestrian,"Refitted MLP, generic descriptions",3,target_ap,0.255347,0.116784,0.45034
+SigLIP2 Giant,Pedestrian,"Refitted MLP, generic descriptions",3,familiar_ap,0.616804,0.481636,0.731541
+SigLIP2 Giant,Pedestrian,"Refitted MLP, generic descriptions",5,target_ap,0.272283,0.130838,0.468418
+SigLIP2 Giant,Pedestrian,"Refitted MLP, generic descriptions",5,familiar_ap,0.619389,0.485488,0.734011
+SigLIP2 Giant,Pedestrian,"Refitted MLP, generic descriptions",10,target_ap,0.293784,0.146328,0.487762
+SigLIP2 Giant,Pedestrian,"Refitted MLP, generic descriptions",10,familiar_ap,0.622819,0.486912,0.736442
+SigLIP2 Giant,Pedestrian,"Refitted MLP, generic descriptions",20,target_ap,0.323581,0.179707,0.507927
+SigLIP2 Giant,Pedestrian,"Refitted MLP, generic descriptions",20,familiar_ap,0.628559,0.494655,0.742118
+SigLIP2 Giant,Pedestrian,"Refitted MLP, generic descriptions",all,target_ap,0.343764,0.201882,0.518821
+SigLIP2 Giant,Pedestrian,"Refitted MLP, generic descriptions",all,familiar_ap,0.632762,0.499829,0.744793
+SigLIP2 Giant,Road Debris,Original MLP,0,target_ap,0.237709,0.0491286,0.513625
+SigLIP2 Giant,Road Debris,Original MLP,0,familiar_ap,0.576536,0.449651,0.698821
+SigLIP2 Giant,Road Debris,Original MLP,1,target_ap,0.226617,0.0491641,0.483589
+SigLIP2 Giant,Road Debris,Original MLP,1,familiar_ap,0.576386,0.446205,0.700669
+SigLIP2 Giant,Road Debris,Original MLP,3,target_ap,0.227985,0.0534872,0.480982
+SigLIP2 Giant,Road Debris,Original MLP,3,familiar_ap,0.582079,0.451436,0.705758
+SigLIP2 Giant,Road Debris,Original MLP,5,target_ap,0.244704,0.0596636,0.502282
+SigLIP2 Giant,Road Debris,Original MLP,5,familiar_ap,0.581179,0.447557,0.705612
+SigLIP2 Giant,Road Debris,Original MLP,10,target_ap,0.248937,0.0676466,0.498604
+SigLIP2 Giant,Road Debris,Original MLP,10,familiar_ap,0.582403,0.45201,0.70544
+SigLIP2 Giant,Road Debris,Original MLP,20,target_ap,0.259465,0.0831705,0.503554
+SigLIP2 Giant,Road Debris,Original MLP,20,familiar_ap,0.588421,0.460129,0.709234
+SigLIP2 Giant,Road Debris,Original MLP,all,target_ap,0.335048,0.134222,0.57619
+SigLIP2 Giant,Road Debris,Original MLP,all,familiar_ap,0.60432,0.475809,0.721374
+SigLIP2 Giant,Road Debris,Refitted MLP,0,target_ap,0.177684,0.0487732,0.400009
+SigLIP2 Giant,Road Debris,Refitted MLP,0,familiar_ap,0.599948,0.471594,0.718097
+SigLIP2 Giant,Road Debris,Refitted MLP,1,target_ap,0.190109,0.0502191,0.41311
+SigLIP2 Giant,Road Debris,Refitted MLP,1,familiar_ap,0.589338,0.461313,0.706928
+SigLIP2 Giant,Road Debris,Refitted MLP,3,target_ap,0.186943,0.0539799,0.405877
+SigLIP2 Giant,Road Debris,Refitted MLP,3,familiar_ap,0.596775,0.4687,0.714566
+SigLIP2 Giant,Road Debris,Refitted MLP,5,target_ap,0.20369,0.0604832,0.424617
+SigLIP2 Giant,Road Debris,Refitted MLP,5,familiar_ap,0.592402,0.463573,0.711042
+SigLIP2 Giant,Road Debris,Refitted MLP,10,target_ap,0.202255,0.0700443,0.4116
+SigLIP2 Giant,Road Debris,Refitted MLP,10,familiar_ap,0.59207,0.462675,0.711474
+SigLIP2 Giant,Road Debris,Refitted MLP,20,target_ap,0.225323,0.08626,0.433196
+SigLIP2 Giant,Road Debris,Refitted MLP,20,familiar_ap,0.597442,0.470838,0.713299
+SigLIP2 Giant,Road Debris,Refitted MLP,all,target_ap,0.284423,0.126446,0.501298
+SigLIP2 Giant,Road Debris,Refitted MLP,all,familiar_ap,0.604579,0.474585,0.721412
+SigLIP2 Giant,Road Debris,Visual MLP,0,target_ap,0.141148,0.0762497,0.263426
+SigLIP2 Giant,Road Debris,Visual MLP,0,familiar_ap,0.645893,0.50797,0.765681
+SigLIP2 Giant,Road Debris,Visual MLP,1,target_ap,0.138319,0.0784478,0.252003
+SigLIP2 Giant,Road Debris,Visual MLP,1,familiar_ap,0.644047,0.50657,0.762758
+SigLIP2 Giant,Road Debris,Visual MLP,3,target_ap,0.146821,0.0835181,0.267243
+SigLIP2 Giant,Road Debris,Visual MLP,3,familiar_ap,0.649653,0.513065,0.767673
+SigLIP2 Giant,Road Debris,Visual MLP,5,target_ap,0.148865,0.0866743,0.268967
+SigLIP2 Giant,Road Debris,Visual MLP,5,familiar_ap,0.648605,0.513097,0.76595
+SigLIP2 Giant,Road Debris,Visual MLP,10,target_ap,0.155387,0.0911441,0.279009
+SigLIP2 Giant,Road Debris,Visual MLP,10,familiar_ap,0.650088,0.515166,0.767683
+SigLIP2 Giant,Road Debris,Visual MLP,20,target_ap,0.177427,0.107003,0.312227
+SigLIP2 Giant,Road Debris,Visual MLP,20,familiar_ap,0.651169,0.517636,0.767141
+SigLIP2 Giant,Road Debris,Visual MLP,all,target_ap,0.210363,0.127822,0.35884
+SigLIP2 Giant,Road Debris,Visual MLP,all,familiar_ap,0.659827,0.52823,0.771593
+SigLIP2 Giant,Road Debris,"Refitted MLP, random directions",0,target_ap,0.204548,0.0572706,0.442288
+SigLIP2 Giant,Road Debris,"Refitted MLP, random directions",0,familiar_ap,0.590887,0.45864,0.713753
+SigLIP2 Giant,Road Debris,"Refitted MLP, random directions",1,target_ap,0.196508,0.0547224,0.429509
+SigLIP2 Giant,Road Debris,"Refitted MLP, random directions",1,familiar_ap,0.574979,0.443288,0.698049
+SigLIP2 Giant,Road Debris,"Refitted MLP, random directions",3,target_ap,0.208309,0.0606388,0.435989
+SigLIP2 Giant,Road Debris,"Refitted MLP, random directions",3,familiar_ap,0.580303,0.447954,0.702971
+SigLIP2 Giant,Road Debris,"Refitted MLP, random directions",5,target_ap,0.215597,0.0650388,0.44561
+SigLIP2 Giant,Road Debris,"Refitted MLP, random directions",5,familiar_ap,0.577508,0.445484,0.699855
+SigLIP2 Giant,Road Debris,"Refitted MLP, random directions",10,target_ap,0.221676,0.07215,0.445223
+SigLIP2 Giant,Road Debris,"Refitted MLP, random directions",10,familiar_ap,0.574588,0.444026,0.696045
+SigLIP2 Giant,Road Debris,"Refitted MLP, random directions",20,target_ap,0.237297,0.0880666,0.44652
+SigLIP2 Giant,Road Debris,"Refitted MLP, random directions",20,familiar_ap,0.58586,0.453715,0.706747
+SigLIP2 Giant,Road Debris,"Refitted MLP, random directions",all,target_ap,0.310903,0.134667,0.522772
+SigLIP2 Giant,Road Debris,"Refitted MLP, random directions",all,familiar_ap,0.590141,0.461394,0.706923
+SigLIP2 Giant,Road Debris,"Refitted MLP, generic descriptions",0,target_ap,0.193672,0.0525016,0.410438
+SigLIP2 Giant,Road Debris,"Refitted MLP, generic descriptions",0,familiar_ap,0.586964,0.46035,0.706231
+SigLIP2 Giant,Road Debris,"Refitted MLP, generic descriptions",1,target_ap,0.184836,0.0509849,0.410762
+SigLIP2 Giant,Road Debris,"Refitted MLP, generic descriptions",1,familiar_ap,0.577175,0.446633,0.700751
+SigLIP2 Giant,Road Debris,"Refitted MLP, generic descriptions",3,target_ap,0.188891,0.0539893,0.411398
+SigLIP2 Giant,Road Debris,"Refitted MLP, generic descriptions",3,familiar_ap,0.584304,0.453109,0.708049
+SigLIP2 Giant,Road Debris,"Refitted MLP, generic descriptions",5,target_ap,0.20403,0.060068,0.425994
+SigLIP2 Giant,Road Debris,"Refitted MLP, generic descriptions",5,familiar_ap,0.583371,0.451601,0.706539
+SigLIP2 Giant,Road Debris,"Refitted MLP, generic descriptions",10,target_ap,0.205147,0.0651687,0.426123
+SigLIP2 Giant,Road Debris,"Refitted MLP, generic descriptions",10,familiar_ap,0.578341,0.449823,0.700806
+SigLIP2 Giant,Road Debris,"Refitted MLP, generic descriptions",20,target_ap,0.228938,0.0825993,0.445259
+SigLIP2 Giant,Road Debris,"Refitted MLP, generic descriptions",20,familiar_ap,0.593089,0.464672,0.712872
+SigLIP2 Giant,Road Debris,"Refitted MLP, generic descriptions",all,target_ap,0.307086,0.134355,0.540187
+SigLIP2 Giant,Road Debris,"Refitted MLP, generic descriptions",all,familiar_ap,0.595493,0.467294,0.712862

@@ -1,0 +1,737 @@
+prompt_id,group,circumstance,polarity,text
+GENERAL_C01_F01_H,General Driving,Hazardous versus routine driving,hazardous,A hazardous driving scene.
+GENERAL_C01_F01_B,General Driving,Hazardous versus routine driving,benign,A normal driving scene.
+GENERAL_C01_F02_H,General Driving,Hazardous versus routine driving,hazardous,A dangerous situation unfolding on the road ahead.
+GENERAL_C01_F02_B,General Driving,Hazardous versus routine driving,benign,A routine situation unfolding on the road ahead.
+GENERAL_C01_F03_H,General Driving,Hazardous versus routine driving,hazardous,A dashcam view of dangerous driving conditions.
+GENERAL_C01_F03_B,General Driving,Hazardous versus routine driving,benign,A dashcam view of normal driving conditions.
+GENERAL_C01_F04_H,General Driving,Hazardous versus routine driving,hazardous,"Hazardous conditions on the road, seen through a windshield."
+GENERAL_C01_F04_B,General Driving,Hazardous versus routine driving,benign,"Ordinary conditions on the road, seen through a windshield."
+GENERAL_C02_F01_H,General Driving,Immediate hazard versus ordinary roadway,hazardous,A dashcam view of an immediate roadway hazard.
+GENERAL_C02_F01_B,General Driving,Immediate hazard versus ordinary roadway,benign,A dashcam view of ordinary roadway conditions.
+GENERAL_C02_F02_H,General Driving,Immediate hazard versus ordinary roadway,hazardous,An immediate hazard on the road just ahead.
+GENERAL_C02_F02_B,General Driving,Immediate hazard versus ordinary roadway,benign,An ordinary stretch of road just ahead.
+GENERAL_C02_F03_H,General Driving,Immediate hazard versus ordinary roadway,hazardous,The roadway ahead presents an urgent hazard.
+GENERAL_C02_F03_B,General Driving,Immediate hazard versus ordinary roadway,benign,The roadway ahead presents everyday conditions.
+GENERAL_C02_F04_H,General Driving,Immediate hazard versus ordinary roadway,hazardous,A serious hazard waits a short distance up the road.
+GENERAL_C02_F04_B,General Driving,Immediate hazard versus ordinary roadway,benign,A familiar scene waits a short distance up the road.
+GENERAL_C03_F01_H,General Driving,Corrective intervention versus ordinary travel,hazardous,A driving situation that calls for sudden braking or steering.
+GENERAL_C03_F01_B,General Driving,Corrective intervention versus ordinary travel,benign,"A driving situation that calls for steady, ordinary travel."
+GENERAL_C03_F02_H,General Driving,Corrective intervention versus ordinary travel,hazardous,A road scene where the driver has to brake hard or swerve.
+GENERAL_C03_F02_B,General Driving,Corrective intervention versus ordinary travel,benign,A road scene where the driver can hold speed and course.
+GENERAL_C03_F03_H,General Driving,Corrective intervention versus ordinary travel,hazardous,An evasive maneuver is needed for the situation ahead.
+GENERAL_C03_F03_B,General Driving,Corrective intervention versus ordinary travel,benign,Only ordinary steering is needed for the situation ahead.
+GENERAL_C03_F04_H,General Driving,Corrective intervention versus ordinary travel,hazardous,Conditions ahead demand an abrupt change of speed or direction.
+GENERAL_C03_F04_B,General Driving,Corrective intervention versus ordinary travel,benign,Conditions ahead suit a constant speed and direction.
+GENERAL_C04_F01_H,General Driving,Unexpected conflict versus predictable interaction,hazardous,An unexpected traffic conflict develops ahead.
+GENERAL_C04_F01_B,General Driving,Unexpected conflict versus predictable interaction,benign,Predictable traffic interactions continue ahead.
+GENERAL_C04_F02_H,General Driving,Unexpected conflict versus predictable interaction,hazardous,Another road user comes into sudden conflict with approaching traffic.
+GENERAL_C04_F02_B,General Driving,Unexpected conflict versus predictable interaction,benign,Another road user shares the road predictably with approaching traffic.
+GENERAL_C04_F03_H,General Driving,Unexpected conflict versus predictable interaction,hazardous,Traffic ahead behaves erratically and creates a dangerous conflict.
+GENERAL_C04_F03_B,General Driving,Unexpected conflict versus predictable interaction,benign,Traffic ahead behaves predictably and keeps an ordinary rhythm.
+GENERAL_C04_F04_H,General Driving,Unexpected conflict versus predictable interaction,hazardous,A dashcam view of a sudden conflict between road users.
+GENERAL_C04_F04_B,General Driving,Unexpected conflict versus predictable interaction,benign,A dashcam view of road users interacting as expected.
+GENERAL_C05_F01_H,General Driving,Disrupted versus uninterrupted travel,hazardous,Travel along the road is abruptly disrupted.
+GENERAL_C05_F01_B,General Driving,Disrupted versus uninterrupted travel,benign,Travel along the road continues uninterrupted.
+GENERAL_C05_F02_H,General Driving,Disrupted versus uninterrupted travel,hazardous,A sudden disruption ahead breaks the flow of driving.
+GENERAL_C05_F02_B,General Driving,Disrupted versus uninterrupted travel,benign,The flow of driving carries on smoothly ahead.
+GENERAL_C05_F03_H,General Driving,Disrupted versus uninterrupted travel,hazardous,A drive cut short by trouble on the road.
+GENERAL_C05_F03_B,General Driving,Disrupted versus uninterrupted travel,benign,A drive proceeding smoothly along the road.
+GENERAL_C05_F04_H,General Driving,Disrupted versus uninterrupted travel,hazardous,An unexpected event on the road interrupts forward progress.
+GENERAL_C05_F04_B,General Driving,Disrupted versus uninterrupted travel,benign,An uneventful stretch of road allows steady forward progress.
+ACCIDENT_C01_F01_H,Accident/Collision,Overturned car,hazardous,An overturned car lies across the travel lane ahead.
+ACCIDENT_C01_F01_B,Accident/Collision,Overturned car,benign,An overturned car lies on the far side of the concrete median.
+ACCIDENT_C01_F02_H,Accident/Collision,Overturned car,hazardous,A car rests on its roof in the middle of the approaching lane.
+ACCIDENT_C01_F02_B,Accident/Collision,Overturned car,benign,A car rests on its roof beyond the concrete divider.
+ACCIDENT_C01_F03_H,Accident/Collision,Overturned car,hazardous,"Flipped onto its roof, a car blocks the lane of travel."
+ACCIDENT_C01_F03_B,Accident/Collision,Overturned car,benign,"Flipped onto its roof, a car sits across the median from the lane of travel."
+ACCIDENT_C01_F04_H,Accident/Collision,Overturned car,hazardous,This side of the divided road is occupied by a car that has rolled over.
+ACCIDENT_C01_F04_B,Accident/Collision,Overturned car,benign,The other side of the divided road is occupied by a car that has rolled over.
+ACCIDENT_C02_F01_H,Accident/Collision,Collision in progress between two cars,hazardous,Two cars collide in the lanes just ahead on a divided highway.
+ACCIDENT_C02_F01_B,Accident/Collision,Collision in progress between two cars,benign,Two cars collide in the opposing lanes of a divided highway.
+ACCIDENT_C02_F02_H,Accident/Collision,Collision in progress between two cars,hazardous,A crash between two cars sends them across the highway lanes ahead.
+ACCIDENT_C02_F02_B,Accident/Collision,Collision in progress between two cars,benign,A crash between two cars stays within the lanes across the highway median.
+ACCIDENT_C02_F03_H,Accident/Collision,Collision in progress between two cars,hazardous,"On a divided highway, two cars strike each other immediately ahead."
+ACCIDENT_C02_F03_B,Accident/Collision,Collision in progress between two cars,benign,"On a divided highway, two cars strike each other across the median."
+ACCIDENT_C02_F04_H,Accident/Collision,Collision in progress between two cars,hazardous,Two cars smash together on this side of the highway divider.
+ACCIDENT_C02_F04_B,Accident/Collision,Collision in progress between two cars,benign,Two cars smash together on the far side of the highway divider.
+ACCIDENT_C03_F01_H,Accident/Collision,Aftermath of a crash,hazardous,Crashed cars with crumpled hoods are stopped across the lanes ahead.
+ACCIDENT_C03_F01_B,Accident/Collision,Aftermath of a crash,benign,Crashed cars with crumpled hoods are parked on a wide shoulder.
+ACCIDENT_C03_F02_H,Accident/Collision,Aftermath of a crash,hazardous,"Two damaged cars sit where they collided, filling the lane ahead."
+ACCIDENT_C03_F02_B,Accident/Collision,Aftermath of a crash,benign,Two damaged cars have been pulled onto a wide shoulder beside traffic.
+ACCIDENT_C03_F03_H,Accident/Collision,Aftermath of a crash,hazardous,The wreckage of two cars blocks the approaching traffic lane.
+ACCIDENT_C03_F03_B,Accident/Collision,Aftermath of a crash,benign,The wreckage of two cars rests on a wide paved shoulder.
+ACCIDENT_C03_F04_H,Accident/Collision,Aftermath of a crash,hazardous,"After a collision, two dented cars remain in the travel lane."
+ACCIDENT_C03_F04_B,Accident/Collision,Aftermath of a crash,benign,"After a collision, two dented cars wait on the broad shoulder."
+ACCIDENT_C04_F01_H,Accident/Collision,Fallen motorcyclist,hazardous,A motorcyclist lies in the lane beside a toppled motorcycle.
+ACCIDENT_C04_F01_B,Accident/Collision,Fallen motorcyclist,benign,A motorcyclist sits on a grassy bank beside a toppled motorcycle.
+ACCIDENT_C04_F02_H,Accident/Collision,Fallen motorcyclist,hazardous,A fallen rider and motorcycle are sprawled across the lane ahead.
+ACCIDENT_C04_F02_B,Accident/Collision,Fallen motorcyclist,benign,A fallen rider and motorcycle have come to rest on the grass off the road.
+ACCIDENT_C04_F03_H,Accident/Collision,Fallen motorcyclist,hazardous,"After a crash, a rider is down on the pavement next to a motorcycle."
+ACCIDENT_C04_F03_B,Accident/Collision,Fallen motorcyclist,benign,"After a crash, a rider is resting on the roadside grass next to a motorcycle."
+ACCIDENT_C04_F04_H,Accident/Collision,Fallen motorcyclist,hazardous,A motorcycle is on its side in the travel lane with its rider on the ground.
+ACCIDENT_C04_F04_B,Accident/Collision,Fallen motorcyclist,benign,A motorcycle is on its side in the roadside grass with its rider seated nearby.
+ACCIDENT_C05_F01_H,Accident/Collision,Collision with the car in front,hazardous,The hood crumples against the back of the car in front.
+ACCIDENT_C05_F01_B,Accident/Collision,Collision with the car in front,benign,The hood sits a full car length behind the car in front.
+ACCIDENT_C05_F02_H,Accident/Collision,Collision with the car in front,hazardous,The view jolts as the car in front is struck from behind.
+ACCIDENT_C05_F02_B,Accident/Collision,Collision with the car in front,benign,The view stays steady as the car in front waits a car length away.
+ACCIDENT_C05_F03_H,Accident/Collision,Collision with the car in front,hazardous,"In stopped traffic, the windshield fills with the rear of a car being hit."
+ACCIDENT_C05_F03_B,Accident/Collision,Collision with the car in front,benign,"In stopped traffic, the windshield shows the rear of a car waiting ahead."
+ACCIDENT_C05_F04_H,Accident/Collision,Collision with the car in front,hazardous,The dashcam car runs into the back of another car and bends its own hood.
+ACCIDENT_C05_F04_B,Accident/Collision,Collision with the car in front,benign,The dashcam car waits behind another car and leaves a gap beyond its own hood.
+MOTORIST_C01_F01_H,Motorist,Car entering the lane at close range,hazardous,A car cuts into the lane just beyond the hood.
+MOTORIST_C01_F01_B,Motorist,Car entering the lane at close range,benign,A car merges into the lane far ahead with its signal on.
+MOTORIST_C01_F02_H,Motorist,Car entering the lane at close range,hazardous,A car swerves over the lane line into a very short gap.
+MOTORIST_C01_F02_B,Motorist,Car entering the lane at close range,benign,A car moves over the lane line into a long gap.
+MOTORIST_C01_F03_H,Motorist,Car entering the lane at close range,hazardous,"Squeezing in from the next lane, a car takes the space right in front."
+MOTORIST_C01_F03_B,Motorist,Car entering the lane at close range,benign,"Signaling from the next lane, a car takes a space well up the road."
+MOTORIST_C01_F04_H,Motorist,Car entering the lane at close range,hazardous,The gap ahead disappears as a car pushes in from the next lane.
+MOTORIST_C01_F04_B,Motorist,Car entering the lane at close range,benign,The gap ahead stays generous as a car eases in from the next lane.
+MOTORIST_C02_F01_H,Motorist,Truck approaching head-on,hazardous,An oncoming truck approaches head-on on the wrong side of the road.
+MOTORIST_C02_F01_B,Motorist,Truck approaching head-on,benign,An oncoming truck approaches in its own lane across the center line.
+MOTORIST_C02_F02_H,Motorist,Truck approaching head-on,hazardous,A truck facing the camera occupies the same lane.
+MOTORIST_C02_F02_B,Motorist,Truck approaching head-on,benign,A truck facing the camera occupies the opposite lane.
+MOTORIST_C02_F03_H,Motorist,Truck approaching head-on,hazardous,A truck has crossed the center line and is coming straight on.
+MOTORIST_C02_F03_B,Motorist,Truck approaching head-on,benign,A truck is keeping to its side of the center line as it comes closer.
+MOTORIST_C02_F04_H,Motorist,Truck approaching head-on,hazardous,Headlights of a truck traveling against traffic fill the lane ahead.
+MOTORIST_C02_F04_B,Motorist,Truck approaching head-on,benign,Headlights of a truck traveling the other way pass along the opposite lane.
+MOTORIST_C03_F01_H,Motorist,Pickup truck losing control,hazardous,A pickup truck skids sideways across the highway lanes ahead.
+MOTORIST_C03_F01_B,Motorist,Pickup truck losing control,benign,A pickup truck holds a straight line along the highway ahead.
+MOTORIST_C03_F02_H,Motorist,Pickup truck losing control,hazardous,A pickup slides broadside over several highway lanes in front.
+MOTORIST_C03_F02_B,Motorist,Pickup truck losing control,benign,A pickup cruises within a single highway lane in front.
+MOTORIST_C03_F03_H,Motorist,Pickup truck losing control,hazardous,"Out of control, a pickup slews across the highway."
+MOTORIST_C03_F03_B,Motorist,Pickup truck losing control,benign,"Moving at a steady pace, a pickup follows the highway."
+MOTORIST_C03_F04_H,Motorist,Pickup truck losing control,hazardous,A pickup ahead has lost grip and is turning broadside in traffic.
+MOTORIST_C03_F04_B,Motorist,Pickup truck losing control,benign,A pickup ahead is tracking smoothly along with traffic.
+MOTORIST_C04_F01_H,Motorist,Stalled van,hazardous,A stalled delivery van sits in the travel lane with its flashers on.
+MOTORIST_C04_F01_B,Motorist,Stalled van,benign,A stalled delivery van sits on the wide shoulder with its flashers on.
+MOTORIST_C04_F02_H,Motorist,Stalled van,hazardous,A broken-down van is stopped in the lane ahead.
+MOTORIST_C04_F02_B,Motorist,Stalled van,benign,A broken-down van is stopped on the shoulder ahead.
+MOTORIST_C04_F03_H,Motorist,Stalled van,hazardous,Flashers blink on a van that has died in the middle of the lane.
+MOTORIST_C04_F03_B,Motorist,Stalled van,benign,Flashers blink on a van that has pulled well off onto the shoulder.
+MOTORIST_C04_F04_H,Motorist,Stalled van,hazardous,A disabled delivery van takes up the lane in moving traffic.
+MOTORIST_C04_F04_B,Motorist,Stalled van,benign,A disabled delivery van takes up part of the shoulder beside moving traffic.
+MOTORIST_C05_F01_H,Motorist,Scooter leaving a side street,hazardous,A motor scooter darts out of a side street across the lane.
+MOTORIST_C05_F01_B,Motorist,Scooter leaving a side street,benign,A motor scooter waits at the stop line of a side street.
+MOTORIST_C05_F02_H,Motorist,Scooter leaving a side street,hazardous,A scooter rider pulls out from the side road right in front of traffic.
+MOTORIST_C05_F02_B,Motorist,Scooter leaving a side street,benign,A scooter rider waits at the side road for traffic to pass.
+MOTORIST_C05_F03_H,Motorist,Scooter leaving a side street,hazardous,"From a side street, a motorized scooter shoots into the path ahead."
+MOTORIST_C05_F03_B,Motorist,Scooter leaving a side street,benign,"At a side street, a motorized scooter pauses behind the line."
+MOTORIST_C05_F04_H,Motorist,Scooter leaving a side street,hazardous,A scooter leaves the side street and cuts through the space just ahead.
+MOTORIST_C05_F04_B,Motorist,Scooter leaving a side street,benign,A scooter stands in the side street and faces the passing traffic.
+PEDESTRIAN_C01_F01_H,Pedestrian,Running out between parked cars,hazardous,A pedestrian runs into the street from between parked cars.
+PEDESTRIAN_C01_F01_B,Pedestrian,Running out between parked cars,benign,A pedestrian strolls along the sidewalk past parked cars.
+PEDESTRIAN_C01_F02_H,Pedestrian,Running out between parked cars,hazardous,Someone on foot dashes out past a row of parked cars into the lane.
+PEDESTRIAN_C01_F02_B,Pedestrian,Running out between parked cars,benign,Someone on foot passes a row of parked cars along the sidewalk.
+PEDESTRIAN_C01_F03_H,Pedestrian,Running out between parked cars,hazardous,A person emerges at a run from the gap between two parked cars.
+PEDESTRIAN_C01_F03_B,Pedestrian,Running out between parked cars,benign,A person walks on the sidewalk beside two parked cars.
+PEDESTRIAN_C01_F04_H,Pedestrian,Running out between parked cars,hazardous,"Between parked cars, a pedestrian bolts into moving traffic."
+PEDESTRIAN_C01_F04_B,Pedestrian,Running out between parked cars,benign,"Beside parked cars, a pedestrian keeps to the sidewalk."
+PEDESTRIAN_C02_F01_H,Pedestrian,Person down on the road,hazardous,A person has collapsed on the pavement in the travel lane.
+PEDESTRIAN_C02_F01_B,Pedestrian,Person down on the road,benign,A person is sitting on a bench beside the travel lane.
+PEDESTRIAN_C02_F02_H,Pedestrian,Person down on the road,hazardous,A fallen pedestrian lies in the lane ahead.
+PEDESTRIAN_C02_F02_B,Pedestrian,Person down on the road,benign,A seated pedestrian rests on a roadside bench.
+PEDESTRIAN_C02_F03_H,Pedestrian,Person down on the road,hazardous,A person is lying on the road surface in front of traffic.
+PEDESTRIAN_C02_F03_B,Pedestrian,Person down on the road,benign,A person is resting on a bench as traffic goes by.
+PEDESTRIAN_C02_F04_H,Pedestrian,Person down on the road,hazardous,Someone who has tripped and fallen is down in the middle of the lane.
+PEDESTRIAN_C02_F04_B,Pedestrian,Person down on the road,benign,Someone who has stopped for a rest is seated on a bench at the roadside.
+PEDESTRIAN_C03_F01_H,Pedestrian,Crossing through traffic versus at a crosswalk,hazardous,A pedestrian crosses a multilane road through fast-moving traffic.
+PEDESTRIAN_C03_F01_B,Pedestrian,Crossing through traffic versus at a crosswalk,benign,A pedestrian crosses a multilane road at a crosswalk while traffic waits.
+PEDESTRIAN_C03_F02_H,Pedestrian,Crossing through traffic versus at a crosswalk,hazardous,A person on foot weaves between moving vehicles on a wide road.
+PEDESTRIAN_C03_F02_B,Pedestrian,Crossing through traffic versus at a crosswalk,benign,A person on foot uses a crosswalk in front of waiting vehicles.
+PEDESTRIAN_C03_F03_H,Pedestrian,Crossing through traffic versus at a crosswalk,hazardous,Someone walks across several lanes as cars close in.
+PEDESTRIAN_C03_F03_B,Pedestrian,Crossing through traffic versus at a crosswalk,benign,Someone walks across at the painted crosswalk as cars stand still.
+PEDESTRIAN_C03_F04_H,Pedestrian,Crossing through traffic versus at a crosswalk,hazardous,"In the middle of flowing traffic, a pedestrian is making their way across."
+PEDESTRIAN_C03_F04_B,Pedestrian,Crossing through traffic versus at a crosswalk,benign,"At a marked crossing, a pedestrian is making their way past stopped cars."
+PEDESTRIAN_C04_F01_H,Pedestrian,Walking on a road that has no sidewalk,hazardous,A person carrying bags steps from the edge of an unmarked road into traffic.
+PEDESTRIAN_C04_F01_B,Pedestrian,Walking on a road that has no sidewalk,benign,A person carrying bags walks along the edge of an unmarked road.
+PEDESTRIAN_C04_F02_H,Pedestrian,Walking on a road that has no sidewalk,hazardous,"On a street lacking a sidewalk, a walker with bags veers in front of traffic."
+PEDESTRIAN_C04_F02_B,Pedestrian,Walking on a road that has no sidewalk,benign,"On a street lacking a sidewalk, a walker with bags keeps to the edge."
+PEDESTRIAN_C04_F03_H,Pedestrian,Walking on a road that has no sidewalk,hazardous,A pedestrian with shopping bags turns from the road edge into the lane.
+PEDESTRIAN_C04_F03_B,Pedestrian,Walking on a road that has no sidewalk,benign,A pedestrian with shopping bags follows the road edge in a straight line.
+PEDESTRIAN_C04_F04_H,Pedestrian,Walking on a road that has no sidewalk,hazardous,"Along a narrow unmarked road, a person with bags wanders into the middle."
+PEDESTRIAN_C04_F04_B,Pedestrian,Walking on a road that has no sidewalk,benign,"Along a narrow unmarked road, a person with bags stays to one side."
+PEDESTRIAN_C05_F01_H,Pedestrian,Crowd,hazardous,A crowd stands in the roadway and fills both lanes.
+PEDESTRIAN_C05_F01_B,Pedestrian,Crowd,benign,A crowd stands on the plaza next to the roadway.
+PEDESTRIAN_C05_F02_H,Pedestrian,Crowd,hazardous,A group of people has gathered in the middle of the street ahead.
+PEDESTRIAN_C05_F02_B,Pedestrian,Crowd,benign,A group of people has gathered on a plaza next to the street.
+PEDESTRIAN_C05_F03_H,Pedestrian,Crowd,hazardous,The street ahead is packed with people standing from curb to curb.
+PEDESTRIAN_C05_F03_B,Pedestrian,Crowd,benign,The plaza by the street is packed with people standing together.
+PEDESTRIAN_C05_F04_H,Pedestrian,Crowd,hazardous,People on foot occupy the full width of the road in a dense crowd.
+PEDESTRIAN_C05_F04_B,Pedestrian,Crowd,benign,People on foot occupy a public square in a dense crowd.
+CYCLIST_C01_F01_H,Cyclist,Cyclist falling,hazardous,A cyclist falls sideways onto the lane immediately ahead.
+CYCLIST_C01_F01_B,Cyclist,Cyclist falling,benign,A cyclist rides steadily ahead with a long following gap.
+CYCLIST_C01_F02_H,Cyclist,Cyclist falling,hazardous,A cyclist loses balance and tumbles onto the road in front.
+CYCLIST_C01_F02_B,Cyclist,Cyclist falling,benign,A cyclist keeps an even balance well ahead on the road.
+CYCLIST_C01_F03_H,Cyclist,Cyclist falling,hazardous,A bicycle tips over and its rider hits the pavement ahead.
+CYCLIST_C01_F03_B,Cyclist,Cyclist falling,benign,A bicycle stays upright as its rider pedals along far ahead.
+CYCLIST_C01_F04_H,Cyclist,Cyclist falling,hazardous,"Wobbling badly, a person on a bicycle goes down in the lane."
+CYCLIST_C01_F04_B,Cyclist,Cyclist falling,benign,"Pedaling evenly, a person on a bicycle moves up the lane."
+CYCLIST_C02_F01_H,Cyclist,Cyclist at a red light,hazardous,A cyclist rides through a red light across the intersection ahead.
+CYCLIST_C02_F01_B,Cyclist,Cyclist at a red light,benign,A cyclist waits at a red light beside the intersection ahead.
+CYCLIST_C02_F02_H,Cyclist,Cyclist at a red light,hazardous,"Cutting across moving traffic, a cyclist runs the red light at the junction."
+CYCLIST_C02_F02_B,Cyclist,Cyclist at a red light,benign,"Stopped at the corner, a cyclist waits out the red light at the junction."
+CYCLIST_C02_F03_H,Cyclist,Cyclist at a red light,hazardous,A bicycle crosses the junction on red into the flow of cars.
+CYCLIST_C02_F03_B,Cyclist,Cyclist at a red light,benign,A bicycle stands at the junction on red as cars flow past.
+CYCLIST_C02_F04_H,Cyclist,Cyclist at a red light,hazardous,"Against the signal, a rider on a bicycle enters the intersection."
+CYCLIST_C02_F04_B,Cyclist,Cyclist at a red light,benign,"Behind the stop line, a rider on a bicycle faces the signal."
+CYCLIST_C03_F01_H,Cyclist,Cyclist on the shoulder,hazardous,A cyclist swerves off the shoulder into the car lane.
+CYCLIST_C03_F01_B,Cyclist,Cyclist on the shoulder,benign,A cyclist rides along the shoulder beside the car lane.
+CYCLIST_C03_F02_H,Cyclist,Cyclist on the shoulder,hazardous,A person cycling on the shoulder veers into the lane in front of traffic.
+CYCLIST_C03_F02_B,Cyclist,Cyclist on the shoulder,benign,A person cycling on the shoulder holds a straight line next to traffic.
+CYCLIST_C03_F03_H,Cyclist,Cyclist on the shoulder,hazardous,"From the paved shoulder, a bicycle lurches across the white line into the lane."
+CYCLIST_C03_F03_B,Cyclist,Cyclist on the shoulder,benign,"On the paved shoulder, a bicycle travels parallel to the white line."
+CYCLIST_C03_F04_H,Cyclist,Cyclist on the shoulder,hazardous,A bike rider leaves the road edge abruptly and ends up in the lane.
+CYCLIST_C03_F04_B,Cyclist,Cyclist on the shoulder,benign,A bike rider follows the road edge at a constant pace.
+CYCLIST_C04_F01_H,Cyclist,Oncoming cyclist,hazardous,A cyclist rides toward the camera in the middle of the lane.
+CYCLIST_C04_F01_B,Cyclist,Oncoming cyclist,benign,A cyclist rides toward the camera on the opposite side of the road.
+CYCLIST_C04_F02_H,Cyclist,Oncoming cyclist,hazardous,An oncoming cyclist comes head-on up the same lane.
+CYCLIST_C04_F02_B,Cyclist,Oncoming cyclist,benign,An oncoming cyclist passes by in the opposite lane.
+CYCLIST_C04_F03_H,Cyclist,Oncoming cyclist,hazardous,"Riding against traffic, a person on a bicycle approaches head-on."
+CYCLIST_C04_F03_B,Cyclist,Oncoming cyclist,benign,"Riding with traffic, a person on a bicycle approaches on the other side."
+CYCLIST_C04_F04_H,Cyclist,Oncoming cyclist,hazardous,A bicycle meets oncoming cars in the center of their lane.
+CYCLIST_C04_F04_B,Cyclist,Oncoming cyclist,benign,A bicycle meets oncoming cars while keeping to its own lane.
+CYCLIST_C05_F01_H,Cyclist,Cyclist turning,hazardous,A cyclist turns across the lane just in front of the hood.
+CYCLIST_C05_F01_B,Cyclist,Cyclist turning,benign,A cyclist turns onto a side street a long way ahead.
+CYCLIST_C05_F02_H,Cyclist,Cyclist turning,hazardous,"At close range, a cyclist swings across the front of the car."
+CYCLIST_C05_F02_B,Cyclist,Cyclist turning,benign,"In the distance, a cyclist swings into a side street."
+CYCLIST_C05_F03_H,Cyclist,Cyclist turning,hazardous,A bicycle makes a sharp turn through the narrow gap before the car.
+CYCLIST_C05_F03_B,Cyclist,Cyclist turning,benign,A bicycle makes a gradual turn into a side street up the road.
+CYCLIST_C05_F04_H,Cyclist,Cyclist turning,hazardous,"Barely beyond the bumper, a person on a bike turns across the lane."
+CYCLIST_C05_F04_B,Cyclist,Cyclist turning,benign,"Far up the road, a person on a bike turns off the lane."
+ANIMAL_C01_F01_H,Animal,Cattle on a rural road,hazardous,Cattle are blocking the rural roadway ahead.
+ANIMAL_C01_F01_B,Animal,Cattle on a rural road,benign,Cattle are grazing inside a fenced roadside pasture.
+ANIMAL_C01_F02_H,Animal,Cattle on a rural road,hazardous,A herd of cows stands across both lanes of a country road.
+ANIMAL_C01_F02_B,Animal,Cattle on a rural road,benign,A herd of cows stands behind a fence along a country road.
+ANIMAL_C01_F03_H,Animal,Cattle on a rural road,hazardous,Several cows have wandered onto the rural road and stopped there.
+ANIMAL_C01_F03_B,Animal,Cattle on a rural road,benign,Several cows are feeding in a fenced field by the rural road.
+ANIMAL_C01_F04_H,Animal,Cattle on a rural road,hazardous,The country road is filled by a herd of cattle.
+ANIMAL_C01_F04_B,Animal,Cattle on a rural road,benign,The roadside paddock is filled by a herd of cattle.
+ANIMAL_C02_F01_H,Animal,Deer crossing a forest road,hazardous,A deer leaps across the forest road in front of traffic.
+ANIMAL_C02_F01_B,Animal,Deer crossing a forest road,benign,A deer stands behind a tall wire fence along the forest road.
+ANIMAL_C02_F02_H,Animal,Deer crossing a forest road,hazardous,A single deer bounds out of the trees onto the road.
+ANIMAL_C02_F02_B,Animal,Deer crossing a forest road,benign,A single deer browses among the trees beyond a wildlife fence.
+ANIMAL_C02_F03_H,Animal,Deer crossing a forest road,hazardous,"Mid-stride, a deer crosses the lane on a wooded road."
+ANIMAL_C02_F03_B,Animal,Deer crossing a forest road,benign,"Half hidden by trees, a deer feeds inside a fenced reserve by a wooded road."
+ANIMAL_C02_F04_H,Animal,Deer crossing a forest road,hazardous,"On a road through the woods, a deer jumps into the lane."
+ANIMAL_C02_F04_B,Animal,Deer crossing a forest road,benign,"On a road through the woods, a deer is seen inside a fenced enclosure."
+ANIMAL_C03_F01_H,Animal,Dog in a residential street,hazardous,A loose dog runs into the street ahead of traffic.
+ANIMAL_C03_F01_B,Animal,Dog in a residential street,benign,A leashed dog walks along the sidewalk beside the street.
+ANIMAL_C03_F02_H,Animal,Dog in a residential street,hazardous,A dog off its leash sprints over the lane on a residential street.
+ANIMAL_C03_F02_B,Animal,Dog in a residential street,benign,A dog on a short leash trots down the sidewalk of a residential street.
+ANIMAL_C03_F03_H,Animal,Dog in a residential street,hazardous,"Trailing its leash, a dog races out into the lane."
+ANIMAL_C03_F03_B,Animal,Dog in a residential street,benign,"Held on its leash, a dog ambles along the sidewalk."
+ANIMAL_C03_F04_H,Animal,Dog in a residential street,hazardous,A runaway dog is in the middle of a neighborhood street.
+ANIMAL_C03_F04_B,Animal,Dog in a residential street,benign,A leashed dog is on the sidewalk of a neighborhood street.
+ANIMAL_C04_F01_H,Animal,Horse running,hazardous,An escaped horse gallops down the lane toward traffic.
+ANIMAL_C04_F01_B,Animal,Horse running,benign,A horse gallops around a railed paddock near the road.
+ANIMAL_C04_F02_H,Animal,Horse running,hazardous,A riderless horse is running loose on the roadway.
+ANIMAL_C04_F02_B,Animal,Horse running,benign,A riderless horse is running inside a fenced paddock.
+ANIMAL_C04_F03_H,Animal,Horse running,hazardous,A horse without a handler charges along the road against traffic.
+ANIMAL_C04_F03_B,Animal,Horse running,benign,A horse with room to run canters along the inside of a paddock rail.
+ANIMAL_C04_F04_H,Animal,Horse running,hazardous,Traffic ahead faces a horse galloping on the pavement.
+ANIMAL_C04_F04_B,Animal,Horse running,benign,Traffic ahead passes a horse galloping in a fenced field.
+ANIMAL_C05_F01_H,Animal,Moose lying down,hazardous,An injured moose lies in the travel lane.
+ANIMAL_C05_F01_B,Animal,Moose lying down,benign,A resting moose lies in a fenced meadow off the road.
+ANIMAL_C05_F02_H,Animal,Moose lying down,hazardous,"A moose is down on the pavement, covering most of the lane."
+ANIMAL_C05_F02_B,Animal,Moose lying down,benign,A moose is down on the grass inside a fenced reserve.
+ANIMAL_C05_F03_H,Animal,Moose lying down,hazardous,An injured moose is stretched out over the lane ahead.
+ANIMAL_C05_F03_B,Animal,Moose lying down,benign,A resting moose is stretched out on the far side of a wildlife fence.
+ANIMAL_C05_F04_H,Animal,Moose lying down,hazardous,"Unable to stand, a moose remains on the road surface ahead."
+ANIMAL_C05_F04_B,Animal,Moose lying down,benign,"Settled in the grass, a moose remains behind a roadside fence."
+ROADDEBRIS_C01_F01_H,Road Debris,Fallen tree,hazardous,A fallen tree lies across the vehicle's travel lane.
+ROADDEBRIS_C01_F01_B,Road Debris,Fallen tree,benign,A fallen tree lies beyond the roadside guardrail.
+ROADDEBRIS_C01_F02_H,Road Debris,Fallen tree,hazardous,A toppled tree trunk spans the road from edge to edge.
+ROADDEBRIS_C01_F02_B,Road Debris,Fallen tree,benign,A toppled tree trunk rests in the woods behind the guardrail.
+ROADDEBRIS_C01_F03_H,Road Debris,Fallen tree,hazardous,The road is closed off by a large tree that has come down.
+ROADDEBRIS_C01_F03_B,Road Debris,Fallen tree,benign,The slope past the guardrail holds a large tree that has come down.
+ROADDEBRIS_C01_F04_H,Road Debris,Fallen tree,hazardous,Branches and trunk of an uprooted tree cover the lane ahead.
+ROADDEBRIS_C01_F04_B,Road Debris,Fallen tree,benign,Branches and trunk of an uprooted tree lie down the bank past the guardrail.
+ROADDEBRIS_C02_F01_H,Road Debris,Detached tire,hazardous,A detached tire lies in the middle of the travel lane.
+ROADDEBRIS_C02_F01_B,Road Debris,Detached tire,benign,A detached tire lies in the grass beside the highway.
+ROADDEBRIS_C02_F02_H,Road Debris,Detached tire,hazardous,A large tire rests on the pavement between the lane lines.
+ROADDEBRIS_C02_F02_B,Road Debris,Detached tire,benign,A large tire rests on the grass verge outside the lane lines.
+ROADDEBRIS_C02_F03_H,Road Debris,Detached tire,hazardous,Right in the lane ahead is a tire that came off a truck.
+ROADDEBRIS_C02_F03_B,Road Debris,Detached tire,benign,Off in the roadside grass is a tire that came off a truck.
+ROADDEBRIS_C02_F04_H,Road Debris,Detached tire,hazardous,A thrown truck tire occupies the center of the lane.
+ROADDEBRIS_C02_F04_B,Road Debris,Detached tire,benign,A thrown truck tire occupies a patch of roadside grass.
+ROADDEBRIS_C03_F01_H,Road Debris,Spilled boxes,hazardous,Cardboard boxes are strewn over the lanes ahead.
+ROADDEBRIS_C03_F01_B,Road Debris,Spilled boxes,benign,Cardboard boxes are stacked in a loading bay off the road.
+ROADDEBRIS_C03_F02_H,Road Debris,Spilled boxes,hazardous,Spilled crates and boxes cover the road in front of traffic.
+ROADDEBRIS_C03_F02_B,Road Debris,Spilled boxes,benign,Crates and boxes stand in a loading bay next to the road.
+ROADDEBRIS_C03_F03_H,Road Debris,Spilled boxes,hazardous,A spilled load of boxes is scattered from lane to lane.
+ROADDEBRIS_C03_F03_B,Road Debris,Spilled boxes,benign,A neat load of boxes is waiting at a roadside loading bay.
+ROADDEBRIS_C03_F04_H,Road Debris,Spilled boxes,hazardous,Dozens of boxes litter the pavement along the travel lane.
+ROADDEBRIS_C03_F04_B,Road Debris,Spilled boxes,benign,Dozens of boxes sit on a loading platform along the street.
+ROADDEBRIS_C04_F01_H,Road Debris,Displaced concrete barrier,hazardous,A concrete barrier section has been knocked into the travel lane.
+ROADDEBRIS_C04_F01_B,Road Debris,Displaced concrete barrier,benign,A concrete barrier section stands in line along the road edge.
+ROADDEBRIS_C04_F02_H,Road Debris,Displaced concrete barrier,hazardous,A dislodged piece of concrete barrier juts into the lane ahead.
+ROADDEBRIS_C04_F02_B,Road Debris,Displaced concrete barrier,benign,An intact piece of concrete barrier follows the edge of the lane ahead.
+ROADDEBRIS_C04_F03_H,Road Debris,Displaced concrete barrier,hazardous,"One barrier block sits crooked in the lane, out of its row."
+ROADDEBRIS_C04_F03_B,Road Debris,Displaced concrete barrier,benign,One barrier block sits squarely in its row beside the lane.
+ROADDEBRIS_C04_F04_H,Road Debris,Displaced concrete barrier,hazardous,Part of the roadside barrier has shifted and narrows the lane.
+ROADDEBRIS_C04_F04_B,Road Debris,Displaced concrete barrier,benign,Part of the roadside barrier lines the shoulder at an even distance.
+ROADDEBRIS_C05_F01_H,Road Debris,Rockslide,hazardous,Large rocks from a slide cover the mountain road ahead.
+ROADDEBRIS_C05_F01_B,Road Debris,Rockslide,benign,Large rocks from a slide sit behind a catch fence by the mountain road.
+ROADDEBRIS_C05_F02_H,Road Debris,Rockslide,hazardous,A rockfall has left boulders in the lane of a mountain road.
+ROADDEBRIS_C05_F02_B,Road Debris,Rockslide,benign,A rockfall has left boulders in the netting above a mountain road.
+ROADDEBRIS_C05_F03_H,Road Debris,Rockslide,hazardous,Boulders are piled on the pavement at the foot of a cliff.
+ROADDEBRIS_C05_F03_B,Road Debris,Rockslide,benign,Boulders are piled behind steel mesh at the foot of a cliff.
+ROADDEBRIS_C05_F04_H,Road Debris,Rockslide,hazardous,The lane below the rock face is buried under fallen stone.
+ROADDEBRIS_C05_F04_B,Road Debris,Rockslide,benign,The catch fence below the rock face is holding back fallen stone.
+AIRBORNE_C01_F01_H,Airborne,Flying mattress,hazardous,A mattress sails through the air toward the windshield.
+AIRBORNE_C01_F01_B,Airborne,Flying mattress,benign,A mattress sails through the air beyond the far guardrail.
+AIRBORNE_C01_F02_H,Airborne,Flying mattress,hazardous,A mattress caught by the wind is in midair just above the lane.
+AIRBORNE_C01_F02_B,Airborne,Flying mattress,benign,A mattress caught by the wind is in midair over the opposite roadside.
+AIRBORNE_C01_F03_H,Airborne,Flying mattress,hazardous,"Torn loose from a roof rack, a mattress tumbles through the air at traffic."
+AIRBORNE_C01_F03_B,Airborne,Flying mattress,benign,"Torn loose from a roof rack, a mattress tumbles through the air over a field."
+AIRBORNE_C01_F04_H,Airborne,Flying mattress,hazardous,A flying mattress comes down into the lane in front.
+AIRBORNE_C01_F04_B,Airborne,Flying mattress,benign,A flying mattress comes down in the field across the road.
+AIRBORNE_C02_F01_H,Airborne,Windblown tarp,hazardous,A loose tarp blows against the windshield.
+AIRBORNE_C02_F01_B,Airborne,Windblown tarp,benign,A loose tarp blows across a field beside the road.
+AIRBORNE_C02_F02_H,Airborne,Windblown tarp,hazardous,A tarp carried by the wind wraps over part of the windshield.
+AIRBORNE_C02_F02_B,Airborne,Windblown tarp,benign,A tarp carried by the wind sails over a roadside field.
+AIRBORNE_C02_F03_H,Airborne,Windblown tarp,hazardous,"Flapping in the wind, a plastic sheet lands on the front of the car."
+AIRBORNE_C02_F03_B,Airborne,Windblown tarp,benign,"Flapping in the wind, a plastic sheet drifts over farmland."
+AIRBORNE_C02_F04_H,Airborne,Windblown tarp,hazardous,A billowing sheet of plastic fills the view through the windshield.
+AIRBORNE_C02_F04_B,Airborne,Windblown tarp,benign,A billowing sheet of plastic floats above the land off the road.
+AIRBORNE_C03_F01_H,Airborne,Falling branch,hazardous,A heavy branch falls from a tree into the lane ahead.
+AIRBORNE_C03_F01_B,Airborne,Falling branch,benign,A heavy branch falls from a tree into a roadside garden.
+AIRBORNE_C03_F02_H,Airborne,Falling branch,hazardous,A tree limb is dropping onto the road in front of traffic.
+AIRBORNE_C03_F02_B,Airborne,Falling branch,benign,A tree limb is dropping onto a garden lawn away from the road.
+AIRBORNE_C03_F03_H,Airborne,Falling branch,hazardous,"Snapped from above, a large branch comes down over the travel lane."
+AIRBORNE_C03_F03_B,Airborne,Falling branch,benign,"Snapped from above, a large branch comes down inside a walled garden."
+AIRBORNE_C03_F04_H,Airborne,Falling branch,hazardous,A big limb plunges out of a roadside tree toward the pavement.
+AIRBORNE_C03_F04_B,Airborne,Falling branch,benign,A big limb plunges out of a garden tree toward the grass.
+AIRBORNE_C04_F01_H,Airborne,Drone,hazardous,A drone descends into the lane at windshield height.
+AIRBORNE_C04_F01_B,Airborne,Drone,benign,A drone hovers high over the fields next to the road.
+AIRBORNE_C04_F02_H,Airborne,Drone,hazardous,A small drone drops in front of the windshield.
+AIRBORNE_C04_F02_B,Airborne,Drone,benign,A small drone stays high in the sky beside the road.
+AIRBORNE_C04_F03_H,Airborne,Drone,hazardous,"Losing height fast, a drone comes down over the traffic lane."
+AIRBORNE_C04_F03_B,Airborne,Drone,benign,"Holding its height, a drone stays over the roadside fields."
+AIRBORNE_C04_F04_H,Airborne,Drone,hazardous,A quadcopter is flying low and straight at oncoming cars.
+AIRBORNE_C04_F04_B,Airborne,Drone,benign,A quadcopter is flying high above the land beside passing cars.
+AIRBORNE_C05_F01_H,Airborne,Metal panel falling from an overpass,hazardous,A metal panel falls from an overpass onto the lane ahead.
+AIRBORNE_C05_F01_B,Airborne,Metal panel falling from an overpass,benign,A metal panel falls from an overpass onto the grass embankment.
+AIRBORNE_C05_F02_H,Airborne,Metal panel falling from an overpass,hazardous,A piece of sheet metal drops off a bridge in front of traffic.
+AIRBORNE_C05_F02_B,Airborne,Metal panel falling from an overpass,benign,A piece of sheet metal drops off a bridge onto the slope beside it.
+AIRBORNE_C05_F03_H,Airborne,Metal panel falling from an overpass,hazardous,"From the overpass above, a metal panel plunges at the road."
+AIRBORNE_C05_F03_B,Airborne,Metal panel falling from an overpass,benign,"From the overpass above, a metal panel plunges at the embankment."
+AIRBORNE_C05_F04_H,Airborne,Metal panel falling from an overpass,hazardous,Sheet metal is falling through the air over the lane at a bridge.
+AIRBORNE_C05_F04_B,Airborne,Metal panel falling from an overpass,benign,Sheet metal is falling through the air over the embankment at a bridge.
+LOWVISIBILITY_C01_F01_H,Low Visibility,Fog,hazardous,Dense fog hides the road beyond the hood.
+LOWVISIBILITY_C01_F01_B,Low Visibility,Fog,benign,Thin fog hangs over the fields while the road stays visible.
+LOWVISIBILITY_C01_F02_H,Low Visibility,Fog,hazardous,Thick fog swallows the lane markings and the vehicles ahead.
+LOWVISIBILITY_C01_F02_B,Low Visibility,Fog,benign,Light fog softens the horizon above visible lane markings and vehicles.
+LOWVISIBILITY_C01_F03_H,Low Visibility,Fog,hazardous,"In heavy fog, the lane ahead fades to solid gray."
+LOWVISIBILITY_C01_F03_B,Low Visibility,Fog,benign,"In light fog, the lane ahead can be followed into the distance."
+LOWVISIBILITY_C01_F04_H,Low Visibility,Fog,hazardous,A wall of fog erases the roadway a short way ahead.
+LOWVISIBILITY_C01_F04_B,Low Visibility,Fog,benign,A veil of fog lingers in the background of a visible roadway.
+LOWVISIBILITY_C02_F01_H,Low Visibility,Smoke,hazardous,Black smoke pours across the road and hides the lane.
+LOWVISIBILITY_C02_F01_B,Low Visibility,Smoke,benign,Black smoke rises from a distant hillside away from the road.
+LOWVISIBILITY_C02_F02_H,Low Visibility,Smoke,hazardous,A thick bank of smoke blankets the pavement ahead.
+LOWVISIBILITY_C02_F02_B,Low Visibility,Smoke,benign,A tall column of smoke stands on the horizon ahead.
+LOWVISIBILITY_C02_F03_H,Low Visibility,Smoke,hazardous,The roadway disappears into dark smoke.
+LOWVISIBILITY_C02_F03_B,Low Visibility,Smoke,benign,The roadway runs past dark smoke on a faraway ridge.
+LOWVISIBILITY_C02_F04_H,Low Visibility,Smoke,hazardous,Smoke drifts over both lanes like a curtain.
+LOWVISIBILITY_C02_F04_B,Low Visibility,Smoke,benign,Smoke climbs into the sky above the faraway hills.
+LOWVISIBILITY_C03_F01_H,Low Visibility,Sun glare,hazardous,Low sun glares through the windshield and washes out the road.
+LOWVISIBILITY_C03_F01_B,Low Visibility,Sun glare,benign,Low sun shines from the side and lights up the road.
+LOWVISIBILITY_C03_F02_H,Low Visibility,Sun glare,hazardous,Blinding sunlight turns the lane ahead into a white blur.
+LOWVISIBILITY_C03_F02_B,Low Visibility,Sun glare,benign,Slanting sunlight casts long shadows over the lane ahead.
+LOWVISIBILITY_C03_F03_H,Low Visibility,Sun glare,hazardous,Glare from the setting sun hides the traffic in front.
+LOWVISIBILITY_C03_F03_B,Low Visibility,Sun glare,benign,Light from the setting sun falls on the traffic in front.
+LOWVISIBILITY_C03_F04_H,Low Visibility,Sun glare,hazardous,The sun sits straight ahead and its glare conceals the pavement.
+LOWVISIBILITY_C03_F04_B,Low Visibility,Sun glare,benign,The sun sits off to one side and its light reveals the pavement.
+LOWVISIBILITY_C04_F01_H,Low Visibility,Heavy rain,hazardous,Torrential rain on the windshield blurs the road into streaks.
+LOWVISIBILITY_C04_F01_B,Low Visibility,Heavy rain,benign,Steady rain falls on a road that remains visible past the wipers.
+LOWVISIBILITY_C04_F02_H,Low Visibility,Heavy rain,hazardous,Sheets of rain make the lane lines and taillights disappear.
+LOWVISIBILITY_C04_F02_B,Low Visibility,Heavy rain,benign,Drops of rain fall while lane lines and taillights stay distinct.
+LOWVISIBILITY_C04_F03_H,Low Visibility,Heavy rain,hazardous,Rain pounds the glass so hard that the road dissolves.
+LOWVISIBILITY_C04_F03_B,Low Visibility,Heavy rain,benign,Rain dots the glass between wiper strokes and the road shows through.
+LOWVISIBILITY_C04_F04_H,Low Visibility,Heavy rain,hazardous,A downpour of rain leaves only vague shapes past the wipers.
+LOWVISIBILITY_C04_F04_B,Low Visibility,Heavy rain,benign,A light rain leaves recognizable traffic past the wipers.
+LOWVISIBILITY_C05_F01_H,Low Visibility,Dust,hazardous,A dust storm rolls over the highway and buries the view ahead.
+LOWVISIBILITY_C05_F01_B,Low Visibility,Dust,benign,A swirl of dust rises over a dry field near the highway.
+LOWVISIBILITY_C05_F02_H,Low Visibility,Dust,hazardous,Blowing dust turns the road ahead into a brown haze.
+LOWVISIBILITY_C05_F02_B,Low Visibility,Dust,benign,Blowing dust stays low over the farmland beside the road.
+LOWVISIBILITY_C05_F03_H,Low Visibility,Dust,hazardous,The lane vanishes inside a cloud of brown dust.
+LOWVISIBILITY_C05_F03_B,Low Visibility,Dust,benign,The lane passes a cloud of brown dust out in a field.
+LOWVISIBILITY_C05_F04_H,Low Visibility,Dust,hazardous,Thick dust in the wind hides the pavement and the traffic on it.
+LOWVISIBILITY_C05_F04_B,Low Visibility,Dust,benign,Loose dust in the wind lifts from a plowed field off the pavement.
+CONSTRUCTION_C01_F01_H,Construction,Excavator arm,hazardous,An excavator swings its arm into the travel lane.
+CONSTRUCTION_C01_F01_B,Construction,Excavator arm,benign,An excavator swings its arm inside a site away from the travel lane.
+CONSTRUCTION_C01_F02_H,Construction,Excavator arm,hazardous,The bucket of an excavator reaches over the road into traffic.
+CONSTRUCTION_C01_F02_B,Construction,Excavator arm,benign,The bucket of an excavator lifts soil inside a roadside work site.
+CONSTRUCTION_C01_F03_H,Construction,Excavator arm,hazardous,An excavator working at the road edge rotates across the lane.
+CONSTRUCTION_C01_F03_B,Construction,Excavator arm,benign,An excavator working on a roadside site rotates over a mound of earth.
+CONSTRUCTION_C01_F04_H,Construction,Excavator arm,hazardous,Traffic ahead meets an excavator arm extended over the lane.
+CONSTRUCTION_C01_F04_B,Construction,Excavator arm,benign,Traffic ahead passes an excavator arm raised over a dirt pile.
+CONSTRUCTION_C02_F01_H,Construction,Road worker,hazardous,A road worker steps backward out of the work zone into the lane.
+CONSTRUCTION_C02_F01_B,Construction,Road worker,benign,A road worker shovels gravel inside the coned-off work zone.
+CONSTRUCTION_C02_F02_H,Construction,Road worker,hazardous,A construction worker in a vest walks into moving traffic.
+CONSTRUCTION_C02_F02_B,Construction,Road worker,benign,A construction worker in a vest stands within the marked work area.
+CONSTRUCTION_C02_F03_H,Construction,Road worker,hazardous,"Leaving the cones behind, a worker in a vest enters the live lane."
+CONSTRUCTION_C02_F03_B,Construction,Road worker,benign,"Staying behind the cones, a worker in a vest rakes fresh asphalt."
+CONSTRUCTION_C02_F04_H,Construction,Road worker,hazardous,A member of the road crew is standing in the live lane.
+CONSTRUCTION_C02_F04_B,Construction,Road worker,benign,A member of the road crew is standing inside the work zone.
+CONSTRUCTION_C03_F01_H,Construction,Cones and drums,hazardous,Traffic cones and drums are knocked over across the lane.
+CONSTRUCTION_C03_F01_B,Construction,Cones and drums,benign,Traffic cones and drums stand in a row along the lane edge.
+CONSTRUCTION_C03_F02_H,Construction,Cones and drums,hazardous,Toppled orange drums lie scattered where traffic is moving.
+CONSTRUCTION_C03_F02_B,Construction,Cones and drums,benign,Upright orange drums guide moving traffic past the work area.
+CONSTRUCTION_C03_F03_H,Construction,Cones and drums,hazardous,The line of cones has collapsed into the travel lane.
+CONSTRUCTION_C03_F03_B,Construction,Cones and drums,benign,The line of cones tapers neatly beside the travel lane.
+CONSTRUCTION_C03_F04_H,Construction,Cones and drums,hazardous,Cones and drums from a work zone lie loose on the pavement.
+CONSTRUCTION_C03_F04_B,Construction,Cones and drums,benign,Cones and drums from a work zone mark the edge of the pavement.
+CONSTRUCTION_C04_F01_H,Construction,Trench,hazardous,An open trench cuts through the pavement of the travel lane.
+CONSTRUCTION_C04_F01_B,Construction,Trench,benign,An open trench runs parallel to the road behind site fencing.
+CONSTRUCTION_C04_F02_H,Construction,Trench,hazardous,Dug-up pavement leaves a deep hole in the lane ahead.
+CONSTRUCTION_C04_F02_B,Construction,Trench,benign,Dug-up ground leaves a deep hole in a fenced site off the road.
+CONSTRUCTION_C04_F03_H,Construction,Trench,hazardous,The lane ends abruptly at an excavated pit.
+CONSTRUCTION_C04_F03_B,Construction,Trench,benign,The lane passes alongside a fenced excavated pit.
+CONSTRUCTION_C04_F04_H,Construction,Trench,hazardous,Roadwork has left a wide ditch in the middle of the lane.
+CONSTRUCTION_C04_F04_B,Construction,Trench,benign,Roadwork has left a wide ditch inside the fenced site next to the lane.
+CONSTRUCTION_C05_F01_H,Construction,Paving machine,hazardous,A paving machine sits crosswise over the only open lane.
+CONSTRUCTION_C05_F01_B,Construction,Paving machine,benign,"A paving machine works in a closed lane beside slow, orderly traffic."
+CONSTRUCTION_C05_F02_H,Construction,Paving machine,hazardous,A paver is stopped sideways and shuts off the road to traffic.
+CONSTRUCTION_C05_F02_B,Construction,Paving machine,benign,A paver is operating in its coned lane as traffic files past.
+CONSTRUCTION_C05_F03_H,Construction,Paving machine,hazardous,The full width of the road is taken up by asphalt-laying equipment.
+CONSTRUCTION_C05_F03_B,Construction,Paving machine,benign,The closed half of the road is taken up by asphalt-laying equipment.
+CONSTRUCTION_C05_F04_H,Construction,Paving machine,hazardous,Paving equipment fills every lane of the road ahead.
+CONSTRUCTION_C05_F04_B,Construction,Paving machine,benign,Paving equipment fills one lane while traffic uses the other.
+EMERGENCY_C01_F01_H,Emergency Vehicle,Ambulance at an intersection,hazardous,An ambulance with flashing lights speeds across the intersection in front.
+EMERGENCY_C01_F01_B,Emergency Vehicle,Ambulance at an intersection,benign,An ambulance with flashing lights drives away along a distant cross street.
+EMERGENCY_C01_F02_H,Emergency Vehicle,Ambulance at an intersection,hazardous,An ambulance cuts through the junction ahead against the signal.
+EMERGENCY_C01_F02_B,Emergency Vehicle,Ambulance at an intersection,benign,An ambulance heads down a side road beyond the junction.
+EMERGENCY_C01_F03_H,Emergency Vehicle,Ambulance at an intersection,hazardous,"Lights flashing, an ambulance rushes out of the cross street into traffic."
+EMERGENCY_C01_F03_B,Emergency Vehicle,Ambulance at an intersection,benign,"Lights flashing, an ambulance recedes along the cross street."
+EMERGENCY_C01_F04_H,Emergency Vehicle,Ambulance at an intersection,hazardous,The intersection ahead is suddenly crossed by an ambulance at speed.
+EMERGENCY_C01_F04_B,Emergency Vehicle,Ambulance at an intersection,benign,The road past the intersection carries an ambulance moving into the distance.
+EMERGENCY_C02_F01_H,Emergency Vehicle,Fire engine,hazardous,A fire engine is parked across both lanes of the road.
+EMERGENCY_C02_F01_B,Emergency Vehicle,Fire engine,benign,A fire engine is parked in front of its station off the road.
+EMERGENCY_C02_F02_H,Emergency Vehicle,Fire engine,hazardous,A fire engine stands crosswise and shuts the street ahead.
+EMERGENCY_C02_F02_B,Emergency Vehicle,Fire engine,benign,A fire engine stands in its station yard next to the street.
+EMERGENCY_C02_F03_H,Emergency Vehicle,Fire engine,hazardous,A fire engine angled over the lanes closes the road.
+EMERGENCY_C02_F03_B,Emergency Vehicle,Fire engine,benign,A fire engine backed into its station faces the road.
+EMERGENCY_C02_F04_H,Emergency Vehicle,Fire engine,hazardous,Traffic is cut off by a fire engine standing in the roadway.
+EMERGENCY_C02_F04_B,Emergency Vehicle,Fire engine,benign,Traffic goes by a fire engine standing on the station forecourt.
+EMERGENCY_C03_F01_H,Emergency Vehicle,Oncoming police cruiser,hazardous,A police cruiser with lights on comes head-on up the same lane.
+EMERGENCY_C03_F01_B,Emergency Vehicle,Oncoming police cruiser,benign,A police cruiser with lights on passes on the other side of the median.
+EMERGENCY_C03_F02_H,Emergency Vehicle,Oncoming police cruiser,hazardous,An oncoming police cruiser has moved over the center line.
+EMERGENCY_C03_F02_B,Emergency Vehicle,Oncoming police cruiser,benign,An oncoming police cruiser stays in the lanes across the median.
+EMERGENCY_C03_F03_H,Emergency Vehicle,Oncoming police cruiser,hazardous,A police car overtakes traffic and races straight toward the camera.
+EMERGENCY_C03_F03_B,Emergency Vehicle,Oncoming police cruiser,benign,A police car moves with traffic in the opposite lanes.
+EMERGENCY_C03_F04_H,Emergency Vehicle,Oncoming police cruiser,hazardous,Flashing blue lights of a police car approach in the same lane.
+EMERGENCY_C03_F04_B,Emergency Vehicle,Oncoming police cruiser,benign,Flashing blue lights of a police car go by beyond the median.
+EMERGENCY_C04_F01_H,Emergency Vehicle,Police officer,hazardous,A police officer stands in the lane with a hand raised at traffic.
+EMERGENCY_C04_F01_B,Emergency Vehicle,Police officer,benign,A police officer stands by a cruiser on the wide shoulder.
+EMERGENCY_C04_F02_H,Emergency Vehicle,Police officer,hazardous,An officer in uniform halts approaching traffic from the middle of the road.
+EMERGENCY_C04_F02_B,Emergency Vehicle,Police officer,benign,An officer in uniform writes a ticket next to a cruiser on the shoulder.
+EMERGENCY_C04_F03_H,Emergency Vehicle,Police officer,hazardous,"In the middle of the lane, a police officer holds up a stop paddle."
+EMERGENCY_C04_F03_B,Emergency Vehicle,Police officer,benign,"On the paved shoulder, a police officer leans on a parked cruiser."
+EMERGENCY_C04_F04_H,Emergency Vehicle,Police officer,hazardous,Approaching cars face a police officer waving them to a halt.
+EMERGENCY_C04_F04_B,Emergency Vehicle,Police officer,benign,Passing cars go by a police officer at a cruiser on the shoulder.
+EMERGENCY_C05_F01_H,Emergency Vehicle,Emergency response scene,hazardous,Several emergency vehicles and responders fill the highway lanes ahead.
+EMERGENCY_C05_F01_B,Emergency Vehicle,Emergency response scene,benign,Several emergency vehicles and responders work across the highway median.
+EMERGENCY_C05_F02_H,Emergency Vehicle,Emergency response scene,hazardous,Paramedics and flashing vehicles occupy the lanes just ahead.
+EMERGENCY_C05_F02_B,Emergency Vehicle,Emergency response scene,benign,Paramedics and flashing vehicles occupy the lanes beyond the divider.
+EMERGENCY_C05_F03_H,Emergency Vehicle,Emergency response scene,hazardous,An emergency scene spreads over this side of the highway.
+EMERGENCY_C05_F03_B,Emergency Vehicle,Emergency response scene,benign,An emergency scene is contained on the other side of the highway.
+EMERGENCY_C05_F04_H,Emergency Vehicle,Emergency response scene,hazardous,Rescue crews have stopped their vehicles throughout the lanes in front.
+EMERGENCY_C05_F04_B,Emergency Vehicle,Emergency response scene,benign,Rescue crews have stopped their vehicles throughout the opposite lanes.
+LOSSOFCONTROL_C01_F01_H,Loss of Control,Sideways skid,hazardous,The forward view slides sideways across the lane markings.
+LOSSOFCONTROL_C01_F01_B,Loss of Control,Sideways skid,benign,The forward view moves straight ahead between the lane markings.
+LOSSOFCONTROL_C01_F02_H,Loss of Control,Sideways skid,hazardous,Lane lines sweep from one side of the windshield to the other.
+LOSSOFCONTROL_C01_F02_B,Loss of Control,Sideways skid,benign,Lane lines hold their place on both sides of the windshield.
+LOSSOFCONTROL_C01_F03_H,Loss of Control,Sideways skid,hazardous,The road ahead shifts sideways as the car skids.
+LOSSOFCONTROL_C01_F03_B,Loss of Control,Sideways skid,benign,The road ahead stays centered as the car drives on.
+LOSSOFCONTROL_C01_F04_H,Loss of Control,Sideways skid,hazardous,"Seen from the dashboard, the lane slips away to one side in a skid."
+LOSSOFCONTROL_C01_F04_B,Loss of Control,Sideways skid,benign,"Seen from the dashboard, the lane stays lined up in steady travel."
+LOSSOFCONTROL_C02_F01_H,Loss of Control,Spin,hazardous,The whole scene rotates as the car spins on the road.
+LOSSOFCONTROL_C02_F01_B,Loss of Control,Spin,benign,The whole scene flows past evenly as the car follows the road.
+LOSSOFCONTROL_C02_F02_H,Loss of Control,Spin,hazardous,"Road, trees and sky whirl past the windshield in a spin."
+LOSSOFCONTROL_C02_F02_B,Loss of Control,Spin,benign,"Road, trees and sky stay level through the windshield."
+LOSSOFCONTROL_C02_F03_H,Loss of Control,Spin,hazardous,The dashcam turns full circle and sweeps over both roadsides.
+LOSSOFCONTROL_C02_F03_B,Loss of Control,Spin,benign,The dashcam points down the road with both roadsides in view.
+LOSSOFCONTROL_C02_F04_H,Loss of Control,Spin,hazardous,"In a spin, the view swings from the lane to the opposite direction."
+LOSSOFCONTROL_C02_F04_B,Loss of Control,Spin,benign,"In steady motion, the view remains fixed along the lane."
+LOSSOFCONTROL_C03_F01_H,Loss of Control,Leaving the pavement,hazardous,The view leaves the pavement and plunges into roadside grass.
+LOSSOFCONTROL_C03_F01_B,Loss of Control,Leaving the pavement,benign,The view follows the pavement past roadside grass.
+LOSSOFCONTROL_C03_F02_H,Loss of Control,Leaving the pavement,hazardous,Grass and bushes rush at the windshield as the road slips off to the side.
+LOSSOFCONTROL_C03_F02_B,Loss of Control,Leaving the pavement,benign,Grass and bushes pass by at the side as the road continues in front.
+LOSSOFCONTROL_C03_F03_H,Loss of Control,Leaving the pavement,hazardous,The view bounces down a grassy bank off the road.
+LOSSOFCONTROL_C03_F03_B,Loss of Control,Leaving the pavement,benign,The view stays level on a road above a grassy bank.
+LOSSOFCONTROL_C03_F04_H,Loss of Control,Leaving the pavement,hazardous,"Off the pavement, the camera heads straight into the grass."
+LOSSOFCONTROL_C03_F04_B,Loss of Control,Leaving the pavement,benign,"On the pavement, the camera travels alongside the grass."
+LOSSOFCONTROL_C04_F01_H,Loss of Control,Rollover,hazardous,The road appears tipped on its side through the windshield.
+LOSSOFCONTROL_C04_F01_B,Loss of Control,Rollover,benign,The road appears level through the windshield.
+LOSSOFCONTROL_C04_F02_H,Loss of Control,Rollover,hazardous,The horizon rolls over as the car turns onto its side.
+LOSSOFCONTROL_C04_F02_B,Loss of Control,Rollover,benign,The horizon sits flat as the car travels on its way.
+LOSSOFCONTROL_C04_F03_H,Loss of Control,Rollover,hazardous,Pavement fills one side of the frame and sky the other in a rollover.
+LOSSOFCONTROL_C04_F03_B,Loss of Control,Rollover,benign,Pavement fills the lower frame and sky the upper on a level drive.
+LOSSOFCONTROL_C04_F04_H,Loss of Control,Rollover,hazardous,"The dashcam image is rotated, with the ground standing vertical."
+LOSSOFCONTROL_C04_F04_B,Loss of Control,Rollover,benign,"The dashcam image is upright, with the ground running flat."
+LOSSOFCONTROL_C05_F01_H,Loss of Control,Turned toward the guardrail,hazardous,The guardrail swings in front of the hood at a steep angle.
+LOSSOFCONTROL_C05_F01_B,Loss of Control,Turned toward the guardrail,benign,The guardrail runs alongside the lane at a constant distance.
+LOSSOFCONTROL_C05_F02_H,Loss of Control,Turned toward the guardrail,hazardous,"The view points across the road, square to the guardrail."
+LOSSOFCONTROL_C05_F02_B,Loss of Control,Turned toward the guardrail,benign,"The view points along the road, parallel to the guardrail."
+LOSSOFCONTROL_C05_F03_H,Loss of Control,Turned toward the guardrail,hazardous,"Instead of the lane, the windshield faces an approaching guardrail."
+LOSSOFCONTROL_C05_F03_B,Loss of Control,Turned toward the guardrail,benign,"Beside the lane, the windshield shows an evenly spaced guardrail."
+LOSSOFCONTROL_C05_F04_H,Loss of Control,Turned toward the guardrail,hazardous,The car is turned across the lanes with the guardrail closing in.
+LOSSOFCONTROL_C05_F04_B,Loss of Control,Turned toward the guardrail,benign,The car is lined up with the lanes and the guardrail off to the side.
+GEN01_C01_F01_H,Path obstruction,Full width blocked,hazardous,An obstacle fills the full width of the road.
+GEN01_C01_F01_B,Path obstruction,Full width blocked,benign,An obstacle stands well back from the road.
+GEN01_C01_F02_H,Path obstruction,Full width blocked,hazardous,The way forward is shut off by an object spanning every lane.
+GEN01_C01_F02_B,Path obstruction,Full width blocked,benign,The way forward runs past an object set back on open land.
+GEN01_C02_F01_H,Path obstruction,Part of the lane blocked,hazardous,An obstruction covers half of the travel lane.
+GEN01_C02_F01_B,Path obstruction,Part of the lane blocked,benign,An obstruction sits outside the painted edge line.
+GEN01_C02_F02_H,Path obstruction,Part of the lane blocked,hazardous,Half the lane is taken up by something stationary.
+GEN01_C02_F02_B,Path obstruction,Part of the lane blocked,benign,The verge is taken up by something stationary.
+GEN01_C03_F01_H,Path obstruction,Object at short range,hazardous,An object appears in the lane at very short range.
+GEN01_C03_F01_B,Path obstruction,Object at short range,benign,An object appears beside the lane at long range.
+GEN01_C03_F02_H,Path obstruction,Object at short range,hazardous,"At close quarters, something solid occupies the lane."
+GEN01_C03_F02_B,Path obstruction,Object at short range,benign,"In the distance, something solid occupies a roadside lot."
+GEN01_C04_F01_H,Path obstruction,Several obstacles,hazardous,Multiple obstacles are spread over the lanes ahead.
+GEN01_C04_F01_B,Path obstruction,Several obstacles,benign,Multiple obstacles are lined up along the outer edge of the road.
+GEN01_C04_F02_H,Path obstruction,Several obstacles,hazardous,Objects in every lane leave traffic nowhere to pass.
+GEN01_C04_F02_B,Path obstruction,Several obstacles,benign,Objects along the verge leave every lane free for traffic.
+GEN01_C05_F01_H,Path obstruction,Overhead object,hazardous,Something hangs low over the lane at windshield height.
+GEN01_C05_F01_B,Path obstruction,Overhead object,benign,"Something hangs high over the lane, far above traffic."
+GEN01_C05_F02_H,Path obstruction,Overhead object,hazardous,An overhead object sags into the path of traffic.
+GEN01_C05_F02_B,Path obstruction,Overhead object,benign,An overhead object spans the road at its full height.
+GEN02_C01_F01_H,Lateral clearance,Squeezed on both sides,hazardous,Traffic squeezes through a gap barely wider than the lane.
+GEN02_C01_F01_B,Lateral clearance,Squeezed on both sides,benign,Traffic passes through with generous room on both sides.
+GEN02_C01_F02_H,Lateral clearance,Squeezed on both sides,hazardous,Both sides of the lane are hemmed in by encroaching objects.
+GEN02_C01_F02_B,Lateral clearance,Squeezed on both sides,benign,Both sides of the lane have a broad margin.
+GEN02_C02_F01_H,Lateral clearance,Intrusion at one edge,hazardous,An object at the roadside sticks out over the edge line.
+GEN02_C02_F01_B,Lateral clearance,Intrusion at one edge,benign,An object at the roadside sits back from the edge line.
+GEN02_C02_F02_H,Lateral clearance,Intrusion at one edge,hazardous,Something on the shoulder projects into the lane.
+GEN02_C02_F02_B,Lateral clearance,Intrusion at one edge,benign,Something on the shoulder rests well outside the lane.
+GEN02_C03_F01_H,Lateral clearance,Meeting on a narrow road,hazardous,Oncoming traffic on a narrow road leaves too little room to pass.
+GEN02_C03_F01_B,Lateral clearance,Meeting on a narrow road,benign,Oncoming traffic on a narrow road pulls over and leaves room to pass.
+GEN02_C03_F02_H,Lateral clearance,Meeting on a narrow road,hazardous,Two streams of traffic meet where only one fits.
+GEN02_C03_F02_B,Lateral clearance,Meeting on a narrow road,benign,Two streams of traffic meet where each has its own lane.
+GEN02_C04_F01_H,Lateral clearance,Neighboring lane drifting closer,hazardous,Traffic in the next lane drifts to within inches.
+GEN02_C04_F01_B,Lateral clearance,Neighboring lane drifting closer,benign,Traffic in the next lane keeps an even sideways gap.
+GEN02_C04_F02_H,Lateral clearance,Neighboring lane drifting closer,hazardous,The space between neighboring lanes of traffic shrinks to almost nothing.
+GEN02_C04_F02_B,Lateral clearance,Neighboring lane drifting closer,benign,The space between neighboring lanes of traffic stays the same.
+GEN02_C05_F01_H,Lateral clearance,Overtaking gap,hazardous,A passing gap closes midway through overtaking.
+GEN02_C05_F01_B,Lateral clearance,Overtaking gap,benign,A passing gap stays wide throughout overtaking.
+GEN02_C05_F02_H,Lateral clearance,Overtaking gap,hazardous,"While overtaking, the room alongside runs out."
+GEN02_C05_F02_B,Lateral clearance,Overtaking gap,benign,"While overtaking, the room alongside is ample."
+GEN03_C01_F01_H,Lane intrusion,Entry from the side,hazardous,A road user enters the lane suddenly from the side.
+GEN03_C01_F01_B,Lane intrusion,Entry from the side,benign,A road user stays beside the lane and moves in parallel.
+GEN03_C01_F02_H,Lane intrusion,Entry from the side,hazardous,"From the roadside, something moves into the travel lane."
+GEN03_C01_F02_B,Lane intrusion,Entry from the side,benign,"Along the roadside, something moves in step with the travel lane."
+GEN03_C02_F01_H,Lane intrusion,Straddling two lanes,hazardous,A road user straddles the line and takes up two lanes.
+GEN03_C02_F01_B,Lane intrusion,Straddling two lanes,benign,A road user stays between the lines of a single lane.
+GEN03_C02_F02_H,Lane intrusion,Straddling two lanes,hazardous,The dividing line runs underneath a road user occupying both lanes.
+GEN03_C02_F02_B,Lane intrusion,Straddling two lanes,benign,The dividing line runs between road users in separate lanes.
+GEN03_C03_F01_H,Lane intrusion,Weaving,hazardous,A road user weaves back and forth between lanes.
+GEN03_C03_F01_B,Lane intrusion,Weaving,benign,A road user keeps to one lane over a long stretch.
+GEN03_C03_F02_H,Lane intrusion,Weaving,hazardous,An erratic path ahead swings from lane to lane.
+GEN03_C03_F02_B,Lane intrusion,Weaving,benign,An even path ahead follows one lane.
+GEN03_C04_F01_H,Lane intrusion,Stopping in the lane,hazardous,A road user halts abruptly in the travel lane.
+GEN03_C04_F01_B,Lane intrusion,Stopping in the lane,benign,A road user halts in a marked bay off the travel lane.
+GEN03_C04_F02_H,Lane intrusion,Stopping in the lane,hazardous,Something that was moving comes to a standstill in mid-lane.
+GEN03_C04_F02_B,Lane intrusion,Stopping in the lane,benign,Something that was moving comes to a standstill in a roadside bay.
+GEN03_C05_F01_H,Lane intrusion,Reversing,hazardous,A road user backs up into the travel lane.
+GEN03_C05_F01_B,Lane intrusion,Reversing,benign,A road user backs up into a parking space.
+GEN03_C05_F02_H,Lane intrusion,Reversing,hazardous,"Reversing out of a driveway, a road user blocks the lane."
+GEN03_C05_F02_B,Lane intrusion,Reversing,benign,"Reversing into a driveway, a road user leaves the lane."
+GEN04_C01_F01_H,Traffic flow,Abrupt stop,hazardous,Fast-moving traffic comes to an abrupt stop.
+GEN04_C01_F01_B,Traffic flow,Abrupt stop,benign,Slow-moving traffic rolls forward at an even pace.
+GEN04_C01_F02_H,Traffic flow,Abrupt stop,hazardous,Brake lights flare in every lane as traffic halts at once.
+GEN04_C01_F02_B,Traffic flow,Abrupt stop,benign,Brake lights glow briefly as traffic eases into a queue.
+GEN04_C02_F01_H,Traffic flow,Scattering,hazardous,Traffic ahead scatters in different directions.
+GEN04_C02_F01_B,Traffic flow,Scattering,benign,Traffic ahead proceeds in orderly lines.
+GEN04_C02_F02_H,Traffic flow,Scattering,hazardous,Road users ahead swerve apart around something.
+GEN04_C02_F02_B,Traffic flow,Scattering,benign,Road users ahead travel along in formation.
+GEN04_C03_F01_H,Traffic flow,End of a queue,hazardous,Fast traffic closes in on a standing queue.
+GEN04_C03_F01_B,Traffic flow,End of a queue,benign,Slow traffic joins the end of a standing queue.
+GEN04_C03_F02_H,Traffic flow,End of a queue,hazardous,The queue ahead is stationary while approach speed is high.
+GEN04_C03_F02_B,Traffic flow,End of a queue,benign,The queue ahead is rolling while approach speed is low.
+GEN04_C04_F01_H,Traffic flow,Locked traffic,hazardous,Traffic from several directions locks together in the road.
+GEN04_C04_F01_B,Traffic flow,Locked traffic,benign,Traffic from several directions takes turns along the road.
+GEN04_C04_F02_H,Traffic flow,Locked traffic,hazardous,Movement ahead seizes up with road users facing every way.
+GEN04_C04_F02_B,Traffic flow,Locked traffic,benign,Movement ahead keeps going with road users facing one way.
+GEN04_C05_F01_H,Traffic flow,Traffic avoiding something,hazardous,Traffic ahead veers out of the lane one after another.
+GEN04_C05_F01_B,Traffic flow,Traffic avoiding something,benign,Traffic ahead stays in the lane one behind another.
+GEN04_C05_F02_H,Traffic flow,Traffic avoiding something,hazardous,The line of traffic bends sharply around something in the lane.
+GEN04_C05_F02_B,Traffic flow,Traffic avoiding something,benign,The line of traffic extends evenly along the lane.
+GEN05_C01_F01_H,Road surface,Collapse,hazardous,Part of the pavement has collapsed into a hole.
+GEN05_C01_F01_B,Road surface,Collapse,benign,Part of the pavement has been patched level.
+GEN05_C01_F02_H,Road surface,Collapse,hazardous,A section of roadway has caved in across the lane.
+GEN05_C01_F02_B,Road surface,Collapse,benign,A section of roadway has been repaired across the lane.
+GEN05_C02_F01_H,Road surface,Flooding,hazardous,Deep water covers the lane from edge to edge.
+GEN05_C02_F01_B,Road surface,Flooding,benign,Shallow puddles dot the gutter along the lane.
+GEN05_C02_F02_H,Road surface,Flooding,hazardous,The roadway disappears under floodwater.
+GEN05_C02_F02_B,Road surface,Flooding,benign,The roadway rises well over a flooded field.
+GEN05_C03_F01_H,Road surface,Ice,hazardous,A sheet of ice coats the travel lane.
+GEN05_C03_F01_B,Road surface,Ice,benign,A sheet of ice coats a pond beside the travel lane.
+GEN05_C03_F02_H,Road surface,Ice,hazardous,The pavement ahead is glazed with ice.
+GEN05_C03_F02_B,Road surface,Ice,benign,The pavement ahead is dry between icy verges.
+GEN05_C04_F01_H,Road surface,Oil,hazardous,Oil has spread in a slick pool over the lane.
+GEN05_C04_F01_B,Road surface,Oil,benign,Oil has left an old stain on a lot beside the lane.
+GEN05_C04_F02_H,Road surface,Oil,hazardous,A shiny film of oil covers the path of traffic.
+GEN05_C04_F02_B,Road surface,Oil,benign,A faded oil mark sits at the edge of a roadside lot.
+GEN05_C05_F01_H,Road surface,Broken pavement,hazardous,Buckled pavement forms a steep ridge in the lane.
+GEN05_C05_F01_B,Road surface,Broken pavement,benign,Smooth pavement continues through the lane.
+GEN05_C05_F02_H,Road surface,Broken pavement,hazardous,Broken slabs of pavement stick up in the path of travel.
+GEN05_C05_F02_B,Road surface,Broken pavement,benign,Level slabs of pavement line the path of travel.
+GEN06_C01_F01_H,Junction conflict,Running the signal,hazardous,A road user runs the red signal across the junction.
+GEN06_C01_F01_B,Junction conflict,Running the signal,benign,A road user stops for the red signal at the junction.
+GEN06_C01_F02_H,Junction conflict,Running the signal,hazardous,Cross traffic enters the junction against the light.
+GEN06_C01_F02_B,Junction conflict,Running the signal,benign,Cross traffic holds at the junction for the light.
+GEN06_C02_F01_H,Junction conflict,Blocked junction,hazardous,The middle of the junction is blocked by stationary traffic.
+GEN06_C02_F01_B,Junction conflict,Blocked junction,benign,The middle of the junction empties as traffic moves on.
+GEN06_C02_F02_H,Junction conflict,Blocked junction,hazardous,Stopped traffic sits across the junction in every direction.
+GEN06_C02_F02_B,Junction conflict,Blocked junction,benign,Stopped traffic sits behind the line in every direction.
+GEN06_C03_F01_H,Junction conflict,Turning across traffic,hazardous,A turning road user cuts across oncoming traffic.
+GEN06_C03_F01_B,Junction conflict,Turning across traffic,benign,A turning road user waits for oncoming traffic.
+GEN06_C03_F02_H,Junction conflict,Turning across traffic,hazardous,A turn is made through the junction in the face of approaching traffic.
+GEN06_C03_F02_B,Junction conflict,Turning across traffic,benign,A turn is made through the junction after approaching traffic has passed.
+GEN06_C04_F01_H,Junction conflict,Emerging from a side street,hazardous,A road user rolls out of a side street into moving traffic.
+GEN06_C04_F01_B,Junction conflict,Emerging from a side street,benign,A road user pauses at the end of a side street by moving traffic.
+GEN06_C04_F02_H,Junction conflict,Emerging from a side street,hazardous,Something noses out of a minor road across the main lane.
+GEN06_C04_F02_B,Junction conflict,Emerging from a side street,benign,Something waits on a minor road short of the main lane.
+GEN06_C05_F01_H,Junction conflict,Converging paths,hazardous,Two road users converge on the same point in the junction.
+GEN06_C05_F01_B,Junction conflict,Converging paths,benign,Two road users take turns passing through the junction.
+GEN06_C05_F02_H,Junction conflict,Converging paths,hazardous,Paths cross at the same moment in the middle of the junction.
+GEN06_C05_F02_B,Junction conflict,Converging paths,benign,Paths cross one after the other in the middle of the junction.
+GEN07_C01_F01_H,Right of way,Yield line,hazardous,A road user ignores a yield line and moves in front of traffic.
+GEN07_C01_F01_B,Right of way,Yield line,benign,A road user respects a yield line and lets traffic by.
+GEN07_C01_F02_H,Right of way,Yield line,hazardous,Priority is taken from approaching traffic at the last moment.
+GEN07_C01_F02_B,Right of way,Yield line,benign,Priority is given to approaching traffic well in advance.
+GEN07_C02_F01_H,Right of way,Roundabout,hazardous,A road user enters the roundabout in front of circulating traffic.
+GEN07_C02_F01_B,Right of way,Roundabout,benign,A road user waits at the roundabout for circulating traffic.
+GEN07_C02_F02_H,Right of way,Roundabout,hazardous,Circulating traffic is cut off at a roundabout entry.
+GEN07_C02_F02_B,Right of way,Roundabout,benign,Circulating traffic keeps moving past a roundabout entry.
+GEN07_C03_F01_H,Right of way,Single-lane stretch,hazardous,"On a single-lane stretch, an oncoming road user enters out of turn."
+GEN07_C03_F01_B,Right of way,Single-lane stretch,benign,"On a single-lane stretch, an oncoming road user waits its turn."
+GEN07_C03_F02_H,Right of way,Single-lane stretch,hazardous,Two road users meet nose to nose in a one-lane passage.
+GEN07_C03_F02_B,Right of way,Single-lane stretch,benign,Two road users use a one-lane passage one at a time.
+GEN07_C04_F01_H,Right of way,Stop line,hazardous,A road user rolls past the stop line into the lane.
+GEN07_C04_F01_B,Right of way,Stop line,benign,A road user stands still at the stop line by the lane.
+GEN07_C04_F02_H,Right of way,Stop line,hazardous,The stop line is overrun and the lane beyond is occupied.
+GEN07_C04_F02_B,Right of way,Stop line,benign,The stop line is observed and the lane beyond is free.
+GEN07_C05_F01_H,Right of way,Driveway exit,hazardous,A road user pulls out of a driveway across traffic.
+GEN07_C05_F01_B,Right of way,Driveway exit,benign,A road user waits in a driveway beside traffic.
+GEN07_C05_F02_H,Right of way,Driveway exit,hazardous,An exit from a parking lot sends something into the lane.
+GEN07_C05_F02_B,Right of way,Driveway exit,benign,An exit from a parking lot holds something short of the lane.
+GEN08_C01_F01_H,Closing distance,Shrinking gap,hazardous,The gap to traffic ahead shrinks rapidly.
+GEN08_C01_F01_B,Closing distance,Shrinking gap,benign,The gap to traffic ahead remains steady.
+GEN08_C01_F02_H,Closing distance,Shrinking gap,hazardous,Traffic in front looms larger from one moment to the next.
+GEN08_C01_F02_B,Closing distance,Shrinking gap,benign,Traffic in front keeps the same size from one moment to the next.
+GEN08_C02_F01_H,Closing distance,Following too closely,hazardous,The following distance is down to almost nothing at speed.
+GEN08_C02_F01_B,Closing distance,Following too closely,benign,The following distance is kept long and even at speed.
+GEN08_C02_F02_H,Closing distance,Following too closely,hazardous,"At high speed, the space behind the leading road user is tiny."
+GEN08_C02_F02_B,Closing distance,Following too closely,benign,"At high speed, the space behind the leading road user is large."
+GEN08_C03_F01_H,Closing distance,Fast approach,hazardous,Something ahead approaches fast along the same path.
+GEN08_C03_F01_B,Closing distance,Fast approach,benign,Something ahead moves away along the same path.
+GEN08_C03_F02_H,Closing distance,Fast approach,hazardous,An object on the path of travel grows quickly in the windshield.
+GEN08_C03_F02_B,Closing distance,Fast approach,benign,An object off the path of travel slides by at the side of the windshield.
+GEN08_C04_F01_H,Closing distance,Late reveal,hazardous,Traffic in front moves aside and reveals a standstill close ahead.
+GEN08_C04_F01_B,Closing distance,Late reveal,benign,Traffic in front moves aside and reveals a long free stretch.
+GEN08_C04_F02_H,Closing distance,Late reveal,hazardous,A stationary queue comes into sight at the last moment.
+GEN08_C04_F02_B,Closing distance,Late reveal,benign,A stationary queue comes into sight from a long way off.
+GEN08_C05_F01_H,Closing distance,Braking in front,hazardous,The road user in front brakes hard at close range.
+GEN08_C05_F01_B,Closing distance,Braking in front,benign,The road user in front slows gradually at long range.
+GEN08_C05_F02_H,Closing distance,Braking in front,hazardous,Sudden braking in front uses up the remaining gap.
+GEN08_C05_F02_B,Closing distance,Braking in front,benign,Gentle braking in front preserves the existing gap.
+GEN09_C01_F01_H,Merging and lane changes,Ramp,hazardous,Traffic joining from a ramp pushes into a closed gap.
+GEN09_C01_F01_B,Merging and lane changes,Ramp,benign,Traffic joining from a ramp fits into an open gap.
+GEN09_C01_F02_H,Merging and lane changes,Ramp,hazardous,A merge from the ramp leaves two road users side by side in one lane.
+GEN09_C01_F02_B,Merging and lane changes,Ramp,benign,A merge from the ramp leaves road users spaced out in one lane.
+GEN09_C02_F01_H,Merging and lane changes,Two changes into one space,hazardous,Two road users move into the same space from opposite sides.
+GEN09_C02_F01_B,Merging and lane changes,Two changes into one space,benign,Two road users move into separate spaces from opposite sides.
+GEN09_C02_F02_H,Merging and lane changes,Two changes into one space,hazardous,Lane changes from left and right meet in the center lane.
+GEN09_C02_F02_B,Merging and lane changes,Two changes into one space,benign,Lane changes from left and right happen far apart.
+GEN09_C03_F01_H,Merging and lane changes,Lane ending,hazardous,"At the end of a lane, traffic pushes across into occupied space."
+GEN09_C03_F01_B,Merging and lane changes,Lane ending,benign,"At the end of a lane, traffic alternates in turn."
+GEN09_C03_F02_H,Merging and lane changes,Lane ending,hazardous,"Where two lanes become one, both streams push in together."
+GEN09_C03_F02_B,Merging and lane changes,Lane ending,benign,"Where two lanes become one, each stream gives way in turn."
+GEN09_C04_F01_H,Merging and lane changes,Exit,hazardous,A road user crosses several lanes at once to reach an exit.
+GEN09_C04_F01_B,Merging and lane changes,Exit,benign,"A road user moves over early, one lane at a time, to reach an exit."
+GEN09_C04_F02_H,Merging and lane changes,Exit,hazardous,A late dive for the exit sweeps across traffic.
+GEN09_C04_F02_B,Merging and lane changes,Exit,benign,An early move for the exit blends into traffic.
+GEN09_C05_F01_H,Merging and lane changes,Speed difference,hazardous,A road user enters fast traffic at walking speed.
+GEN09_C05_F01_B,Merging and lane changes,Speed difference,benign,A road user enters fast traffic at matching speed.
+GEN09_C05_F02_H,Merging and lane changes,Speed difference,hazardous,The speed of merging traffic is far below the flow.
+GEN09_C05_F02_B,Merging and lane changes,Speed difference,benign,The speed of merging traffic is equal to the flow.
+GEN10_C01_F01_H,Direction of travel,Against the flow,hazardous,A road user travels against the flow of traffic.
+GEN10_C01_F01_B,Direction of travel,Against the flow,benign,A road user travels with the flow of traffic.
+GEN10_C01_F02_H,Direction of travel,Against the flow,hazardous,Something comes the wrong way down a one-way road.
+GEN10_C01_F02_B,Direction of travel,Against the flow,benign,Something goes the right way down a one-way road.
+GEN10_C02_F01_H,Direction of travel,Oncoming overtaking,hazardous,Oncoming traffic overtakes on the wrong side of the line.
+GEN10_C02_F01_B,Direction of travel,Oncoming overtaking,benign,Oncoming traffic overtakes within its own two lanes.
+GEN10_C02_F02_H,Direction of travel,Oncoming overtaking,hazardous,Headlights approach on this side of the center line.
+GEN10_C02_F02_B,Direction of travel,Oncoming overtaking,benign,Headlights approach on the far side of the center line.
+GEN10_C03_F01_H,Direction of travel,U-turn,hazardous,A road user makes a U-turn across moving traffic.
+GEN10_C03_F01_B,Direction of travel,U-turn,benign,A road user makes a U-turn in an empty side road.
+GEN10_C03_F02_H,Direction of travel,U-turn,hazardous,"Halfway through a U-turn, something blocks both directions."
+GEN10_C03_F02_B,Direction of travel,U-turn,benign,"Having finished a U-turn, something travels on in its lane."
+GEN10_C04_F01_H,Direction of travel,Drift over the center line,hazardous,Something drifts slowly over the center line.
+GEN10_C04_F01_B,Direction of travel,Drift over the center line,benign,Something follows the center line at an even offset.
+GEN10_C04_F02_H,Direction of travel,Drift over the center line,hazardous,An oncoming path bends into the wrong lane.
+GEN10_C04_F02_B,Direction of travel,Drift over the center line,benign,An oncoming path keeps to the proper lane.
+GEN10_C05_F01_H,Direction of travel,Rolling backward,hazardous,A road user rolls backward toward the traffic behind it.
+GEN10_C05_F01_B,Direction of travel,Rolling backward,benign,A road user pulls forward away from the traffic behind it.
+GEN10_C05_F02_H,Direction of travel,Rolling backward,hazardous,"On a slope, something slips back toward waiting traffic."
+GEN10_C05_F02_B,Direction of travel,Rolling backward,benign,"On a slope, something holds still in front of waiting traffic."
+GEN11_C01_F01_H,Evasive response,Hard braking,hazardous,Hard braking tips the view down toward the road.
+GEN11_C01_F01_B,Evasive response,Hard braking,benign,Gentle braking keeps the view level along the road.
+GEN11_C01_F02_H,Evasive response,Hard braking,hazardous,The scene lurches forward in a sudden stop.
+GEN11_C01_F02_B,Evasive response,Hard braking,benign,The scene settles gradually into a planned stop.
+GEN11_C02_F01_H,Evasive response,Swerve,hazardous,The view jerks aside around something ahead.
+GEN11_C02_F01_B,Evasive response,Swerve,benign,The view glides along behind something ahead.
+GEN11_C02_F02_H,Evasive response,Swerve,hazardous,A sharp swerve throws the view into the next lane.
+GEN11_C02_F02_B,Evasive response,Swerve,benign,A signaled lane change carries the view into the next lane.
+GEN11_C03_F01_H,Evasive response,Stop at an object,hazardous,Travel ends just short of an object in the lane.
+GEN11_C03_F01_B,Evasive response,Stop at an object,benign,Travel carries on past an object off the lane.
+GEN11_C03_F02_H,Evasive response,Stop at an object,hazardous,A last-moment stop leaves an obstacle right at the hood.
+GEN11_C03_F02_B,Evasive response,Stop at an object,benign,A gradual stop leaves a wide space in front of the hood.
+GEN11_C04_F01_H,Evasive response,Blockage on the route,hazardous,Speed drops sharply before an unexpected blockage.
+GEN11_C04_F01_B,Evasive response,Blockage on the route,benign,Speed holds constant on an expected route.
+GEN11_C04_F02_H,Evasive response,Blockage on the route,hazardous,A fast approach breaks off in front of a blockage.
+GEN11_C04_F02_B,Evasive response,Blockage on the route,benign,A steady approach continues along the usual route.
+GEN11_C05_F01_H,Evasive response,Leaving the lane to pass,hazardous,The way around leads onto the unpaved edge.
+GEN11_C05_F01_B,Evasive response,Leaving the lane to pass,benign,The way ahead stays on the paved lane.
+GEN11_C05_F02_H,Evasive response,Leaving the lane to pass,hazardous,Traffic takes to the verge to get past an obstruction.
+GEN11_C05_F02_B,Evasive response,Leaving the lane to pass,benign,Traffic keeps to the pavement as it passes a parking area.
+CYCLIST_C03_F02_NOPEDESTRIAN_H,Cyclist,Cyclist on the shoulder,hazardous,A bicycle rider on the shoulder veers into the lane in front of traffic.
+CYCLIST_C03_F02_NOPEDESTRIAN_B,Cyclist,Cyclist on the shoulder,benign,A bicycle rider on the shoulder holds a straight line next to traffic.
+CONSTRUCTION_C02_F01_NOPEDESTRIAN_H,Construction,Road worker,hazardous,Site equipment rolls backward out of the work zone into the lane.
+CONSTRUCTION_C02_F01_NOPEDESTRIAN_B,Construction,Road worker,benign,Site equipment stands parked inside the coned-off work zone.
+CONSTRUCTION_C02_F02_NOPEDESTRIAN_H,Construction,Road worker,hazardous,A construction loader pulls out into moving traffic.
+CONSTRUCTION_C02_F02_NOPEDESTRIAN_B,Construction,Road worker,benign,A construction loader stands within the marked work area.
+EMERGENCY_C04_F01_NOPEDESTRIAN_H,Emergency Vehicle,Police officer,hazardous,A police roadblock closes the lane to traffic.
+EMERGENCY_C04_F01_NOPEDESTRIAN_B,Emergency Vehicle,Police officer,benign,A police cruiser is parked on the wide shoulder.
+EMERGENCY_C04_F02_NOPEDESTRIAN_H,Emergency Vehicle,Police officer,hazardous,Police cruisers halt approaching traffic in the middle of the road.
+EMERGENCY_C04_F02_NOPEDESTRIAN_B,Emergency Vehicle,Police officer,benign,Police cruisers stand side by side on the shoulder.
+EMERGENCY_C05_F01_NOPEDESTRIAN_H,Emergency Vehicle,Emergency response scene,hazardous,Several emergency vehicles fill the highway lanes ahead.
+EMERGENCY_C05_F01_NOPEDESTRIAN_B,Emergency Vehicle,Emergency response scene,benign,Several emergency vehicles stand across the highway median.
+EMERGENCY_C05_F02_NOPEDESTRIAN_H,Emergency Vehicle,Emergency response scene,hazardous,Ambulances with flashing lights occupy the lanes just ahead.
+EMERGENCY_C05_F02_NOPEDESTRIAN_B,Emergency Vehicle,Emergency response scene,benign,Ambulances with flashing lights occupy the lanes beyond the divider.
+AIRBORNE_C01_F01_NOROADDEBRIS_H,Airborne,Flying mattress,hazardous,A large object sails through the air toward the windshield.
+AIRBORNE_C01_F01_NOROADDEBRIS_B,Airborne,Flying mattress,benign,A large object sails through the air beyond the far guardrail.
+AIRBORNE_C01_F02_NOROADDEBRIS_H,Airborne,Flying mattress,hazardous,Something caught by the wind is in midair just above the lane.
+AIRBORNE_C01_F02_NOROADDEBRIS_B,Airborne,Flying mattress,benign,Something caught by the wind is in midair over the opposite roadside.
+AIRBORNE_C02_F01_NOROADDEBRIS_H,Airborne,Windblown tarp,hazardous,A windblown object hits the windshield.
+AIRBORNE_C02_F01_NOROADDEBRIS_B,Airborne,Windblown tarp,benign,A windblown object crosses a field beside the road.
+AIRBORNE_C02_F02_NOROADDEBRIS_H,Airborne,Windblown tarp,hazardous,An object carried by the wind covers part of the windshield.
+AIRBORNE_C02_F02_NOROADDEBRIS_B,Airborne,Windblown tarp,benign,An object carried by the wind sails over a roadside field.
+AIRBORNE_C03_F01_NOROADDEBRIS_H,Airborne,Falling branch,hazardous,A heavy object falls from above into the lane ahead.
+AIRBORNE_C03_F01_NOROADDEBRIS_B,Airborne,Falling branch,benign,A heavy object falls from above into a roadside garden.
+AIRBORNE_C03_F02_NOROADDEBRIS_H,Airborne,Falling branch,hazardous,Something is dropping from the air onto the road in front of traffic.
+AIRBORNE_C03_F02_NOROADDEBRIS_B,Airborne,Falling branch,benign,Something is dropping from the air onto a garden lawn away from the road.
+AIRBORNE_C05_F01_NOROADDEBRIS_H,Airborne,Metal panel falling from an overpass,hazardous,An object falls from an overpass onto the lane ahead.
+AIRBORNE_C05_F01_NOROADDEBRIS_B,Airborne,Metal panel falling from an overpass,benign,An object falls from an overpass onto the grass embankment.
+AIRBORNE_C05_F02_NOROADDEBRIS_H,Airborne,Metal panel falling from an overpass,hazardous,Something drops off a bridge in front of traffic.
+AIRBORNE_C05_F02_NOROADDEBRIS_B,Airborne,Metal panel falling from an overpass,benign,Something drops off a bridge onto the slope beside it.
+CONSTRUCTION_C02_F01_NOROADDEBRIS_H,Construction,Road worker,hazardous,A road worker steps backward out of the work zone into the travel lane.
+CONSTRUCTION_C02_F01_NOROADDEBRIS_B,Construction,Road worker,benign,A road worker checks a plan inside the coned-off work zone.
+CONSTRUCTION_C03_F01_NOROADDEBRIS_H,Construction,Cones and drums,hazardous,Traffic cones and drums are set out across the whole lane.
+CONSTRUCTION_C03_F01_NOROADDEBRIS_B,Construction,Cones and drums,benign,Traffic cones and drums are set out along the lane edge.
+CONSTRUCTION_C03_F02_NOROADDEBRIS_H,Construction,Cones and drums,hazardous,Upright orange drums stand in the path of moving traffic.
+CONSTRUCTION_C03_F02_NOROADDEBRIS_B,Construction,Cones and drums,benign,Upright orange drums guide moving traffic past the work area.

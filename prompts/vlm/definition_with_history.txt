@@ -1,0 +1,11 @@
+The images are presented from earliest to latest. Determine whether an active hazard exists at the time of the final image. Earlier images provide context. A hazard that has already cleared does not qualify.
+
+You are observing a forward-facing dashcam image from a moving vehicle. Determine whether the current scene contains an active road hazard requiring the camera vehicle to change its speed or direction beyond ordinary driving, or whether the camera vehicle is already involved in a collision or loss of control.
+
+A visible hazard that does not affect the camera vehicle's path does not qualify. Ordinary traffic interactions, predictable yielding and routine driving behavior do not qualify.
+
+Base your decision only on the supplied images.
+
+Is an active road hazard present?
+
+Answer only Yes or No.

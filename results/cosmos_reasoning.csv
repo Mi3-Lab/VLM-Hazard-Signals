@@ -1,0 +1,31 @@
+condition,metric,value,low,high
+direct answer,sensitivity_action,0.0532427,0.0253376,0.0879637
+direct answer,specificity_action,0.999431,0.998605,1
+direct answer,sensitivity_relevance,0.0532427,0.0253376,0.0879637
+direct answer,specificity_relevance,0.995475,0.989529,1
+direct answer,balanced_accuracy_action,0.526337,0.51235,0.543656
+direct answer,balanced_accuracy_relevance,0.524359,0.510115,0.541883
+direct answer,precision,0.964103,0.883923,1
+direct answer,recall,0.0532427,0.0253376,0.0879637
+direct answer,f1,0.100913,0.0493178,0.161421
+direct answer,positive_rate,0.0123153,0.00568648,0.020825
+direct answer,event_recall,0.230769,0.138889,0.333333
+direct answer,onset_recall,0.219178,0.125,0.323529
+direct answer,coverage,0.0537525,0.0251444,0.0893242
+direct answer,false_starts_per_negative_minute,0.195616,0,0.454266
+direct answer,negative_time_under_alarm,0.000570547,0,0.00139834
+answer after reasoning,sensitivity_action,0.25177,0.197309,0.309433
+answer after reasoning,specificity_action,0.913842,0.892352,0.932522
+answer after reasoning,sensitivity_relevance,0.25177,0.197309,0.309433
+answer after reasoning,specificity_relevance,0.799397,0.694131,0.894778
+answer after reasoning,balanced_accuracy_action,0.582806,0.555205,0.611795
+answer after reasoning,balanced_accuracy_relevance,0.525583,0.466689,0.581218
+answer after reasoning,precision,0.465933,0.36336,0.567299
+answer after reasoning,recall,0.25177,0.197309,0.309433
+answer after reasoning,f1,0.326898,0.263191,0.386882
+answer after reasoning,positive_rate,0.1205,0.0981522,0.14443
+answer after reasoning,event_recall,0.858974,0.772152,0.935075
+answer after reasoning,onset_recall,0.835616,0.743243,0.918919
+answer after reasoning,coverage,0.249291,0.200629,0.300801
+answer after reasoning,false_starts_per_negative_minute,30.565,24.9382,36.6627
+answer after reasoning,negative_time_under_alarm,0.0828448,0.0640251,0.10418

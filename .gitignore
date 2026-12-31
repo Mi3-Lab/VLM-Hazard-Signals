@@ -1,0 +1,7 @@
+outputs/
+__pycache__/
+*.pyc
+.venv/
+data/videos/
+data/annotations/categories.json
+synthetic/images/

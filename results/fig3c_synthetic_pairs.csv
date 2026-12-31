@@ -1,0 +1,505 @@
+pairs_used,encoder,target,method,condition,pairs_per_category,metric,mean,low,high
+all 50 pairs,MobileCLIP2-S2,Animal,Original MLP,synthetic pairs,5,target_ap,0.409934,0.182596,0.601279
+all 50 pairs,MobileCLIP2-S2,Animal,Original MLP,synthetic pairs,5,familiar_ap,0.508973,0.401029,0.611337
+all 50 pairs,MobileCLIP2-S2,Animal,Original MLP,synthetic pairs,10,target_ap,0.541505,0.230021,0.734723
+all 50 pairs,MobileCLIP2-S2,Animal,Original MLP,synthetic pairs,10,familiar_ap,0.521545,0.413384,0.62283
+all 50 pairs,MobileCLIP2-S2,Animal,Original MLP,synthetic pairs,all,target_ap,0.572505,0.241478,0.767879
+all 50 pairs,MobileCLIP2-S2,Animal,Original MLP,synthetic pairs,all,familiar_ap,0.5228,0.409567,0.630771
+all 50 pairs,MobileCLIP2-S2,Animal,Original MLP,"synthetic pairs, labels reversed in half",10,target_ap,0.321825,0.144329,0.491962
+all 50 pairs,MobileCLIP2-S2,Animal,Original MLP,"synthetic pairs, labels reversed in half",10,familiar_ap,0.521662,0.416847,0.618133
+all 50 pairs,MobileCLIP2-S2,Animal,Original MLP,synthetic pairs of the other category,10,target_ap,0.318015,0.137021,0.498579
+all 50 pairs,MobileCLIP2-S2,Animal,Original MLP,synthetic pairs of the other category,10,familiar_ap,0.525839,0.419043,0.622553
+all 50 pairs,MobileCLIP2-S2,Animal,Original MLP,"synthetic pairs, each image counted once",10,target_ap,0.323841,0.12991,0.506188
+all 50 pairs,MobileCLIP2-S2,Animal,Original MLP,"synthetic pairs, each image counted once",10,familiar_ap,0.515247,0.413363,0.609906
+all 50 pairs,MobileCLIP2-S2,Animal,Original MLP,synthetic pairs and 5 real videos,10,target_ap,0.570944,0.244796,0.766668
+all 50 pairs,MobileCLIP2-S2,Animal,Original MLP,synthetic pairs and 5 real videos,10,familiar_ap,0.513129,0.404695,0.617129
+all 50 pairs,MobileCLIP2-S2,Animal,Refitted MLP,synthetic pairs,5,target_ap,0.421789,0.194125,0.608326
+all 50 pairs,MobileCLIP2-S2,Animal,Refitted MLP,synthetic pairs,5,familiar_ap,0.506638,0.403412,0.605776
+all 50 pairs,MobileCLIP2-S2,Animal,Refitted MLP,synthetic pairs,10,target_ap,0.559397,0.234621,0.755455
+all 50 pairs,MobileCLIP2-S2,Animal,Refitted MLP,synthetic pairs,10,familiar_ap,0.523414,0.420896,0.617423
+all 50 pairs,MobileCLIP2-S2,Animal,Refitted MLP,synthetic pairs,all,target_ap,0.571325,0.243782,0.766976
+all 50 pairs,MobileCLIP2-S2,Animal,Refitted MLP,synthetic pairs,all,familiar_ap,0.529294,0.422898,0.62815
+all 50 pairs,MobileCLIP2-S2,Animal,Refitted MLP,"synthetic pairs, labels reversed in half",10,target_ap,0.270382,0.114139,0.429835
+all 50 pairs,MobileCLIP2-S2,Animal,Refitted MLP,"synthetic pairs, labels reversed in half",10,familiar_ap,0.516243,0.416561,0.606538
+all 50 pairs,MobileCLIP2-S2,Animal,Refitted MLP,synthetic pairs of the other category,10,target_ap,0.189733,0.0794977,0.334579
+all 50 pairs,MobileCLIP2-S2,Animal,Refitted MLP,synthetic pairs of the other category,10,familiar_ap,0.518212,0.41764,0.609342
+all 50 pairs,MobileCLIP2-S2,Animal,Refitted MLP,"synthetic pairs, each image counted once",10,target_ap,0.217617,0.0847238,0.380931
+all 50 pairs,MobileCLIP2-S2,Animal,Refitted MLP,"synthetic pairs, each image counted once",10,familiar_ap,0.506224,0.409215,0.597153
+all 50 pairs,MobileCLIP2-S2,Animal,Refitted MLP,synthetic pairs and 5 real videos,10,target_ap,0.575037,0.255765,0.768398
+all 50 pairs,MobileCLIP2-S2,Animal,Refitted MLP,synthetic pairs and 5 real videos,10,familiar_ap,0.507582,0.407249,0.602832
+all 50 pairs,MobileCLIP2-S2,Animal,Visual MLP,synthetic pairs,5,target_ap,0.57626,0.290166,0.763694
+all 50 pairs,MobileCLIP2-S2,Animal,Visual MLP,synthetic pairs,5,familiar_ap,0.579943,0.459941,0.693779
+all 50 pairs,MobileCLIP2-S2,Animal,Visual MLP,synthetic pairs,10,target_ap,0.610363,0.300975,0.790967
+all 50 pairs,MobileCLIP2-S2,Animal,Visual MLP,synthetic pairs,10,familiar_ap,0.583089,0.469808,0.691516
+all 50 pairs,MobileCLIP2-S2,Animal,Visual MLP,synthetic pairs,all,target_ap,0.637345,0.310761,0.816827
+all 50 pairs,MobileCLIP2-S2,Animal,Visual MLP,synthetic pairs,all,familiar_ap,0.561427,0.443912,0.678081
+all 50 pairs,MobileCLIP2-S2,Animal,Visual MLP,"synthetic pairs, labels reversed in half",10,target_ap,0.374582,0.180789,0.556045
+all 50 pairs,MobileCLIP2-S2,Animal,Visual MLP,"synthetic pairs, labels reversed in half",10,familiar_ap,0.582532,0.471658,0.689207
+all 50 pairs,MobileCLIP2-S2,Animal,Visual MLP,synthetic pairs of the other category,10,target_ap,0.482234,0.239086,0.677854
+all 50 pairs,MobileCLIP2-S2,Animal,Visual MLP,synthetic pairs of the other category,10,familiar_ap,0.594055,0.478851,0.701487
+all 50 pairs,MobileCLIP2-S2,Animal,Visual MLP,"synthetic pairs, each image counted once",10,target_ap,0.467309,0.21691,0.687515
+all 50 pairs,MobileCLIP2-S2,Animal,Visual MLP,"synthetic pairs, each image counted once",10,familiar_ap,0.57223,0.455614,0.685461
+all 50 pairs,MobileCLIP2-S2,Animal,Visual MLP,synthetic pairs and 5 real videos,10,target_ap,0.66201,0.33256,0.836178
+all 50 pairs,MobileCLIP2-S2,Animal,Visual MLP,synthetic pairs and 5 real videos,10,familiar_ap,0.570634,0.454172,0.682291
+all 50 pairs,MobileCLIP2-S2,Pedestrian,Original MLP,synthetic pairs,5,target_ap,0.172503,0.0593333,0.334208
+all 50 pairs,MobileCLIP2-S2,Pedestrian,Original MLP,synthetic pairs,5,familiar_ap,0.536161,0.408353,0.650794
+all 50 pairs,MobileCLIP2-S2,Pedestrian,Original MLP,synthetic pairs,10,target_ap,0.167359,0.0568472,0.333297
+all 50 pairs,MobileCLIP2-S2,Pedestrian,Original MLP,synthetic pairs,10,familiar_ap,0.536831,0.404634,0.654579
+all 50 pairs,MobileCLIP2-S2,Pedestrian,Original MLP,synthetic pairs,all,target_ap,0.198607,0.0666454,0.372385
+all 50 pairs,MobileCLIP2-S2,Pedestrian,Original MLP,synthetic pairs,all,familiar_ap,0.563175,0.418657,0.690643
+all 50 pairs,MobileCLIP2-S2,Pedestrian,Original MLP,"synthetic pairs, labels reversed in half",10,target_ap,0.115568,0.0489966,0.243096
+all 50 pairs,MobileCLIP2-S2,Pedestrian,Original MLP,"synthetic pairs, labels reversed in half",10,familiar_ap,0.518843,0.392381,0.635894
+all 50 pairs,MobileCLIP2-S2,Pedestrian,Original MLP,synthetic pairs of the other category,10,target_ap,0.135848,0.0497749,0.283071
+all 50 pairs,MobileCLIP2-S2,Pedestrian,Original MLP,synthetic pairs of the other category,10,familiar_ap,0.537782,0.403198,0.660325
+all 50 pairs,MobileCLIP2-S2,Pedestrian,Original MLP,"synthetic pairs, each image counted once",10,target_ap,0.147579,0.056509,0.299341
+all 50 pairs,MobileCLIP2-S2,Pedestrian,Original MLP,"synthetic pairs, each image counted once",10,familiar_ap,0.542976,0.422372,0.654194
+all 50 pairs,MobileCLIP2-S2,Pedestrian,Original MLP,synthetic pairs and 5 real videos,10,target_ap,0.193129,0.072485,0.356082
+all 50 pairs,MobileCLIP2-S2,Pedestrian,Original MLP,synthetic pairs and 5 real videos,10,familiar_ap,0.546046,0.417488,0.662605
+all 50 pairs,MobileCLIP2-S2,Pedestrian,Refitted MLP,synthetic pairs,5,target_ap,0.154483,0.0547524,0.307376
+all 50 pairs,MobileCLIP2-S2,Pedestrian,Refitted MLP,synthetic pairs,5,familiar_ap,0.525988,0.399185,0.641449
+all 50 pairs,MobileCLIP2-S2,Pedestrian,Refitted MLP,synthetic pairs,10,target_ap,0.171912,0.0616161,0.325601
+all 50 pairs,MobileCLIP2-S2,Pedestrian,Refitted MLP,synthetic pairs,10,familiar_ap,0.508051,0.381297,0.62619
+all 50 pairs,MobileCLIP2-S2,Pedestrian,Refitted MLP,synthetic pairs,all,target_ap,0.194424,0.0700758,0.358181
+all 50 pairs,MobileCLIP2-S2,Pedestrian,Refitted MLP,synthetic pairs,all,familiar_ap,0.550697,0.401474,0.68328
+all 50 pairs,MobileCLIP2-S2,Pedestrian,Refitted MLP,"synthetic pairs, labels reversed in half",10,target_ap,0.111485,0.0513613,0.21433
+all 50 pairs,MobileCLIP2-S2,Pedestrian,Refitted MLP,"synthetic pairs, labels reversed in half",10,familiar_ap,0.501968,0.375985,0.620695
+all 50 pairs,MobileCLIP2-S2,Pedestrian,Refitted MLP,synthetic pairs of the other category,10,target_ap,0.145299,0.0538764,0.289003
+all 50 pairs,MobileCLIP2-S2,Pedestrian,Refitted MLP,synthetic pairs of the other category,10,familiar_ap,0.519563,0.387301,0.640844
+all 50 pairs,MobileCLIP2-S2,Pedestrian,Refitted MLP,"synthetic pairs, each image counted once",10,target_ap,0.142984,0.0547248,0.292269
+all 50 pairs,MobileCLIP2-S2,Pedestrian,Refitted MLP,"synthetic pairs, each image counted once",10,familiar_ap,0.543085,0.417133,0.659275
+all 50 pairs,MobileCLIP2-S2,Pedestrian,Refitted MLP,synthetic pairs and 5 real videos,10,target_ap,0.194849,0.0737861,0.356213
+all 50 pairs,MobileCLIP2-S2,Pedestrian,Refitted MLP,synthetic pairs and 5 real videos,10,familiar_ap,0.538261,0.405237,0.658579
+all 50 pairs,MobileCLIP2-S2,Pedestrian,Visual MLP,synthetic pairs,5,target_ap,0.203949,0.0862831,0.382802
+all 50 pairs,MobileCLIP2-S2,Pedestrian,Visual MLP,synthetic pairs,5,familiar_ap,0.583184,0.436713,0.71016
+all 50 pairs,MobileCLIP2-S2,Pedestrian,Visual MLP,synthetic pairs,10,target_ap,0.274247,0.126934,0.455414
+all 50 pairs,MobileCLIP2-S2,Pedestrian,Visual MLP,synthetic pairs,10,familiar_ap,0.591156,0.444723,0.716262
+all 50 pairs,MobileCLIP2-S2,Pedestrian,Visual MLP,synthetic pairs,all,target_ap,0.28421,0.140479,0.465714
+all 50 pairs,MobileCLIP2-S2,Pedestrian,Visual MLP,synthetic pairs,all,familiar_ap,0.593726,0.447717,0.718219
+all 50 pairs,MobileCLIP2-S2,Pedestrian,Visual MLP,"synthetic pairs, labels reversed in half",10,target_ap,0.210561,0.0936543,0.387307
+all 50 pairs,MobileCLIP2-S2,Pedestrian,Visual MLP,"synthetic pairs, labels reversed in half",10,familiar_ap,0.583458,0.439249,0.70882
+all 50 pairs,MobileCLIP2-S2,Pedestrian,Visual MLP,synthetic pairs of the other category,10,target_ap,0.237573,0.100883,0.421501
+all 50 pairs,MobileCLIP2-S2,Pedestrian,Visual MLP,synthetic pairs of the other category,10,familiar_ap,0.585184,0.436949,0.713041
+all 50 pairs,MobileCLIP2-S2,Pedestrian,Visual MLP,"synthetic pairs, each image counted once",10,target_ap,0.212346,0.0864337,0.399471
+all 50 pairs,MobileCLIP2-S2,Pedestrian,Visual MLP,"synthetic pairs, each image counted once",10,familiar_ap,0.589024,0.440745,0.714421
+all 50 pairs,MobileCLIP2-S2,Pedestrian,Visual MLP,synthetic pairs and 5 real videos,10,target_ap,0.260565,0.122587,0.440339
+all 50 pairs,MobileCLIP2-S2,Pedestrian,Visual MLP,synthetic pairs and 5 real videos,10,familiar_ap,0.586176,0.441531,0.710676
+all 50 pairs,MobileCLIP2-S2,Mean,Original MLP,synthetic pairs,5,target_ap,0.291219,0.166372,0.399928
+all 50 pairs,MobileCLIP2-S2,Mean,Original MLP,synthetic pairs,5,familiar_ap,0.522567,0.427609,0.613217
+all 50 pairs,MobileCLIP2-S2,Mean,Original MLP,synthetic pairs,10,target_ap,0.354432,0.196288,0.46351
+all 50 pairs,MobileCLIP2-S2,Mean,Original MLP,synthetic pairs,10,familiar_ap,0.529188,0.435186,0.618605
+all 50 pairs,MobileCLIP2-S2,Mean,Original MLP,synthetic pairs,all,target_ap,0.385556,0.214846,0.501603
+all 50 pairs,MobileCLIP2-S2,Mean,Original MLP,synthetic pairs,all,familiar_ap,0.542987,0.439319,0.641156
+all 50 pairs,MobileCLIP2-S2,Mean,Original MLP,"synthetic pairs, labels reversed in half",10,target_ap,0.218696,0.126913,0.310012
+all 50 pairs,MobileCLIP2-S2,Mean,Original MLP,"synthetic pairs, labels reversed in half",10,familiar_ap,0.520253,0.431304,0.605203
+all 50 pairs,MobileCLIP2-S2,Mean,Original MLP,synthetic pairs of the other category,10,target_ap,0.226931,0.129134,0.326722
+all 50 pairs,MobileCLIP2-S2,Mean,Original MLP,synthetic pairs of the other category,10,familiar_ap,0.531811,0.439159,0.619232
+all 50 pairs,MobileCLIP2-S2,Mean,Original MLP,"synthetic pairs, each image counted once",10,target_ap,0.23571,0.131516,0.337618
+all 50 pairs,MobileCLIP2-S2,Mean,Original MLP,"synthetic pairs, each image counted once",10,familiar_ap,0.529112,0.440306,0.614909
+all 50 pairs,MobileCLIP2-S2,Mean,Original MLP,synthetic pairs and 5 real videos,10,target_ap,0.382036,0.213816,0.496696
+all 50 pairs,MobileCLIP2-S2,Mean,Original MLP,synthetic pairs and 5 real videos,10,familiar_ap,0.529587,0.433017,0.621456
+all 50 pairs,MobileCLIP2-S2,Mean,Refitted MLP,synthetic pairs,5,target_ap,0.288136,0.165737,0.392273
+all 50 pairs,MobileCLIP2-S2,Mean,Refitted MLP,synthetic pairs,5,familiar_ap,0.516313,0.425632,0.6015
+all 50 pairs,MobileCLIP2-S2,Mean,Refitted MLP,synthetic pairs,10,target_ap,0.365655,0.199577,0.477047
+all 50 pairs,MobileCLIP2-S2,Mean,Refitted MLP,synthetic pairs,10,familiar_ap,0.515733,0.428624,0.597671
+all 50 pairs,MobileCLIP2-S2,Mean,Refitted MLP,synthetic pairs,all,target_ap,0.382874,0.214024,0.497682
+all 50 pairs,MobileCLIP2-S2,Mean,Refitted MLP,synthetic pairs,all,familiar_ap,0.539996,0.438688,0.63504
+all 50 pairs,MobileCLIP2-S2,Mean,Refitted MLP,"synthetic pairs, labels reversed in half",10,target_ap,0.190934,0.110559,0.278594
+all 50 pairs,MobileCLIP2-S2,Mean,Refitted MLP,"synthetic pairs, labels reversed in half",10,familiar_ap,0.509105,0.424498,0.588983
+all 50 pairs,MobileCLIP2-S2,Mean,Refitted MLP,synthetic pairs of the other category,10,target_ap,0.167516,0.0980303,0.258785
+all 50 pairs,MobileCLIP2-S2,Mean,Refitted MLP,synthetic pairs of the other category,10,familiar_ap,0.518887,0.431451,0.600155
+all 50 pairs,MobileCLIP2-S2,Mean,Refitted MLP,"synthetic pairs, each image counted once",10,target_ap,0.180301,0.100976,0.278657
+all 50 pairs,MobileCLIP2-S2,Mean,Refitted MLP,"synthetic pairs, each image counted once",10,familiar_ap,0.524654,0.437001,0.60709
+all 50 pairs,MobileCLIP2-S2,Mean,Refitted MLP,synthetic pairs and 5 real videos,10,target_ap,0.384943,0.218479,0.499504
+all 50 pairs,MobileCLIP2-S2,Mean,Refitted MLP,synthetic pairs and 5 real videos,10,familiar_ap,0.522921,0.430047,0.610178
+all 50 pairs,MobileCLIP2-S2,Mean,Visual MLP,synthetic pairs,5,target_ap,0.390105,0.231559,0.510104
+all 50 pairs,MobileCLIP2-S2,Mean,Visual MLP,synthetic pairs,5,familiar_ap,0.581563,0.476208,0.678227
+all 50 pairs,MobileCLIP2-S2,Mean,Visual MLP,synthetic pairs,10,target_ap,0.442305,0.270724,0.559248
+all 50 pairs,MobileCLIP2-S2,Mean,Visual MLP,synthetic pairs,10,familiar_ap,0.587122,0.486055,0.679775
+all 50 pairs,MobileCLIP2-S2,Mean,Visual MLP,synthetic pairs,all,target_ap,0.460778,0.283702,0.578417
+all 50 pairs,MobileCLIP2-S2,Mean,Visual MLP,synthetic pairs,all,familiar_ap,0.577576,0.47087,0.675835
+all 50 pairs,MobileCLIP2-S2,Mean,Visual MLP,"synthetic pairs, labels reversed in half",10,target_ap,0.292571,0.178052,0.413412
+all 50 pairs,MobileCLIP2-S2,Mean,Visual MLP,"synthetic pairs, labels reversed in half",10,familiar_ap,0.582995,0.483298,0.673958
+all 50 pairs,MobileCLIP2-S2,Mean,Visual MLP,synthetic pairs of the other category,10,target_ap,0.359904,0.219078,0.483485
+all 50 pairs,MobileCLIP2-S2,Mean,Visual MLP,synthetic pairs of the other category,10,familiar_ap,0.589619,0.489034,0.681606
+all 50 pairs,MobileCLIP2-S2,Mean,Visual MLP,"synthetic pairs, each image counted once",10,target_ap,0.339828,0.195646,0.475255
+all 50 pairs,MobileCLIP2-S2,Mean,Visual MLP,"synthetic pairs, each image counted once",10,familiar_ap,0.580627,0.474848,0.675665
+all 50 pairs,MobileCLIP2-S2,Mean,Visual MLP,synthetic pairs and 5 real videos,10,target_ap,0.461287,0.283586,0.578274
+all 50 pairs,MobileCLIP2-S2,Mean,Visual MLP,synthetic pairs and 5 real videos,10,familiar_ap,0.578405,0.47384,0.675105
+all 50 pairs,SigLIP2 Giant,Animal,Original MLP,synthetic pairs,5,target_ap,0.245569,0.14036,0.428738
+all 50 pairs,SigLIP2 Giant,Animal,Original MLP,synthetic pairs,5,familiar_ap,0.520079,0.390212,0.655743
+all 50 pairs,SigLIP2 Giant,Animal,Original MLP,synthetic pairs,10,target_ap,0.275253,0.15754,0.449235
+all 50 pairs,SigLIP2 Giant,Animal,Original MLP,synthetic pairs,10,familiar_ap,0.539316,0.406886,0.674133
+all 50 pairs,SigLIP2 Giant,Animal,Original MLP,synthetic pairs,all,target_ap,0.40573,0.23736,0.590109
+all 50 pairs,SigLIP2 Giant,Animal,Original MLP,synthetic pairs,all,familiar_ap,0.546616,0.423225,0.673459
+all 50 pairs,SigLIP2 Giant,Animal,Original MLP,"synthetic pairs, labels reversed in half",10,target_ap,0.178093,0.104094,0.323334
+all 50 pairs,SigLIP2 Giant,Animal,Original MLP,"synthetic pairs, labels reversed in half",10,familiar_ap,0.526192,0.393099,0.663362
+all 50 pairs,SigLIP2 Giant,Animal,Original MLP,synthetic pairs of the other category,10,target_ap,0.182062,0.102071,0.344274
+all 50 pairs,SigLIP2 Giant,Animal,Original MLP,synthetic pairs of the other category,10,familiar_ap,0.533267,0.398953,0.671588
+all 50 pairs,SigLIP2 Giant,Animal,Original MLP,"synthetic pairs, each image counted once",10,target_ap,0.179583,0.102879,0.341148
+all 50 pairs,SigLIP2 Giant,Animal,Original MLP,"synthetic pairs, each image counted once",10,familiar_ap,0.517651,0.386381,0.657175
+all 50 pairs,SigLIP2 Giant,Animal,Original MLP,synthetic pairs and 5 real videos,10,target_ap,0.396206,0.231365,0.585548
+all 50 pairs,SigLIP2 Giant,Animal,Original MLP,synthetic pairs and 5 real videos,10,familiar_ap,0.538318,0.411415,0.668703
+all 50 pairs,SigLIP2 Giant,Animal,Refitted MLP,synthetic pairs,5,target_ap,0.266271,0.148877,0.437459
+all 50 pairs,SigLIP2 Giant,Animal,Refitted MLP,synthetic pairs,5,familiar_ap,0.528871,0.395537,0.666336
+all 50 pairs,SigLIP2 Giant,Animal,Refitted MLP,synthetic pairs,10,target_ap,0.305085,0.178091,0.486399
+all 50 pairs,SigLIP2 Giant,Animal,Refitted MLP,synthetic pairs,10,familiar_ap,0.546689,0.416988,0.678998
+all 50 pairs,SigLIP2 Giant,Animal,Refitted MLP,synthetic pairs,all,target_ap,0.458483,0.264308,0.64698
+all 50 pairs,SigLIP2 Giant,Animal,Refitted MLP,synthetic pairs,all,familiar_ap,0.564431,0.441908,0.684465
+all 50 pairs,SigLIP2 Giant,Animal,Refitted MLP,"synthetic pairs, labels reversed in half",10,target_ap,0.192867,0.109685,0.357072
+all 50 pairs,SigLIP2 Giant,Animal,Refitted MLP,"synthetic pairs, labels reversed in half",10,familiar_ap,0.535586,0.402392,0.673229
+all 50 pairs,SigLIP2 Giant,Animal,Refitted MLP,synthetic pairs of the other category,10,target_ap,0.164204,0.0899924,0.311784
+all 50 pairs,SigLIP2 Giant,Animal,Refitted MLP,synthetic pairs of the other category,10,familiar_ap,0.546583,0.414371,0.679437
+all 50 pairs,SigLIP2 Giant,Animal,Refitted MLP,"synthetic pairs, each image counted once",10,target_ap,0.189763,0.0994699,0.365088
+all 50 pairs,SigLIP2 Giant,Animal,Refitted MLP,"synthetic pairs, each image counted once",10,familiar_ap,0.540055,0.412258,0.67041
+all 50 pairs,SigLIP2 Giant,Animal,Refitted MLP,synthetic pairs and 5 real videos,10,target_ap,0.446301,0.260917,0.637138
+all 50 pairs,SigLIP2 Giant,Animal,Refitted MLP,synthetic pairs and 5 real videos,10,familiar_ap,0.549978,0.424797,0.677226
+all 50 pairs,SigLIP2 Giant,Animal,Visual MLP,synthetic pairs,5,target_ap,0.646085,0.301202,0.839262
+all 50 pairs,SigLIP2 Giant,Animal,Visual MLP,synthetic pairs,5,familiar_ap,0.568331,0.462092,0.682673
+all 50 pairs,SigLIP2 Giant,Animal,Visual MLP,synthetic pairs,10,target_ap,0.638479,0.278777,0.84004
+all 50 pairs,SigLIP2 Giant,Animal,Visual MLP,synthetic pairs,10,familiar_ap,0.552185,0.442787,0.67525
+all 50 pairs,SigLIP2 Giant,Animal,Visual MLP,synthetic pairs,all,target_ap,0.679404,0.306871,0.875718
+all 50 pairs,SigLIP2 Giant,Animal,Visual MLP,synthetic pairs,all,familiar_ap,0.566629,0.455509,0.686131
+all 50 pairs,SigLIP2 Giant,Animal,Visual MLP,"synthetic pairs, labels reversed in half",10,target_ap,0.440168,0.208964,0.65753
+all 50 pairs,SigLIP2 Giant,Animal,Visual MLP,"synthetic pairs, labels reversed in half",10,familiar_ap,0.54525,0.436514,0.669443
+all 50 pairs,SigLIP2 Giant,Animal,Visual MLP,synthetic pairs of the other category,10,target_ap,0.546713,0.252451,0.759636
+all 50 pairs,SigLIP2 Giant,Animal,Visual MLP,synthetic pairs of the other category,10,familiar_ap,0.562227,0.449859,0.684735
+all 50 pairs,SigLIP2 Giant,Animal,Visual MLP,"synthetic pairs, each image counted once",10,target_ap,0.439893,0.190036,0.682116
+all 50 pairs,SigLIP2 Giant,Animal,Visual MLP,"synthetic pairs, each image counted once",10,familiar_ap,0.541426,0.432896,0.666458
+all 50 pairs,SigLIP2 Giant,Animal,Visual MLP,synthetic pairs and 5 real videos,10,target_ap,0.650365,0.283294,0.852873
+all 50 pairs,SigLIP2 Giant,Animal,Visual MLP,synthetic pairs and 5 real videos,10,familiar_ap,0.554402,0.450531,0.6687
+all 50 pairs,SigLIP2 Giant,Pedestrian,Original MLP,synthetic pairs,5,target_ap,0.238131,0.118278,0.428368
+all 50 pairs,SigLIP2 Giant,Pedestrian,Original MLP,synthetic pairs,5,familiar_ap,0.621546,0.484013,0.738838
+all 50 pairs,SigLIP2 Giant,Pedestrian,Original MLP,synthetic pairs,10,target_ap,0.251301,0.127899,0.437593
+all 50 pairs,SigLIP2 Giant,Pedestrian,Original MLP,synthetic pairs,10,familiar_ap,0.627042,0.491111,0.74405
+all 50 pairs,SigLIP2 Giant,Pedestrian,Original MLP,synthetic pairs,all,target_ap,0.337097,0.188405,0.52541
+all 50 pairs,SigLIP2 Giant,Pedestrian,Original MLP,synthetic pairs,all,familiar_ap,0.628731,0.485379,0.748566
+all 50 pairs,SigLIP2 Giant,Pedestrian,Original MLP,"synthetic pairs, labels reversed in half",10,target_ap,0.203701,0.0965908,0.387954
+all 50 pairs,SigLIP2 Giant,Pedestrian,Original MLP,"synthetic pairs, labels reversed in half",10,familiar_ap,0.618996,0.484753,0.736352
+all 50 pairs,SigLIP2 Giant,Pedestrian,Original MLP,synthetic pairs of the other category,10,target_ap,0.248571,0.112817,0.437757
+all 50 pairs,SigLIP2 Giant,Pedestrian,Original MLP,synthetic pairs of the other category,10,familiar_ap,0.634724,0.492935,0.751777
+all 50 pairs,SigLIP2 Giant,Pedestrian,Original MLP,"synthetic pairs, each image counted once",10,target_ap,0.288857,0.1416,0.493202
+all 50 pairs,SigLIP2 Giant,Pedestrian,Original MLP,"synthetic pairs, each image counted once",10,familiar_ap,0.630811,0.493434,0.746301
+all 50 pairs,SigLIP2 Giant,Pedestrian,Original MLP,synthetic pairs and 5 real videos,10,target_ap,0.303532,0.167318,0.485975
+all 50 pairs,SigLIP2 Giant,Pedestrian,Original MLP,synthetic pairs and 5 real videos,10,familiar_ap,0.623417,0.486442,0.741049
+all 50 pairs,SigLIP2 Giant,Pedestrian,Refitted MLP,synthetic pairs,5,target_ap,0.253665,0.112957,0.454754
+all 50 pairs,SigLIP2 Giant,Pedestrian,Refitted MLP,synthetic pairs,5,familiar_ap,0.616936,0.481275,0.7333
+all 50 pairs,SigLIP2 Giant,Pedestrian,Refitted MLP,synthetic pairs,10,target_ap,0.25304,0.11839,0.440334
+all 50 pairs,SigLIP2 Giant,Pedestrian,Refitted MLP,synthetic pairs,10,familiar_ap,0.614344,0.480405,0.73125
+all 50 pairs,SigLIP2 Giant,Pedestrian,Refitted MLP,synthetic pairs,all,target_ap,0.303194,0.159129,0.489577
+all 50 pairs,SigLIP2 Giant,Pedestrian,Refitted MLP,synthetic pairs,all,familiar_ap,0.616889,0.468639,0.739225
+all 50 pairs,SigLIP2 Giant,Pedestrian,Refitted MLP,"synthetic pairs, labels reversed in half",10,target_ap,0.205231,0.0883243,0.393328
+all 50 pairs,SigLIP2 Giant,Pedestrian,Refitted MLP,"synthetic pairs, labels reversed in half",10,familiar_ap,0.610327,0.479289,0.726362
+all 50 pairs,SigLIP2 Giant,Pedestrian,Refitted MLP,synthetic pairs of the other category,10,target_ap,0.26243,0.112338,0.453226
+all 50 pairs,SigLIP2 Giant,Pedestrian,Refitted MLP,synthetic pairs of the other category,10,familiar_ap,0.631102,0.490364,0.748587
+all 50 pairs,SigLIP2 Giant,Pedestrian,Refitted MLP,"synthetic pairs, each image counted once",10,target_ap,0.295009,0.125334,0.51124
+all 50 pairs,SigLIP2 Giant,Pedestrian,Refitted MLP,"synthetic pairs, each image counted once",10,familiar_ap,0.623813,0.487978,0.738679
+all 50 pairs,SigLIP2 Giant,Pedestrian,Refitted MLP,synthetic pairs and 5 real videos,10,target_ap,0.298602,0.151533,0.487813
+all 50 pairs,SigLIP2 Giant,Pedestrian,Refitted MLP,synthetic pairs and 5 real videos,10,familiar_ap,0.612684,0.475893,0.730554
+all 50 pairs,SigLIP2 Giant,Pedestrian,Visual MLP,synthetic pairs,5,target_ap,0.245525,0.144365,0.39826
+all 50 pairs,SigLIP2 Giant,Pedestrian,Visual MLP,synthetic pairs,5,familiar_ap,0.653663,0.517669,0.766397
+all 50 pairs,SigLIP2 Giant,Pedestrian,Visual MLP,synthetic pairs,10,target_ap,0.299848,0.151606,0.48909
+all 50 pairs,SigLIP2 Giant,Pedestrian,Visual MLP,synthetic pairs,10,familiar_ap,0.639842,0.505051,0.752584
+all 50 pairs,SigLIP2 Giant,Pedestrian,Visual MLP,synthetic pairs,all,target_ap,0.354679,0.191346,0.557974
+all 50 pairs,SigLIP2 Giant,Pedestrian,Visual MLP,synthetic pairs,all,familiar_ap,0.640795,0.5003,0.756456
+all 50 pairs,SigLIP2 Giant,Pedestrian,Visual MLP,"synthetic pairs, labels reversed in half",10,target_ap,0.226848,0.124165,0.378617
+all 50 pairs,SigLIP2 Giant,Pedestrian,Visual MLP,"synthetic pairs, labels reversed in half",10,familiar_ap,0.635593,0.504045,0.747348
+all 50 pairs,SigLIP2 Giant,Pedestrian,Visual MLP,synthetic pairs of the other category,10,target_ap,0.232145,0.127345,0.389606
+all 50 pairs,SigLIP2 Giant,Pedestrian,Visual MLP,synthetic pairs of the other category,10,familiar_ap,0.650331,0.523627,0.758405
+all 50 pairs,SigLIP2 Giant,Pedestrian,Visual MLP,"synthetic pairs, each image counted once",10,target_ap,0.228619,0.132524,0.392386
+all 50 pairs,SigLIP2 Giant,Pedestrian,Visual MLP,"synthetic pairs, each image counted once",10,familiar_ap,0.646446,0.509191,0.760846
+all 50 pairs,SigLIP2 Giant,Pedestrian,Visual MLP,synthetic pairs and 5 real videos,10,target_ap,0.287413,0.164546,0.458924
+all 50 pairs,SigLIP2 Giant,Pedestrian,Visual MLP,synthetic pairs and 5 real videos,10,familiar_ap,0.651245,0.518848,0.762076
+all 50 pairs,SigLIP2 Giant,Mean,Original MLP,synthetic pairs,5,target_ap,0.24185,0.173019,0.360713
+all 50 pairs,SigLIP2 Giant,Mean,Original MLP,synthetic pairs,5,familiar_ap,0.570813,0.465113,0.67923
+all 50 pairs,SigLIP2 Giant,Mean,Original MLP,synthetic pairs,10,target_ap,0.263277,0.190232,0.381769
+all 50 pairs,SigLIP2 Giant,Mean,Original MLP,synthetic pairs,10,familiar_ap,0.583179,0.476961,0.690132
+all 50 pairs,SigLIP2 Giant,Mean,Original MLP,synthetic pairs,all,target_ap,0.371413,0.263225,0.505641
+all 50 pairs,SigLIP2 Giant,Mean,Original MLP,synthetic pairs,all,familiar_ap,0.587673,0.481057,0.692235
+all 50 pairs,SigLIP2 Giant,Mean,Original MLP,"synthetic pairs, labels reversed in half",10,target_ap,0.190897,0.136736,0.293604
+all 50 pairs,SigLIP2 Giant,Mean,Original MLP,"synthetic pairs, labels reversed in half",10,familiar_ap,0.572594,0.467117,0.682394
+all 50 pairs,SigLIP2 Giant,Mean,Original MLP,synthetic pairs of the other category,10,target_ap,0.215316,0.151997,0.322844
+all 50 pairs,SigLIP2 Giant,Mean,Original MLP,synthetic pairs of the other category,10,familiar_ap,0.583995,0.475444,0.692239
+all 50 pairs,SigLIP2 Giant,Mean,Original MLP,"synthetic pairs, each image counted once",10,target_ap,0.23422,0.163902,0.351664
+all 50 pairs,SigLIP2 Giant,Mean,Original MLP,"synthetic pairs, each image counted once",10,familiar_ap,0.574231,0.469916,0.682304
+all 50 pairs,SigLIP2 Giant,Mean,Original MLP,synthetic pairs and 5 real videos,10,target_ap,0.349869,0.251622,0.477036
+all 50 pairs,SigLIP2 Giant,Mean,Original MLP,synthetic pairs and 5 real videos,10,familiar_ap,0.580867,0.475467,0.686426
+all 50 pairs,SigLIP2 Giant,Mean,Refitted MLP,synthetic pairs,5,target_ap,0.259968,0.183751,0.374581
+all 50 pairs,SigLIP2 Giant,Mean,Refitted MLP,synthetic pairs,5,familiar_ap,0.572904,0.465236,0.681734
+all 50 pairs,SigLIP2 Giant,Mean,Refitted MLP,synthetic pairs,10,target_ap,0.279062,0.200556,0.392739
+all 50 pairs,SigLIP2 Giant,Mean,Refitted MLP,synthetic pairs,10,familiar_ap,0.580517,0.476256,0.687385
+all 50 pairs,SigLIP2 Giant,Mean,Refitted MLP,synthetic pairs,all,target_ap,0.380838,0.266792,0.503396
+all 50 pairs,SigLIP2 Giant,Mean,Refitted MLP,synthetic pairs,all,familiar_ap,0.59066,0.483703,0.69362
+all 50 pairs,SigLIP2 Giant,Mean,Refitted MLP,"synthetic pairs, labels reversed in half",10,target_ap,0.199049,0.139178,0.307834
+all 50 pairs,SigLIP2 Giant,Mean,Refitted MLP,"synthetic pairs, labels reversed in half",10,familiar_ap,0.572956,0.467591,0.682501
+all 50 pairs,SigLIP2 Giant,Mean,Refitted MLP,synthetic pairs of the other category,10,target_ap,0.213317,0.1489,0.314119
+all 50 pairs,SigLIP2 Giant,Mean,Refitted MLP,synthetic pairs of the other category,10,familiar_ap,0.588842,0.481221,0.694417
+all 50 pairs,SigLIP2 Giant,Mean,Refitted MLP,"synthetic pairs, each image counted once",10,target_ap,0.242386,0.163019,0.362775
+all 50 pairs,SigLIP2 Giant,Mean,Refitted MLP,"synthetic pairs, each image counted once",10,familiar_ap,0.581934,0.48009,0.685437
+all 50 pairs,SigLIP2 Giant,Mean,Refitted MLP,synthetic pairs and 5 real videos,10,target_ap,0.372451,0.265536,0.490536
+all 50 pairs,SigLIP2 Giant,Mean,Refitted MLP,synthetic pairs and 5 real videos,10,familiar_ap,0.581331,0.476496,0.685964
+all 50 pairs,SigLIP2 Giant,Mean,Visual MLP,synthetic pairs,5,target_ap,0.445805,0.270822,0.575758
+all 50 pairs,SigLIP2 Giant,Mean,Visual MLP,synthetic pairs,5,familiar_ap,0.610997,0.515022,0.706356
+all 50 pairs,SigLIP2 Giant,Mean,Visual MLP,synthetic pairs,10,target_ap,0.469164,0.283781,0.611613
+all 50 pairs,SigLIP2 Giant,Mean,Visual MLP,synthetic pairs,10,familiar_ap,0.596013,0.500107,0.694935
+all 50 pairs,SigLIP2 Giant,Mean,Visual MLP,synthetic pairs,all,target_ap,0.517042,0.319093,0.661614
+all 50 pairs,SigLIP2 Giant,Mean,Visual MLP,synthetic pairs,all,familiar_ap,0.603712,0.505007,0.703078
+all 50 pairs,SigLIP2 Giant,Mean,Visual MLP,"synthetic pairs, labels reversed in half",10,target_ap,0.333508,0.209993,0.468999
+all 50 pairs,SigLIP2 Giant,Mean,Visual MLP,"synthetic pairs, labels reversed in half",10,familiar_ap,0.590421,0.496467,0.688363
+all 50 pairs,SigLIP2 Giant,Mean,Visual MLP,synthetic pairs of the other category,10,target_ap,0.389429,0.238501,0.522467
+all 50 pairs,SigLIP2 Giant,Mean,Visual MLP,synthetic pairs of the other category,10,familiar_ap,0.606279,0.511332,0.702515
+all 50 pairs,SigLIP2 Giant,Mean,Visual MLP,"synthetic pairs, each image counted once",10,target_ap,0.334256,0.200578,0.490815
+all 50 pairs,SigLIP2 Giant,Mean,Visual MLP,"synthetic pairs, each image counted once",10,familiar_ap,0.593936,0.494235,0.695576
+all 50 pairs,SigLIP2 Giant,Mean,Visual MLP,synthetic pairs and 5 real videos,10,target_ap,0.468889,0.281015,0.60737
+all 50 pairs,SigLIP2 Giant,Mean,Visual MLP,synthetic pairs and 5 real videos,10,familiar_ap,0.602824,0.507853,0.697695
+40 pairs accepted by the automated review,MobileCLIP2-S2,Animal,Original MLP,synthetic pairs,5,target_ap,0.41573,0.180078,0.61112
+40 pairs accepted by the automated review,MobileCLIP2-S2,Animal,Original MLP,synthetic pairs,5,familiar_ap,0.509446,0.402358,0.610582
+40 pairs accepted by the automated review,MobileCLIP2-S2,Animal,Original MLP,synthetic pairs,10,target_ap,0.559174,0.232435,0.754287
+40 pairs accepted by the automated review,MobileCLIP2-S2,Animal,Original MLP,synthetic pairs,10,familiar_ap,0.521479,0.413552,0.621964
+40 pairs accepted by the automated review,MobileCLIP2-S2,Animal,Original MLP,synthetic pairs,all,target_ap,0.609985,0.252965,0.809357
+40 pairs accepted by the automated review,MobileCLIP2-S2,Animal,Original MLP,synthetic pairs,all,familiar_ap,0.507685,0.3947,0.617827
+40 pairs accepted by the automated review,MobileCLIP2-S2,Animal,Original MLP,"synthetic pairs, labels reversed in half",10,target_ap,0.352196,0.147852,0.532518
+40 pairs accepted by the automated review,MobileCLIP2-S2,Animal,Original MLP,"synthetic pairs, labels reversed in half",10,familiar_ap,0.522447,0.416127,0.619502
+40 pairs accepted by the automated review,MobileCLIP2-S2,Animal,Original MLP,synthetic pairs of the other category,10,target_ap,0.292203,0.130152,0.466686
+40 pairs accepted by the automated review,MobileCLIP2-S2,Animal,Original MLP,synthetic pairs of the other category,10,familiar_ap,0.525168,0.420382,0.620193
+40 pairs accepted by the automated review,MobileCLIP2-S2,Animal,Original MLP,"synthetic pairs, each image counted once",10,target_ap,0.322126,0.130357,0.502432
+40 pairs accepted by the automated review,MobileCLIP2-S2,Animal,Original MLP,"synthetic pairs, each image counted once",10,familiar_ap,0.515508,0.413914,0.610021
+40 pairs accepted by the automated review,MobileCLIP2-S2,Animal,Original MLP,synthetic pairs and 5 real videos,10,target_ap,0.587817,0.248765,0.784563
+40 pairs accepted by the automated review,MobileCLIP2-S2,Animal,Original MLP,synthetic pairs and 5 real videos,10,familiar_ap,0.514492,0.406627,0.616054
+40 pairs accepted by the automated review,MobileCLIP2-S2,Animal,Refitted MLP,synthetic pairs,5,target_ap,0.430348,0.191635,0.619437
+40 pairs accepted by the automated review,MobileCLIP2-S2,Animal,Refitted MLP,synthetic pairs,5,familiar_ap,0.505893,0.403205,0.604341
+40 pairs accepted by the automated review,MobileCLIP2-S2,Animal,Refitted MLP,synthetic pairs,10,target_ap,0.572319,0.231983,0.772826
+40 pairs accepted by the automated review,MobileCLIP2-S2,Animal,Refitted MLP,synthetic pairs,10,familiar_ap,0.524079,0.422158,0.617191
+40 pairs accepted by the automated review,MobileCLIP2-S2,Animal,Refitted MLP,synthetic pairs,all,target_ap,0.602616,0.252205,0.802031
+40 pairs accepted by the automated review,MobileCLIP2-S2,Animal,Refitted MLP,synthetic pairs,all,familiar_ap,0.515189,0.409602,0.614406
+40 pairs accepted by the automated review,MobileCLIP2-S2,Animal,Refitted MLP,"synthetic pairs, labels reversed in half",10,target_ap,0.287612,0.112998,0.462469
+40 pairs accepted by the automated review,MobileCLIP2-S2,Animal,Refitted MLP,"synthetic pairs, labels reversed in half",10,familiar_ap,0.514581,0.414033,0.604979
+40 pairs accepted by the automated review,MobileCLIP2-S2,Animal,Refitted MLP,synthetic pairs of the other category,10,target_ap,0.180669,0.0783685,0.320447
+40 pairs accepted by the automated review,MobileCLIP2-S2,Animal,Refitted MLP,synthetic pairs of the other category,10,familiar_ap,0.518051,0.418207,0.609162
+40 pairs accepted by the automated review,MobileCLIP2-S2,Animal,Refitted MLP,"synthetic pairs, each image counted once",10,target_ap,0.222757,0.086308,0.387412
+40 pairs accepted by the automated review,MobileCLIP2-S2,Animal,Refitted MLP,"synthetic pairs, each image counted once",10,familiar_ap,0.506166,0.409292,0.597693
+40 pairs accepted by the automated review,MobileCLIP2-S2,Animal,Refitted MLP,synthetic pairs and 5 real videos,10,target_ap,0.585716,0.256503,0.78022
+40 pairs accepted by the automated review,MobileCLIP2-S2,Animal,Refitted MLP,synthetic pairs and 5 real videos,10,familiar_ap,0.506528,0.406737,0.600626
+40 pairs accepted by the automated review,MobileCLIP2-S2,Animal,Visual MLP,synthetic pairs,5,target_ap,0.590921,0.298812,0.776732
+40 pairs accepted by the automated review,MobileCLIP2-S2,Animal,Visual MLP,synthetic pairs,5,familiar_ap,0.580462,0.461205,0.693305
+40 pairs accepted by the automated review,MobileCLIP2-S2,Animal,Visual MLP,synthetic pairs,10,target_ap,0.620977,0.306197,0.800698
+40 pairs accepted by the automated review,MobileCLIP2-S2,Animal,Visual MLP,synthetic pairs,10,familiar_ap,0.583573,0.470217,0.690783
+40 pairs accepted by the automated review,MobileCLIP2-S2,Animal,Visual MLP,synthetic pairs,all,target_ap,0.642539,0.301209,0.829269
+40 pairs accepted by the automated review,MobileCLIP2-S2,Animal,Visual MLP,synthetic pairs,all,familiar_ap,0.555239,0.439465,0.670107
+40 pairs accepted by the automated review,MobileCLIP2-S2,Animal,Visual MLP,"synthetic pairs, labels reversed in half",10,target_ap,0.428443,0.204009,0.616569
+40 pairs accepted by the automated review,MobileCLIP2-S2,Animal,Visual MLP,"synthetic pairs, labels reversed in half",10,familiar_ap,0.585226,0.474112,0.690782
+40 pairs accepted by the automated review,MobileCLIP2-S2,Animal,Visual MLP,synthetic pairs of the other category,10,target_ap,0.471524,0.237296,0.667177
+40 pairs accepted by the automated review,MobileCLIP2-S2,Animal,Visual MLP,synthetic pairs of the other category,10,familiar_ap,0.593758,0.480036,0.701135
+40 pairs accepted by the automated review,MobileCLIP2-S2,Animal,Visual MLP,"synthetic pairs, each image counted once",10,target_ap,0.469297,0.217939,0.689738
+40 pairs accepted by the automated review,MobileCLIP2-S2,Animal,Visual MLP,"synthetic pairs, each image counted once",10,familiar_ap,0.572344,0.455855,0.685461
+40 pairs accepted by the automated review,MobileCLIP2-S2,Animal,Visual MLP,synthetic pairs and 5 real videos,10,target_ap,0.66817,0.336052,0.84154
+40 pairs accepted by the automated review,MobileCLIP2-S2,Animal,Visual MLP,synthetic pairs and 5 real videos,10,familiar_ap,0.570486,0.454107,0.681826
+40 pairs accepted by the automated review,MobileCLIP2-S2,Pedestrian,Original MLP,synthetic pairs,5,target_ap,0.170995,0.0578563,0.33296
+40 pairs accepted by the automated review,MobileCLIP2-S2,Pedestrian,Original MLP,synthetic pairs,5,familiar_ap,0.535961,0.408575,0.649652
+40 pairs accepted by the automated review,MobileCLIP2-S2,Pedestrian,Original MLP,synthetic pairs,10,target_ap,0.168307,0.0572702,0.334552
+40 pairs accepted by the automated review,MobileCLIP2-S2,Pedestrian,Original MLP,synthetic pairs,10,familiar_ap,0.537989,0.40503,0.657119
+40 pairs accepted by the automated review,MobileCLIP2-S2,Pedestrian,Original MLP,synthetic pairs,all,target_ap,0.19022,0.0626779,0.359411
+40 pairs accepted by the automated review,MobileCLIP2-S2,Pedestrian,Original MLP,synthetic pairs,all,familiar_ap,0.5307,0.406322,0.645457
+40 pairs accepted by the automated review,MobileCLIP2-S2,Pedestrian,Original MLP,"synthetic pairs, labels reversed in half",10,target_ap,0.112516,0.0478848,0.238993
+40 pairs accepted by the automated review,MobileCLIP2-S2,Pedestrian,Original MLP,"synthetic pairs, labels reversed in half",10,familiar_ap,0.521507,0.393528,0.639368
+40 pairs accepted by the automated review,MobileCLIP2-S2,Pedestrian,Original MLP,synthetic pairs of the other category,10,target_ap,0.137169,0.0501965,0.289791
+40 pairs accepted by the automated review,MobileCLIP2-S2,Pedestrian,Original MLP,synthetic pairs of the other category,10,familiar_ap,0.541919,0.405743,0.665528
+40 pairs accepted by the automated review,MobileCLIP2-S2,Pedestrian,Original MLP,"synthetic pairs, each image counted once",10,target_ap,0.145968,0.0563608,0.296215
+40 pairs accepted by the automated review,MobileCLIP2-S2,Pedestrian,Original MLP,"synthetic pairs, each image counted once",10,familiar_ap,0.544286,0.423003,0.655782
+40 pairs accepted by the automated review,MobileCLIP2-S2,Pedestrian,Original MLP,synthetic pairs and 5 real videos,10,target_ap,0.187296,0.0692147,0.34967
+40 pairs accepted by the automated review,MobileCLIP2-S2,Pedestrian,Original MLP,synthetic pairs and 5 real videos,10,familiar_ap,0.548856,0.418457,0.665833
+40 pairs accepted by the automated review,MobileCLIP2-S2,Pedestrian,Refitted MLP,synthetic pairs,5,target_ap,0.156299,0.0558602,0.309884
+40 pairs accepted by the automated review,MobileCLIP2-S2,Pedestrian,Refitted MLP,synthetic pairs,5,familiar_ap,0.531615,0.405386,0.645358
+40 pairs accepted by the automated review,MobileCLIP2-S2,Pedestrian,Refitted MLP,synthetic pairs,10,target_ap,0.17412,0.0620855,0.328771
+40 pairs accepted by the automated review,MobileCLIP2-S2,Pedestrian,Refitted MLP,synthetic pairs,10,familiar_ap,0.512719,0.385456,0.630809
+40 pairs accepted by the automated review,MobileCLIP2-S2,Pedestrian,Refitted MLP,synthetic pairs,all,target_ap,0.179431,0.0535891,0.348863
+40 pairs accepted by the automated review,MobileCLIP2-S2,Pedestrian,Refitted MLP,synthetic pairs,all,familiar_ap,0.514118,0.389143,0.629379
+40 pairs accepted by the automated review,MobileCLIP2-S2,Pedestrian,Refitted MLP,"synthetic pairs, labels reversed in half",10,target_ap,0.113146,0.0506894,0.219619
+40 pairs accepted by the automated review,MobileCLIP2-S2,Pedestrian,Refitted MLP,"synthetic pairs, labels reversed in half",10,familiar_ap,0.501366,0.376333,0.617706
+40 pairs accepted by the automated review,MobileCLIP2-S2,Pedestrian,Refitted MLP,synthetic pairs of the other category,10,target_ap,0.144686,0.0537194,0.288226
+40 pairs accepted by the automated review,MobileCLIP2-S2,Pedestrian,Refitted MLP,synthetic pairs of the other category,10,familiar_ap,0.524008,0.390574,0.646603
+40 pairs accepted by the automated review,MobileCLIP2-S2,Pedestrian,Refitted MLP,"synthetic pairs, each image counted once",10,target_ap,0.143512,0.0551341,0.293151
+40 pairs accepted by the automated review,MobileCLIP2-S2,Pedestrian,Refitted MLP,"synthetic pairs, each image counted once",10,familiar_ap,0.542959,0.416321,0.659276
+40 pairs accepted by the automated review,MobileCLIP2-S2,Pedestrian,Refitted MLP,synthetic pairs and 5 real videos,10,target_ap,0.188847,0.0720655,0.346739
+40 pairs accepted by the automated review,MobileCLIP2-S2,Pedestrian,Refitted MLP,synthetic pairs and 5 real videos,10,familiar_ap,0.542105,0.408176,0.663122
+40 pairs accepted by the automated review,MobileCLIP2-S2,Pedestrian,Visual MLP,synthetic pairs,5,target_ap,0.204952,0.0859536,0.383544
+40 pairs accepted by the automated review,MobileCLIP2-S2,Pedestrian,Visual MLP,synthetic pairs,5,familiar_ap,0.582639,0.435607,0.710002
+40 pairs accepted by the automated review,MobileCLIP2-S2,Pedestrian,Visual MLP,synthetic pairs,10,target_ap,0.275158,0.125092,0.454671
+40 pairs accepted by the automated review,MobileCLIP2-S2,Pedestrian,Visual MLP,synthetic pairs,10,familiar_ap,0.591034,0.446188,0.716351
+40 pairs accepted by the automated review,MobileCLIP2-S2,Pedestrian,Visual MLP,synthetic pairs,all,target_ap,0.262323,0.121835,0.445151
+40 pairs accepted by the automated review,MobileCLIP2-S2,Pedestrian,Visual MLP,synthetic pairs,all,familiar_ap,0.589965,0.444897,0.712946
+40 pairs accepted by the automated review,MobileCLIP2-S2,Pedestrian,Visual MLP,"synthetic pairs, labels reversed in half",10,target_ap,0.201725,0.0870643,0.377255
+40 pairs accepted by the automated review,MobileCLIP2-S2,Pedestrian,Visual MLP,"synthetic pairs, labels reversed in half",10,familiar_ap,0.583345,0.440036,0.708845
+40 pairs accepted by the automated review,MobileCLIP2-S2,Pedestrian,Visual MLP,synthetic pairs of the other category,10,target_ap,0.23565,0.0997264,0.420078
+40 pairs accepted by the automated review,MobileCLIP2-S2,Pedestrian,Visual MLP,synthetic pairs of the other category,10,familiar_ap,0.584845,0.436118,0.713073
+40 pairs accepted by the automated review,MobileCLIP2-S2,Pedestrian,Visual MLP,"synthetic pairs, each image counted once",10,target_ap,0.212468,0.0862794,0.399272
+40 pairs accepted by the automated review,MobileCLIP2-S2,Pedestrian,Visual MLP,"synthetic pairs, each image counted once",10,familiar_ap,0.588554,0.440451,0.71393
+40 pairs accepted by the automated review,MobileCLIP2-S2,Pedestrian,Visual MLP,synthetic pairs and 5 real videos,10,target_ap,0.263458,0.121591,0.442966
+40 pairs accepted by the automated review,MobileCLIP2-S2,Pedestrian,Visual MLP,synthetic pairs and 5 real videos,10,familiar_ap,0.585806,0.440621,0.711374
+40 pairs accepted by the automated review,MobileCLIP2-S2,Mean,Original MLP,synthetic pairs,5,target_ap,0.293362,0.165099,0.404356
+40 pairs accepted by the automated review,MobileCLIP2-S2,Mean,Original MLP,synthetic pairs,5,familiar_ap,0.522703,0.429087,0.612461
+40 pairs accepted by the automated review,MobileCLIP2-S2,Mean,Original MLP,synthetic pairs,10,target_ap,0.363741,0.199004,0.47468
+40 pairs accepted by the automated review,MobileCLIP2-S2,Mean,Original MLP,synthetic pairs,10,familiar_ap,0.529734,0.436393,0.618874
+40 pairs accepted by the automated review,MobileCLIP2-S2,Mean,Original MLP,synthetic pairs,all,target_ap,0.400102,0.217279,0.517501
+40 pairs accepted by the automated review,MobileCLIP2-S2,Mean,Original MLP,synthetic pairs,all,familiar_ap,0.519192,0.42534,0.609537
+40 pairs accepted by the automated review,MobileCLIP2-S2,Mean,Original MLP,"synthetic pairs, labels reversed in half",10,target_ap,0.232356,0.131236,0.327225
+40 pairs accepted by the automated review,MobileCLIP2-S2,Mean,Original MLP,"synthetic pairs, labels reversed in half",10,familiar_ap,0.521977,0.431631,0.608324
+40 pairs accepted by the automated review,MobileCLIP2-S2,Mean,Original MLP,synthetic pairs of the other category,10,target_ap,0.214686,0.123422,0.313056
+40 pairs accepted by the automated review,MobileCLIP2-S2,Mean,Original MLP,synthetic pairs of the other category,10,familiar_ap,0.533544,0.441573,0.619915
+40 pairs accepted by the automated review,MobileCLIP2-S2,Mean,Original MLP,"synthetic pairs, each image counted once",10,target_ap,0.234047,0.131138,0.335414
+40 pairs accepted by the automated review,MobileCLIP2-S2,Mean,Original MLP,"synthetic pairs, each image counted once",10,familiar_ap,0.529897,0.440598,0.616105
+40 pairs accepted by the automated review,MobileCLIP2-S2,Mean,Original MLP,synthetic pairs and 5 real videos,10,target_ap,0.387556,0.213247,0.502069
+40 pairs accepted by the automated review,MobileCLIP2-S2,Mean,Original MLP,synthetic pairs and 5 real videos,10,familiar_ap,0.531674,0.434752,0.623532
+40 pairs accepted by the automated review,MobileCLIP2-S2,Mean,Refitted MLP,synthetic pairs,5,target_ap,0.293323,0.16768,0.397812
+40 pairs accepted by the automated review,MobileCLIP2-S2,Mean,Refitted MLP,synthetic pairs,5,familiar_ap,0.518754,0.428603,0.603008
+40 pairs accepted by the automated review,MobileCLIP2-S2,Mean,Refitted MLP,synthetic pairs,10,target_ap,0.373219,0.201768,0.487612
+40 pairs accepted by the automated review,MobileCLIP2-S2,Mean,Refitted MLP,synthetic pairs,10,familiar_ap,0.518399,0.430711,0.600107
+40 pairs accepted by the automated review,MobileCLIP2-S2,Mean,Refitted MLP,synthetic pairs,all,target_ap,0.391023,0.207729,0.509153
+40 pairs accepted by the automated review,MobileCLIP2-S2,Mean,Refitted MLP,synthetic pairs,all,familiar_ap,0.514654,0.42601,0.600769
+40 pairs accepted by the automated review,MobileCLIP2-S2,Mean,Refitted MLP,"synthetic pairs, labels reversed in half",10,target_ap,0.200379,0.110879,0.296223
+40 pairs accepted by the automated review,MobileCLIP2-S2,Mean,Refitted MLP,"synthetic pairs, labels reversed in half",10,familiar_ap,0.507973,0.423043,0.587507
+40 pairs accepted by the automated review,MobileCLIP2-S2,Mean,Refitted MLP,synthetic pairs of the other category,10,target_ap,0.162678,0.0957321,0.251935
+40 pairs accepted by the automated review,MobileCLIP2-S2,Mean,Refitted MLP,synthetic pairs of the other category,10,familiar_ap,0.52103,0.433267,0.601979
+40 pairs accepted by the automated review,MobileCLIP2-S2,Mean,Refitted MLP,"synthetic pairs, each image counted once",10,target_ap,0.183134,0.101784,0.282128
+40 pairs accepted by the automated review,MobileCLIP2-S2,Mean,Refitted MLP,"synthetic pairs, each image counted once",10,familiar_ap,0.524563,0.436863,0.607342
+40 pairs accepted by the automated review,MobileCLIP2-S2,Mean,Refitted MLP,synthetic pairs and 5 real videos,10,target_ap,0.387281,0.217945,0.501544
+40 pairs accepted by the automated review,MobileCLIP2-S2,Mean,Refitted MLP,synthetic pairs and 5 real videos,10,familiar_ap,0.524317,0.43136,0.610511
+40 pairs accepted by the automated review,MobileCLIP2-S2,Mean,Visual MLP,synthetic pairs,5,target_ap,0.397937,0.237946,0.5159
+40 pairs accepted by the automated review,MobileCLIP2-S2,Mean,Visual MLP,synthetic pairs,5,familiar_ap,0.581551,0.476944,0.677761
+40 pairs accepted by the automated review,MobileCLIP2-S2,Mean,Visual MLP,synthetic pairs,10,target_ap,0.448067,0.274527,0.563974
+40 pairs accepted by the automated review,MobileCLIP2-S2,Mean,Visual MLP,synthetic pairs,10,familiar_ap,0.587304,0.486117,0.679736
+40 pairs accepted by the automated review,MobileCLIP2-S2,Mean,Visual MLP,synthetic pairs,all,target_ap,0.452431,0.26877,0.570727
+40 pairs accepted by the automated review,MobileCLIP2-S2,Mean,Visual MLP,synthetic pairs,all,familiar_ap,0.572602,0.468704,0.668645
+40 pairs accepted by the automated review,MobileCLIP2-S2,Mean,Visual MLP,"synthetic pairs, labels reversed in half",10,target_ap,0.315084,0.186691,0.436197
+40 pairs accepted by the automated review,MobileCLIP2-S2,Mean,Visual MLP,"synthetic pairs, labels reversed in half",10,familiar_ap,0.584286,0.484794,0.675047
+40 pairs accepted by the automated review,MobileCLIP2-S2,Mean,Visual MLP,synthetic pairs of the other category,10,target_ap,0.353587,0.217109,0.47764
+40 pairs accepted by the automated review,MobileCLIP2-S2,Mean,Visual MLP,synthetic pairs of the other category,10,familiar_ap,0.589301,0.489004,0.68107
+40 pairs accepted by the automated review,MobileCLIP2-S2,Mean,Visual MLP,"synthetic pairs, each image counted once",10,target_ap,0.340883,0.195917,0.476515
+40 pairs accepted by the automated review,MobileCLIP2-S2,Mean,Visual MLP,"synthetic pairs, each image counted once",10,familiar_ap,0.580449,0.474884,0.675498
+40 pairs accepted by the automated review,MobileCLIP2-S2,Mean,Visual MLP,synthetic pairs and 5 real videos,10,target_ap,0.465814,0.286644,0.58106
+40 pairs accepted by the automated review,MobileCLIP2-S2,Mean,Visual MLP,synthetic pairs and 5 real videos,10,familiar_ap,0.578146,0.473972,0.674306
+40 pairs accepted by the automated review,SigLIP2 Giant,Animal,Original MLP,synthetic pairs,5,target_ap,0.241995,0.138402,0.421675
+40 pairs accepted by the automated review,SigLIP2 Giant,Animal,Original MLP,synthetic pairs,5,familiar_ap,0.518948,0.387169,0.657009
+40 pairs accepted by the automated review,SigLIP2 Giant,Animal,Original MLP,synthetic pairs,10,target_ap,0.275176,0.156274,0.447177
+40 pairs accepted by the automated review,SigLIP2 Giant,Animal,Original MLP,synthetic pairs,10,familiar_ap,0.536285,0.401858,0.674519
+40 pairs accepted by the automated review,SigLIP2 Giant,Animal,Original MLP,synthetic pairs,all,target_ap,0.316051,0.170288,0.497324
+40 pairs accepted by the automated review,SigLIP2 Giant,Animal,Original MLP,synthetic pairs,all,familiar_ap,0.535588,0.409321,0.664838
+40 pairs accepted by the automated review,SigLIP2 Giant,Animal,Original MLP,"synthetic pairs, labels reversed in half",10,target_ap,0.181984,0.107418,0.3212
+40 pairs accepted by the automated review,SigLIP2 Giant,Animal,Original MLP,"synthetic pairs, labels reversed in half",10,familiar_ap,0.525495,0.391866,0.664593
+40 pairs accepted by the automated review,SigLIP2 Giant,Animal,Original MLP,synthetic pairs of the other category,10,target_ap,0.202992,0.114901,0.370251
+40 pairs accepted by the automated review,SigLIP2 Giant,Animal,Original MLP,synthetic pairs of the other category,10,familiar_ap,0.536067,0.399699,0.674853
+40 pairs accepted by the automated review,SigLIP2 Giant,Animal,Original MLP,"synthetic pairs, each image counted once",10,target_ap,0.180212,0.103227,0.340737
+40 pairs accepted by the automated review,SigLIP2 Giant,Animal,Original MLP,"synthetic pairs, each image counted once",10,familiar_ap,0.518528,0.387195,0.658162
+40 pairs accepted by the automated review,SigLIP2 Giant,Animal,Original MLP,synthetic pairs and 5 real videos,10,target_ap,0.404872,0.233842,0.594986
+40 pairs accepted by the automated review,SigLIP2 Giant,Animal,Original MLP,synthetic pairs and 5 real videos,10,familiar_ap,0.536359,0.407703,0.669029
+40 pairs accepted by the automated review,SigLIP2 Giant,Animal,Refitted MLP,synthetic pairs,5,target_ap,0.253521,0.140008,0.420154
+40 pairs accepted by the automated review,SigLIP2 Giant,Animal,Refitted MLP,synthetic pairs,5,familiar_ap,0.527777,0.39376,0.666392
+40 pairs accepted by the automated review,SigLIP2 Giant,Animal,Refitted MLP,synthetic pairs,10,target_ap,0.307604,0.173008,0.48606
+40 pairs accepted by the automated review,SigLIP2 Giant,Animal,Refitted MLP,synthetic pairs,10,familiar_ap,0.544446,0.41224,0.67918
+40 pairs accepted by the automated review,SigLIP2 Giant,Animal,Refitted MLP,synthetic pairs,all,target_ap,0.350545,0.186354,0.549991
+40 pairs accepted by the automated review,SigLIP2 Giant,Animal,Refitted MLP,synthetic pairs,all,familiar_ap,0.544155,0.416005,0.674044
+40 pairs accepted by the automated review,SigLIP2 Giant,Animal,Refitted MLP,"synthetic pairs, labels reversed in half",10,target_ap,0.179872,0.105372,0.325532
+40 pairs accepted by the automated review,SigLIP2 Giant,Animal,Refitted MLP,"synthetic pairs, labels reversed in half",10,familiar_ap,0.535801,0.402272,0.674529
+40 pairs accepted by the automated review,SigLIP2 Giant,Animal,Refitted MLP,synthetic pairs of the other category,10,target_ap,0.180508,0.0996606,0.335077
+40 pairs accepted by the automated review,SigLIP2 Giant,Animal,Refitted MLP,synthetic pairs of the other category,10,familiar_ap,0.55024,0.414658,0.684601
+40 pairs accepted by the automated review,SigLIP2 Giant,Animal,Refitted MLP,"synthetic pairs, each image counted once",10,target_ap,0.186915,0.0988324,0.357631
+40 pairs accepted by the automated review,SigLIP2 Giant,Animal,Refitted MLP,"synthetic pairs, each image counted once",10,familiar_ap,0.540345,0.411687,0.671151
+40 pairs accepted by the automated review,SigLIP2 Giant,Animal,Refitted MLP,synthetic pairs and 5 real videos,10,target_ap,0.450927,0.2572,0.643367
+40 pairs accepted by the automated review,SigLIP2 Giant,Animal,Refitted MLP,synthetic pairs and 5 real videos,10,familiar_ap,0.548672,0.422859,0.67724
+40 pairs accepted by the automated review,SigLIP2 Giant,Animal,Visual MLP,synthetic pairs,5,target_ap,0.646341,0.295516,0.843146
+40 pairs accepted by the automated review,SigLIP2 Giant,Animal,Visual MLP,synthetic pairs,5,familiar_ap,0.566102,0.459774,0.680818
+40 pairs accepted by the automated review,SigLIP2 Giant,Animal,Visual MLP,synthetic pairs,10,target_ap,0.650803,0.28697,0.849378
+40 pairs accepted by the automated review,SigLIP2 Giant,Animal,Visual MLP,synthetic pairs,10,familiar_ap,0.556816,0.447007,0.679295
+40 pairs accepted by the automated review,SigLIP2 Giant,Animal,Visual MLP,synthetic pairs,all,target_ap,0.654248,0.273242,0.862895
+40 pairs accepted by the automated review,SigLIP2 Giant,Animal,Visual MLP,synthetic pairs,all,familiar_ap,0.551385,0.444985,0.671935
+40 pairs accepted by the automated review,SigLIP2 Giant,Animal,Visual MLP,"synthetic pairs, labels reversed in half",10,target_ap,0.469396,0.21966,0.67606
+40 pairs accepted by the automated review,SigLIP2 Giant,Animal,Visual MLP,"synthetic pairs, labels reversed in half",10,familiar_ap,0.545357,0.437407,0.668775
+40 pairs accepted by the automated review,SigLIP2 Giant,Animal,Visual MLP,synthetic pairs of the other category,10,target_ap,0.542969,0.248912,0.755163
+40 pairs accepted by the automated review,SigLIP2 Giant,Animal,Visual MLP,synthetic pairs of the other category,10,familiar_ap,0.566206,0.453646,0.688819
+40 pairs accepted by the automated review,SigLIP2 Giant,Animal,Visual MLP,"synthetic pairs, each image counted once",10,target_ap,0.455739,0.195479,0.695311
+40 pairs accepted by the automated review,SigLIP2 Giant,Animal,Visual MLP,"synthetic pairs, each image counted once",10,familiar_ap,0.54102,0.431333,0.666103
+40 pairs accepted by the automated review,SigLIP2 Giant,Animal,Visual MLP,synthetic pairs and 5 real videos,10,target_ap,0.654629,0.2859,0.857399
+40 pairs accepted by the automated review,SigLIP2 Giant,Animal,Visual MLP,synthetic pairs and 5 real videos,10,familiar_ap,0.557299,0.453873,0.669737
+40 pairs accepted by the automated review,SigLIP2 Giant,Pedestrian,Original MLP,synthetic pairs,5,target_ap,0.234934,0.116484,0.421778
+40 pairs accepted by the automated review,SigLIP2 Giant,Pedestrian,Original MLP,synthetic pairs,5,familiar_ap,0.620825,0.483001,0.738495
+40 pairs accepted by the automated review,SigLIP2 Giant,Pedestrian,Original MLP,synthetic pairs,10,target_ap,0.242983,0.121403,0.429297
+40 pairs accepted by the automated review,SigLIP2 Giant,Pedestrian,Original MLP,synthetic pairs,10,familiar_ap,0.624643,0.486354,0.742022
+40 pairs accepted by the automated review,SigLIP2 Giant,Pedestrian,Original MLP,synthetic pairs,all,target_ap,0.319658,0.172575,0.515933
+40 pairs accepted by the automated review,SigLIP2 Giant,Pedestrian,Original MLP,synthetic pairs,all,familiar_ap,0.616382,0.473758,0.738659
+40 pairs accepted by the automated review,SigLIP2 Giant,Pedestrian,Original MLP,"synthetic pairs, labels reversed in half",10,target_ap,0.191567,0.0871319,0.379385
+40 pairs accepted by the automated review,SigLIP2 Giant,Pedestrian,Original MLP,"synthetic pairs, labels reversed in half",10,familiar_ap,0.613774,0.47852,0.733104
+40 pairs accepted by the automated review,SigLIP2 Giant,Pedestrian,Original MLP,synthetic pairs of the other category,10,target_ap,0.244316,0.109114,0.435272
+40 pairs accepted by the automated review,SigLIP2 Giant,Pedestrian,Original MLP,synthetic pairs of the other category,10,familiar_ap,0.635906,0.495057,0.752101
+40 pairs accepted by the automated review,SigLIP2 Giant,Pedestrian,Original MLP,"synthetic pairs, each image counted once",10,target_ap,0.28926,0.141783,0.492771
+40 pairs accepted by the automated review,SigLIP2 Giant,Pedestrian,Original MLP,"synthetic pairs, each image counted once",10,familiar_ap,0.630917,0.49285,0.746393
+40 pairs accepted by the automated review,SigLIP2 Giant,Pedestrian,Original MLP,synthetic pairs and 5 real videos,10,target_ap,0.298288,0.16506,0.480507
+40 pairs accepted by the automated review,SigLIP2 Giant,Pedestrian,Original MLP,synthetic pairs and 5 real videos,10,familiar_ap,0.622512,0.482779,0.74095
+40 pairs accepted by the automated review,SigLIP2 Giant,Pedestrian,Refitted MLP,synthetic pairs,5,target_ap,0.249182,0.110459,0.450522
+40 pairs accepted by the automated review,SigLIP2 Giant,Pedestrian,Refitted MLP,synthetic pairs,5,familiar_ap,0.615821,0.479431,0.73259
+40 pairs accepted by the automated review,SigLIP2 Giant,Pedestrian,Refitted MLP,synthetic pairs,10,target_ap,0.242214,0.109644,0.433301
+40 pairs accepted by the automated review,SigLIP2 Giant,Pedestrian,Refitted MLP,synthetic pairs,10,familiar_ap,0.614627,0.476732,0.732518
+40 pairs accepted by the automated review,SigLIP2 Giant,Pedestrian,Refitted MLP,synthetic pairs,all,target_ap,0.314106,0.163709,0.504022
+40 pairs accepted by the automated review,SigLIP2 Giant,Pedestrian,Refitted MLP,synthetic pairs,all,familiar_ap,0.608525,0.464303,0.729885
+40 pairs accepted by the automated review,SigLIP2 Giant,Pedestrian,Refitted MLP,"synthetic pairs, labels reversed in half",10,target_ap,0.195318,0.0804771,0.384901
+40 pairs accepted by the automated review,SigLIP2 Giant,Pedestrian,Refitted MLP,"synthetic pairs, labels reversed in half",10,familiar_ap,0.605831,0.473444,0.723107
+40 pairs accepted by the automated review,SigLIP2 Giant,Pedestrian,Refitted MLP,synthetic pairs of the other category,10,target_ap,0.262067,0.109665,0.455344
+40 pairs accepted by the automated review,SigLIP2 Giant,Pedestrian,Refitted MLP,synthetic pairs of the other category,10,familiar_ap,0.631298,0.491299,0.748131
+40 pairs accepted by the automated review,SigLIP2 Giant,Pedestrian,Refitted MLP,"synthetic pairs, each image counted once",10,target_ap,0.292977,0.123788,0.509852
+40 pairs accepted by the automated review,SigLIP2 Giant,Pedestrian,Refitted MLP,"synthetic pairs, each image counted once",10,familiar_ap,0.624225,0.487936,0.739339
+40 pairs accepted by the automated review,SigLIP2 Giant,Pedestrian,Refitted MLP,synthetic pairs and 5 real videos,10,target_ap,0.292998,0.148994,0.481379
+40 pairs accepted by the automated review,SigLIP2 Giant,Pedestrian,Refitted MLP,synthetic pairs and 5 real videos,10,familiar_ap,0.614666,0.472613,0.73497
+40 pairs accepted by the automated review,SigLIP2 Giant,Pedestrian,Visual MLP,synthetic pairs,5,target_ap,0.245609,0.144714,0.396836
+40 pairs accepted by the automated review,SigLIP2 Giant,Pedestrian,Visual MLP,synthetic pairs,5,familiar_ap,0.655455,0.519666,0.767672
+40 pairs accepted by the automated review,SigLIP2 Giant,Pedestrian,Visual MLP,synthetic pairs,10,target_ap,0.302628,0.155446,0.491263
+40 pairs accepted by the automated review,SigLIP2 Giant,Pedestrian,Visual MLP,synthetic pairs,10,familiar_ap,0.644273,0.510517,0.756449
+40 pairs accepted by the automated review,SigLIP2 Giant,Pedestrian,Visual MLP,synthetic pairs,all,target_ap,0.356427,0.197151,0.552293
+40 pairs accepted by the automated review,SigLIP2 Giant,Pedestrian,Visual MLP,synthetic pairs,all,familiar_ap,0.664459,0.532024,0.774428
+40 pairs accepted by the automated review,SigLIP2 Giant,Pedestrian,Visual MLP,"synthetic pairs, labels reversed in half",10,target_ap,0.219114,0.121479,0.367037
+40 pairs accepted by the automated review,SigLIP2 Giant,Pedestrian,Visual MLP,"synthetic pairs, labels reversed in half",10,familiar_ap,0.636982,0.506649,0.749089
+40 pairs accepted by the automated review,SigLIP2 Giant,Pedestrian,Visual MLP,synthetic pairs of the other category,10,target_ap,0.230401,0.125123,0.390014
+40 pairs accepted by the automated review,SigLIP2 Giant,Pedestrian,Visual MLP,synthetic pairs of the other category,10,familiar_ap,0.649921,0.523212,0.757937
+40 pairs accepted by the automated review,SigLIP2 Giant,Pedestrian,Visual MLP,"synthetic pairs, each image counted once",10,target_ap,0.224584,0.130201,0.385873
+40 pairs accepted by the automated review,SigLIP2 Giant,Pedestrian,Visual MLP,"synthetic pairs, each image counted once",10,familiar_ap,0.646654,0.509314,0.761299
+40 pairs accepted by the automated review,SigLIP2 Giant,Pedestrian,Visual MLP,synthetic pairs and 5 real videos,10,target_ap,0.285631,0.166083,0.453363
+40 pairs accepted by the automated review,SigLIP2 Giant,Pedestrian,Visual MLP,synthetic pairs and 5 real videos,10,familiar_ap,0.654566,0.52285,0.764482
+40 pairs accepted by the automated review,SigLIP2 Giant,Mean,Original MLP,synthetic pairs,5,target_ap,0.238465,0.170761,0.356951
+40 pairs accepted by the automated review,SigLIP2 Giant,Mean,Original MLP,synthetic pairs,5,familiar_ap,0.569887,0.463506,0.679094
+40 pairs accepted by the automated review,SigLIP2 Giant,Mean,Original MLP,synthetic pairs,10,target_ap,0.25908,0.185035,0.377527
+40 pairs accepted by the automated review,SigLIP2 Giant,Mean,Original MLP,synthetic pairs,10,familiar_ap,0.580464,0.472765,0.688947
+40 pairs accepted by the automated review,SigLIP2 Giant,Mean,Original MLP,synthetic pairs,all,target_ap,0.317854,0.221018,0.452978
+40 pairs accepted by the automated review,SigLIP2 Giant,Mean,Original MLP,synthetic pairs,all,familiar_ap,0.575985,0.467812,0.682855
+40 pairs accepted by the automated review,SigLIP2 Giant,Mean,Original MLP,"synthetic pairs, labels reversed in half",10,target_ap,0.186776,0.132023,0.289406
+40 pairs accepted by the automated review,SigLIP2 Giant,Mean,Original MLP,"synthetic pairs, labels reversed in half",10,familiar_ap,0.569635,0.462807,0.68097
+40 pairs accepted by the automated review,SigLIP2 Giant,Mean,Original MLP,synthetic pairs of the other category,10,target_ap,0.223654,0.157483,0.335053
+40 pairs accepted by the automated review,SigLIP2 Giant,Mean,Original MLP,synthetic pairs of the other category,10,familiar_ap,0.585987,0.476838,0.694075
+40 pairs accepted by the automated review,SigLIP2 Giant,Mean,Original MLP,"synthetic pairs, each image counted once",10,target_ap,0.234736,0.164201,0.351997
+40 pairs accepted by the automated review,SigLIP2 Giant,Mean,Original MLP,"synthetic pairs, each image counted once",10,familiar_ap,0.574722,0.469954,0.68281
+40 pairs accepted by the automated review,SigLIP2 Giant,Mean,Original MLP,synthetic pairs and 5 real videos,10,target_ap,0.35158,0.250812,0.481743
+40 pairs accepted by the automated review,SigLIP2 Giant,Mean,Original MLP,synthetic pairs and 5 real videos,10,familiar_ap,0.579435,0.472355,0.687173
+40 pairs accepted by the automated review,SigLIP2 Giant,Mean,Refitted MLP,synthetic pairs,5,target_ap,0.251351,0.17699,0.363988
+40 pairs accepted by the automated review,SigLIP2 Giant,Mean,Refitted MLP,synthetic pairs,5,familiar_ap,0.571799,0.463582,0.6815
+40 pairs accepted by the automated review,SigLIP2 Giant,Mean,Refitted MLP,synthetic pairs,10,target_ap,0.274909,0.192469,0.390151
+40 pairs accepted by the automated review,SigLIP2 Giant,Mean,Refitted MLP,synthetic pairs,10,familiar_ap,0.579537,0.473315,0.68768
+40 pairs accepted by the automated review,SigLIP2 Giant,Mean,Refitted MLP,synthetic pairs,all,target_ap,0.332325,0.230274,0.457853
+40 pairs accepted by the automated review,SigLIP2 Giant,Mean,Refitted MLP,synthetic pairs,all,familiar_ap,0.57634,0.467596,0.684121
+40 pairs accepted by the automated review,SigLIP2 Giant,Mean,Refitted MLP,"synthetic pairs, labels reversed in half",10,target_ap,0.187595,0.130497,0.29158
+40 pairs accepted by the automated review,SigLIP2 Giant,Mean,Refitted MLP,"synthetic pairs, labels reversed in half",10,familiar_ap,0.570816,0.464803,0.680743
+40 pairs accepted by the automated review,SigLIP2 Giant,Mean,Refitted MLP,synthetic pairs of the other category,10,target_ap,0.221288,0.154281,0.325156
+40 pairs accepted by the automated review,SigLIP2 Giant,Mean,Refitted MLP,synthetic pairs of the other category,10,familiar_ap,0.590769,0.481016,0.696816
+40 pairs accepted by the automated review,SigLIP2 Giant,Mean,Refitted MLP,"synthetic pairs, each image counted once",10,target_ap,0.239946,0.160498,0.358883
+40 pairs accepted by the automated review,SigLIP2 Giant,Mean,Refitted MLP,"synthetic pairs, each image counted once",10,familiar_ap,0.582285,0.479969,0.685952
+40 pairs accepted by the automated review,SigLIP2 Giant,Mean,Refitted MLP,synthetic pairs and 5 real videos,10,target_ap,0.371963,0.260518,0.490314
+40 pairs accepted by the automated review,SigLIP2 Giant,Mean,Refitted MLP,synthetic pairs and 5 real videos,10,familiar_ap,0.581669,0.473983,0.687625
+40 pairs accepted by the automated review,SigLIP2 Giant,Mean,Visual MLP,synthetic pairs,5,target_ap,0.445975,0.268933,0.57678
+40 pairs accepted by the automated review,SigLIP2 Giant,Mean,Visual MLP,synthetic pairs,5,familiar_ap,0.610778,0.515283,0.706093
+40 pairs accepted by the automated review,SigLIP2 Giant,Mean,Visual MLP,synthetic pairs,10,target_ap,0.476715,0.28969,0.618181
+40 pairs accepted by the automated review,SigLIP2 Giant,Mean,Visual MLP,synthetic pairs,10,familiar_ap,0.600545,0.504523,0.698617
+40 pairs accepted by the automated review,SigLIP2 Giant,Mean,Visual MLP,synthetic pairs,all,target_ap,0.505337,0.307117,0.65242
+40 pairs accepted by the automated review,SigLIP2 Giant,Mean,Visual MLP,synthetic pairs,all,familiar_ap,0.607922,0.511402,0.705106
+40 pairs accepted by the automated review,SigLIP2 Giant,Mean,Visual MLP,"synthetic pairs, labels reversed in half",10,target_ap,0.344255,0.213556,0.473859
+40 pairs accepted by the automated review,SigLIP2 Giant,Mean,Visual MLP,"synthetic pairs, labels reversed in half",10,familiar_ap,0.59117,0.497823,0.688278
+40 pairs accepted by the automated review,SigLIP2 Giant,Mean,Visual MLP,synthetic pairs of the other category,10,target_ap,0.386685,0.236369,0.520099
+40 pairs accepted by the automated review,SigLIP2 Giant,Mean,Visual MLP,synthetic pairs of the other category,10,familiar_ap,0.608064,0.513044,0.704563
+40 pairs accepted by the automated review,SigLIP2 Giant,Mean,Visual MLP,"synthetic pairs, each image counted once",10,target_ap,0.340162,0.201656,0.497416
+40 pairs accepted by the automated review,SigLIP2 Giant,Mean,Visual MLP,"synthetic pairs, each image counted once",10,familiar_ap,0.593837,0.493542,0.695846
+40 pairs accepted by the automated review,SigLIP2 Giant,Mean,Visual MLP,synthetic pairs and 5 real videos,10,target_ap,0.47013,0.281661,0.606615
+40 pairs accepted by the automated review,SigLIP2 Giant,Mean,Visual MLP,synthetic pairs and 5 real videos,10,familiar_ap,0.605932,0.511199,0.700132

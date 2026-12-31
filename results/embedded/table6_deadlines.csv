@@ -1,0 +1,45 @@
+device,model,configuration,detector,stream,repeats,deadline_ms,scheduled,completed,on_time,late,dropped,on_time_share,delivered_hz,age_median_ms,age_max_ms
+Thor,CLIP B/16,PyTorch FP16,Hazard-prompt MLP,10 Hz,3,100,2388,2388,2388,0,0,1,10,16.405,23.57
+Thor,CLIP B/16,PyTorch FP16,Hazard-prompt MLP,"recorded rate, about 30 Hz",3,33.33,4527,4527,4527,0,0,1,29.9923,16.0533,21.3
+Thor,CLIP B/16,TensorRT FP16,Hazard-prompt MLP,10 Hz,3,100,2388,2388,2388,0,0,1,10,15.7683,22.36
+Thor,CLIP B/16,TensorRT FP16,Hazard-prompt MLP,"recorded rate, about 30 Hz",3,33.33,4527,4527,4527,0,0,1,29.9923,14.45,22.01
+Thor,MobileCLIP2-S2,PyTorch FP16,Hazard-prompt MLP + EMA,10 Hz,3,100,2388,2388,2388,0,0,1,10,30.105,37.41
+Thor,MobileCLIP2-S2,PyTorch FP16,Hazard-prompt MLP + EMA,"recorded rate, about 30 Hz",3,33.33,4527,4527,4483,44,0,0.990281,29.9923,29.5867,39.99
+Thor,MobileCLIP2-S2,TensorRT FP16,Hazard-prompt MLP + EMA,10 Hz,3,100,2388,2388,2388,0,0,1,10,14.2917,21.01
+Thor,MobileCLIP2-S2,TensorRT FP16,Hazard-prompt MLP + EMA,"recorded rate, about 30 Hz",3,33.33,4527,4527,4527,0,0,1,29.9923,13.6,19.4
+Thor,SigLIP2 Base,PyTorch FP16,Hazard-prompt MLP,10 Hz,3,100,2388,2388,2388,0,0,1,10,13.8417,18.38
+Thor,SigLIP2 Base,PyTorch FP16,Hazard-prompt MLP,"recorded rate, about 30 Hz",3,33.33,4527,4527,4527,0,0,1,29.9923,12.57,20.07
+Thor,SigLIP2 Base,TensorRT FP16,Hazard-prompt MLP,10 Hz,3,100,2388,2388,2388,0,0,1,10,10.85,15.82
+Thor,SigLIP2 Base,TensorRT FP16,Hazard-prompt MLP,"recorded rate, about 30 Hz",3,33.33,4527,4527,4527,0,0,1,29.9923,9.95333,14.71
+Thor,SigLIP2 Giant,PyTorch mixed FP32/FP16,Hazard-prompt MLP + EMA,10 Hz,3,100,2388,2388,2388,0,0,1,10,59.1217,64.23
+Thor,SigLIP2 Giant,PyTorch mixed FP32/FP16,Hazard-prompt MLP + EMA,"recorded rate, about 30 Hz",3,33.33,4527,2582,0,2582,1945,0,17.1063,142.265,213.89
+Thor,SigLIP2 Giant,TensorRT mixed FP32/FP16,Hazard-prompt MLP + EMA,10 Hz,3,100,2388,2388,2388,0,0,1,10,34.2383,38.45
+Thor,SigLIP2 Giant,TensorRT mixed FP32/FP16,Hazard-prompt MLP + EMA,"recorded rate, about 30 Hz",3,33.33,4527,4496,23,4473,31,0.00508063,29.787,108.025,137.03
+AGX Orin,CLIP B/16,PyTorch FP16,Hazard-prompt MLP,10 Hz,3,100,2388,2388,2388,0,0,1,10,29.5067,34.56
+AGX Orin,CLIP B/16,PyTorch FP16,Hazard-prompt MLP,"recorded rate, about 30 Hz",3,33.33,4527,4527,4525,2,0,0.999558,29.9923,29.2133,34.57
+AGX Orin,CLIP B/16,TensorRT FP16,Hazard-prompt MLP,10 Hz,3,100,2388,2388,2388,0,0,1,10,21.7967,26.56
+AGX Orin,CLIP B/16,TensorRT FP16,Hazard-prompt MLP,"recorded rate, about 30 Hz",3,33.33,4527,4527,4527,0,0,1,29.9923,21.46,25.12
+AGX Orin,MobileCLIP2-S2,PyTorch FP16,Hazard-prompt MLP + EMA,10 Hz,3,100,2388,2388,2388,0,0,1,10,90.4417,99.95
+AGX Orin,MobileCLIP2-S2,PyTorch FP16,Hazard-prompt MLP + EMA,"recorded rate, about 30 Hz",3,33.33,4527,1632,0,1632,2895,0,10.8123,177,336.4
+AGX Orin,MobileCLIP2-S2,TensorRT FP16,Hazard-prompt MLP + EMA,10 Hz,3,100,2388,2388,2388,0,0,1,10,20.635,26.22
+AGX Orin,MobileCLIP2-S2,TensorRT FP16,Hazard-prompt MLP + EMA,"recorded rate, about 30 Hz",3,33.33,4527,4527,4527,0,0,1,29.9923,20.0067,25.99
+AGX Orin,SigLIP2 Base,PyTorch FP16,Hazard-prompt MLP,10 Hz,3,100,2388,2388,2388,0,0,1,10,26.3383,33.92
+AGX Orin,SigLIP2 Base,PyTorch FP16,Hazard-prompt MLP,"recorded rate, about 30 Hz",3,33.33,4527,4527,4526,1,0,0.999779,29.9923,25.1933,33.35
+AGX Orin,SigLIP2 Base,TensorRT FP16,Hazard-prompt MLP,10 Hz,3,100,2388,2388,2388,0,0,1,10,14.8083,22.63
+AGX Orin,SigLIP2 Base,TensorRT FP16,Hazard-prompt MLP,"recorded rate, about 30 Hz",3,33.33,4527,4527,4527,0,0,1,29.9923,13.9433,20.39
+AGX Orin,SigLIP2 Giant,PyTorch mixed FP32/FP16,Hazard-prompt MLP + EMA,10 Hz,3,100,2388,2063,0,2063,325,0,8.63903,365.467,460.54
+AGX Orin,SigLIP2 Giant,PyTorch mixed FP32/FP16,Hazard-prompt MLP + EMA,"recorded rate, about 30 Hz",3,33.33,4527,1303,0,1303,3224,0,8.63265,200.422,451.16
+AGX Orin,SigLIP2 Giant,TensorRT mixed FP32/FP16,Hazard-prompt MLP + EMA,10 Hz,3,100,2388,2388,2388,0,0,1,10,74.265,81.75
+AGX Orin,SigLIP2 Giant,TensorRT mixed FP32/FP16,Hazard-prompt MLP + EMA,"recorded rate, about 30 Hz",3,33.33,4527,2018,0,2018,2509,0,13.3697,157.517,281.64
+Orin Nano,CLIP B/16,PyTorch FP16,Hazard-prompt MLP,10 Hz,3,100,2388,2388,2388,0,0,1,10,66.55,79.33
+Orin Nano,CLIP B/16,PyTorch FP16,Hazard-prompt MLP,"recorded rate, about 30 Hz",3,33.33,4527,2933,0,2933,1594,0,19.4317,136.113,185.1
+Orin Nano,CLIP B/16,TensorRT FP16,Hazard-prompt MLP,10 Hz,3,100,2388,2388,2388,0,0,1,10,69.1533,77.31
+Orin Nano,CLIP B/16,TensorRT FP16,Hazard-prompt MLP,"recorded rate, about 30 Hz",3,33.33,4527,2764,0,2764,1763,0,18.3121,136.753,213.18
+Orin Nano,MobileCLIP2-S2,PyTorch FP16,Hazard-prompt MLP + EMA,10 Hz,3,100,2388,1999,0,1999,389,0,8.37102,371.463,436.85
+Orin Nano,MobileCLIP2-S2,PyTorch FP16,Hazard-prompt MLP + EMA,"recorded rate, about 30 Hz",3,33.33,4527,1230,0,1230,3297,0,8.14901,207.643,439.22
+Orin Nano,MobileCLIP2-S2,TensorRT FP16,Hazard-prompt MLP + EMA,10 Hz,3,100,2388,2388,2388,0,0,1,10,79.71,99.55
+Orin Nano,MobileCLIP2-S2,TensorRT FP16,Hazard-prompt MLP + EMA,"recorded rate, about 30 Hz",3,33.33,4527,2745,0,2745,1782,0,18.1862,139.387,180.28
+Orin Nano,SigLIP2 Base,PyTorch FP16,Hazard-prompt MLP,10 Hz,3,100,2388,2388,2388,0,0,1,10,59.125,72.48
+Orin Nano,SigLIP2 Base,PyTorch FP16,Hazard-prompt MLP,"recorded rate, about 30 Hz",3,33.33,4527,4034,0,4034,493,0,26.7261,119.682,144.6
+Orin Nano,SigLIP2 Base,TensorRT FP16,Hazard-prompt MLP,10 Hz,3,100,2388,2388,2388,0,0,1,10,51.02,59.06
+Orin Nano,SigLIP2 Base,TensorRT FP16,Hazard-prompt MLP,"recorded rate, about 30 Hz",3,33.33,4527,3352,0,3352,1175,0,22.2077,129.33,168.97

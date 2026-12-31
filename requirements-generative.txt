@@ -1,0 +1,12 @@
+# Separate environment for experiments/generative.py
+numpy==2.2.6
+scipy==1.18.1
+scikit-learn==1.7.2
+torch==2.11.0
+torchvision==0.26.0
+transformers==5.27.1
+huggingface_hub==2.8.0
+opencv-python==4.13.0.92
+pillow==12.2.0
+PyYAML==6.0.5
+accelerate==1.16.0
